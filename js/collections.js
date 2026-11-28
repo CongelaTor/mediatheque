@@ -6,6 +6,7 @@ saveSidebarFiltersState({ ajouts: "Nouveautés" });
   window.location.href = "films.html";
 }
 window.openFilmsNouveautes = openFilmsNouveautes;
+
 async function initCollectionsPage() {
   currentPage = "collections";
   setActiveCollectionContext();

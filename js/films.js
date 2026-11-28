@@ -45,7 +45,7 @@ async function initFilmsPage() {
   currentStudio = state.studio ?? "all";
   currentLanguage = state.language ?? "all";
   currentQuality = state.quality ?? "all";
-  
+
   window.selectedCollectionId = isCollectionContextActive()
     ? sessionStorage.getItem("selectedCollectionId")
     : null;
@@ -154,6 +154,9 @@ function renderFilms() {
       if (!window.selectedCollectionId) {
         if (currentAjouts === "À télécharger") {
           return film.fileCount > 0;
+        }
+        if (currentAjouts === "Manquants") {
+          return true;
         }
         return (
           (currentAjouts === "Nouveautés" ||
@@ -278,10 +281,13 @@ function renderFilms() {
     }
   } else {
     setText("filmsCount", `${films.length} film${films.length > 1 ? "s" : ""}`);
-    setText(
-      "filmsSubtitle",
-      currentAjouts === "Nouveautés" ? "Nouveautés" : "Hors collections",
-    );
+    const subtitleLabel =
+      currentAjouts === "Nouveautés" ||
+      currentAjouts === "À télécharger" ||
+      currentAjouts === "Manquants"
+        ? currentAjouts
+        : "Hors collections";
+    setText("filmsSubtitle", subtitleLabel);
   }
   for (const film of films) {
     grid.appendChild(createFilmCard(film));
@@ -319,6 +325,14 @@ function filmMatchesAjouts(film) {
       ? catalog.telechargements
       : [];
     return Boolean(film.tmdbId) && downloadIds.includes(Number(film.tmdbId));
+  }
+  if (currentAjouts === "Manquants") {
+    const currentYear = new Date().getFullYear();
+    const isFutureFilm =
+      film.anneeTmdb !== null &&
+      film.anneeTmdb !== undefined &&
+      Number(film.anneeTmdb) >= currentYear;
+    return film.fileCount === 0 && !film.ignoreInCollection && !isFutureFilm;
   }
   return false;
 }
@@ -402,6 +416,10 @@ function createFilmCard(film) {
             throw new Error(await response.text());
           }
           film.ignoreInCollection = ignoreInCollection;
+          const savedScrollY = window.scrollY;
+          if (typeof updateStats === "function") {
+            updateStats();
+          }
           badge.className = ignoreInCollection
             ? "play-button film-ignore-in-collection"
             : "play-button film-missing-in-collection";
@@ -409,6 +427,9 @@ function createFilmCard(film) {
           badge.title = ignoreInCollection
             ? "Réintégrer ce film dans le calcul de la collection"
             : "Ignorer ce film dans le calcul de la collection";
+          setTimeout(() => {
+            window.scrollTo(0, savedScrollY);
+          }, 0);
         } catch (error) {
           console.error(error);
           showToast("Impossible d’enregistrer le film ignoré");

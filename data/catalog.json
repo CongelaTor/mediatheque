@@ -990,7 +990,7 @@
             "collectionNom": "Les 101 Dalmatiens (Animation) - Saga",
             "type": "Animation",
             "studio": null,
-            "ignoreInCollection": false
+            "ignoreInCollection": true
         },
         {
             "id": "12_rounds_1_2009",
@@ -3424,7 +3424,7 @@
             "collectionNom": "Arthur et les Minimoys - Saga",
             "type": "Film",
             "studio": null,
-            "ignoreInCollection": false
+            "ignoreInCollection": true
         },
         {
             "id": "asterix_aux_jeux_olympiques",
@@ -7200,7 +7200,7 @@
             "collectionNom": "Camping - Saga",
             "type": "Film",
             "studio": null,
-            "ignoreInCollection": false
+            "ignoreInCollection": true
         },
         {
             "id": "tmdb_38277",
@@ -10896,7 +10896,7 @@
             "collectionNom": "Dragons: Rescue Riders Collection",
             "type": "Animation",
             "studio": null,
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "en"
         },
         {
@@ -10927,7 +10927,7 @@
             "collectionNom": "Dragons: Rescue Riders Collection",
             "type": "Animation",
             "studio": null,
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "en"
         },
         {
@@ -12411,7 +12411,7 @@
             "collectionNom": "Ernest & Célestine - Saga",
             "type": "Animation",
             "studio": null,
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "fr"
         },
         {
@@ -12442,7 +12442,7 @@
             "collectionNom": "Ernest & Célestine - Saga",
             "type": "Animation",
             "studio": null,
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "fr"
         },
         {
@@ -14020,7 +14020,7 @@
             "collectionNom": "Franck Dubosc",
             "type": "Spectacle",
             "studio": null,
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "fr"
         },
         {
@@ -14051,7 +14051,7 @@
             "collectionNom": "Franck Dubosc",
             "type": "Spectacle",
             "studio": null,
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "fr"
         },
         {
@@ -14082,7 +14082,7 @@
             "collectionNom": "Franck Dubosc",
             "type": "Spectacle",
             "studio": null,
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "fr"
         },
         {
@@ -14113,7 +14113,7 @@
             "collectionNom": "Franck Dubosc",
             "type": "Spectacle",
             "studio": null,
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "fr"
         },
         {
@@ -14144,7 +14144,7 @@
             "collectionNom": "Franck Dubosc",
             "type": "Spectacle",
             "studio": null,
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "fr"
         },
         {
@@ -14534,7 +14534,7 @@
             "collectionNom": "Frère des ours - Saga",
             "type": "Film",
             "studio": null,
-            "ignoreInCollection": false
+            "ignoreInCollection": true
         },
         {
             "id": "from_paris_with_love",
@@ -22147,7 +22147,7 @@
             "collectionNom": "Kirikou - Saga",
             "type": "Animation",
             "studio": null,
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "fr"
         },
         {
@@ -22468,7 +22468,7 @@
             "collectionNom": "Kuzco - Saga",
             "type": "Animation",
             "studio": null,
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "en"
         },
         {
@@ -23946,7 +23946,7 @@
             "collectionNom": "La Petite Sirène - Saga",
             "type": "Animation",
             "studio": "Disney",
-            "ignoreInCollection": false
+            "ignoreInCollection": true
         },
         {
             "id": "tmdb_564145",
@@ -23976,7 +23976,7 @@
             "collectionNom": "Snow Queen - Saga",
             "type": "Animation",
             "studio": null,
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "ru"
         },
         {
@@ -24271,7 +24271,7 @@
             "collectionNom": "Le Monde de Nemo - Saga",
             "type": "Animation",
             "studio": null,
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "en"
         },
         {
@@ -24363,7 +24363,7 @@
             "collectionNom": "Le Roi lion - Saga",
             "type": "Animation",
             "studio": null,
-            "ignoreInCollection": false
+            "ignoreInCollection": true
         },
         {
             "id": "tmdb_13676",
@@ -25617,7 +25617,7 @@
             "collectionNom": "Les Rebelles de la forêt - Saga",
             "type": "Animation",
             "studio": "Disney",
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "en"
         },
         {
@@ -25648,7 +25648,7 @@
             "collectionNom": "Les Rebelles de la forêt - Saga",
             "type": "Animation",
             "studio": "Disney",
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "en"
         },
         {
@@ -25679,7 +25679,7 @@
             "collectionNom": "Les Rebelles de la forêt - Saga",
             "type": "Animation",
             "studio": "Disney",
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "en"
         },
         {
@@ -25849,7 +25849,7 @@
             "collectionNom": "Les Rois de la glisse - Saga",
             "type": "Animation",
             "studio": "Disney",
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "en"
         },
         {
@@ -26520,7 +26520,7 @@
             "collectionNom": "Wolverine - Saga",
             "type": "Film",
             "studio": "Marvel",
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "en"
         },
         {
@@ -28123,7 +28123,7 @@
             "collectionNom": "Mickey's… Upon a Christmas Collection",
             "type": "Animation",
             "studio": null,
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "en"
         },
         {
@@ -28152,7 +28152,7 @@
             "collectionNom": "Mickey's… Upon a Christmas Collection",
             "type": "Film",
             "studio": null,
-            "ignoreInCollection": false
+            "ignoreInCollection": true
         },
         {
             "id": "mike_and_nick_and_nick_and_alice_2026",
@@ -32900,7 +32900,7 @@
             "collectionNom": "Raiponce - Saga",
             "type": "Animation",
             "studio": null,
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "en"
         },
         {
@@ -34493,7 +34493,7 @@
             "collectionNom": "Rox et Rouky - Saga",
             "type": "Animation",
             "studio": null,
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "en"
         },
         {
@@ -35143,7 +35143,7 @@
             "collectionNom": "Gnomeo & Juliet - Saga",
             "type": "Animation",
             "studio": null,
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "en"
         },
         {
@@ -41343,7 +41343,7 @@
             "collectionNom": "Snow Queen - Saga",
             "type": "Animation",
             "studio": "Disney",
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "ru"
         },
         {
@@ -41443,7 +41443,7 @@
             "collectionNom": "Snow Queen - Saga",
             "type": "Animation",
             "studio": "Disney",
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "ru"
         },
         {
@@ -42648,7 +42648,7 @@
             "collectionNom": "Toy Story - Saga",
             "type": "Animation",
             "studio": null,
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "en"
         },
         {
@@ -42679,7 +42679,7 @@
             "collectionNom": "Toy Story - Saga",
             "type": "Animation",
             "studio": null,
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "en"
         },
         {
@@ -46158,7 +46158,7 @@
             "collectionNom": "Snow Queen - Saga",
             "type": "Animation",
             "studio": null,
-            "ignoreInCollection": false,
+            "ignoreInCollection": true,
             "langueOriginale": "ru"
         }
     ],
@@ -66275,6 +66275,7 @@
         559,
         2080,
         1771,
-        438695
+        438695,
+        9882
     ]
 }

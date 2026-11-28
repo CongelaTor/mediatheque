@@ -182,6 +182,38 @@ function updateStats() {
       ]
     : [];
   const telechargementsCount = downloadIds.length;
+
+  const currentYear = new Date().getFullYear();
+  const missingFilms = new Set();
+  const filmsWithFiles = new Set();
+  for (const film of catalog.films) {
+    const key = film.tmdbId
+      ? `tmdb:${film.tmdbId}`
+      : `title:${film.titre}|${film.annee || ""}`;
+    if (film.fichier || film.nomFichier) {
+      filmsWithFiles.add(key);
+    }
+  }
+  for (const film of catalog.films) {
+    if (film.fichier || film.nomFichier || film.ignoreInCollection) {
+      continue;
+    }
+    const isFutureFilm =
+      film.anneeTmdb !== null &&
+      film.anneeTmdb !== undefined &&
+      Number(film.anneeTmdb) >= currentYear;
+    if (isFutureFilm) {
+      continue;
+    }
+    const key = film.tmdbId
+      ? `tmdb:${film.tmdbId}`
+      : `title:${film.titre}|${film.annee || ""}`;
+    if (!filmsWithFiles.has(key)) {
+      missingFilms.add(key);
+    }
+  }
+  const manquantsCount = missingFilms.size;
+
   const seriesCount = catalog.series.length;
   const episodesCount = countEpisodes();
 
@@ -227,14 +259,12 @@ function updateStats() {
       nouveauxCount > 1 ? " Nouveaux" : " Nouveau";
   }
 
-const sideTelechargementsEl = document.getElementById("sideTelechargements");
+  const sideTelechargementsEl = document.getElementById("sideTelechargements");
   if (sideTelechargementsEl) {
     setText("sideTelechargements", telechargementsCount);
     if (sideTelechargementsEl.nextSibling) {
       sideTelechargementsEl.nextSibling.textContent =
-        telechargementsCount > 1
-          ? " À télécharger"
-          : " À télécharger";
+        telechargementsCount > 1 ? " À télécharger" : " À télécharger";
     }
     const statRow = sideTelechargementsEl.closest(".sidebar-stat");
     if (statRow) {
@@ -262,7 +292,41 @@ const sideTelechargementsEl = document.getElementById("sideTelechargements");
       }
     }
   }
-  
+
+  const sideManquantsEl = document.getElementById("sideManquants");
+  if (sideManquantsEl) {
+    setText("sideManquants", manquantsCount);
+    if (sideManquantsEl.nextSibling) {
+      sideManquantsEl.nextSibling.textContent =
+        manquantsCount > 1 ? " Manquants" : " Manquant";
+    }
+    const statRow = sideManquantsEl.closest(".sidebar-stat");
+    if (statRow) {
+      statRow.style.display = manquantsCount > 0 ? "" : "none";
+      if (manquantsCount > 0) {
+        statRow.style.cursor = "pointer";
+        statRow.title = "Afficher les films manquants";
+        statRow.onclick = () => {
+          if (typeof setActiveFilmsContext === "function") {
+            setActiveFilmsContext();
+          }
+          if (typeof saveSidebarFiltersState === "function") {
+            saveSidebarFiltersState({ ajouts: "Manquants" });
+          }
+          if (currentPage === "films" && typeof selectAjouts === "function") {
+            selectAjouts("Manquants");
+          } else {
+            window.location.href = "films.html";
+          }
+        };
+      } else {
+        statRow.style.cursor = "default";
+        statRow.title = "";
+        statRow.onclick = null;
+      }
+    }
+  }
+
   setText("sideSeries", seriesCount);
   setText("sideEpisodes", episodesCount);
 
