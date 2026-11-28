@@ -236,7 +236,6 @@ function initFilmDownloadFlag(tmdbId) {
       });
   };
 }
-  
 
 function showFilmMetadataChoices(field, label, choices, films) {
   const choicesContainer = document.getElementById("filmMetadataChoices");
@@ -845,10 +844,25 @@ function createFilmFileCard(film) {
       return;
     }
     showToast("Fichier supprimé");
+
+    const remainingFiles = (catalog?.films || []).filter(
+      (item) =>
+        item.fichier !== film.fichier &&
+        Number(item.tmdbId) === Number(film.tmdbId) &&
+        (item.fichier || item.nomFichier),
+    );
     setTimeout(() => {
+      if (remainingFiles.length === 0) {
+        const backButton = document.getElementById("backToFilmsButton");
+        if (backButton) {
+          backButton.click();
+        } else {
+          window.location.href = "films.html";
+        }
+        return;
+      }
       window.location.reload();
-    }, 1500);
-    window.location.reload();
+    }, 1000);
   };
 
   const rightActions = document.createElement("div");

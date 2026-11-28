@@ -182,8 +182,10 @@ function renderFilms() {
         matchesQuality(film)
       );
     })
-    .filter((film) =>
-      matchesSearch(film.titreTmdb ? film.titreTmdb : film.titre),
+    .filter(
+      (film) =>
+        Boolean(window.selectedCollectionId) ||
+        matchesSearch(film.titreTmdb ? film.titreTmdb : film.titre),
     );
   if (window.selectedCollectionId) {
     films = films.sort((a, b) => {
@@ -230,9 +232,20 @@ function renderFilms() {
       (item) => String(item.collectionId) === window.selectedCollectionId,
     );
     const collectionInfoCard = document.getElementById("collectionInfoCard");
+
     if (collection && collectionInfoCard) {
       const imageContainer =
         collectionInfoCard.querySelector(".serie-info-image");
+      let posterColumn = collectionInfoCard.querySelector(
+        ".collection-poster-column",
+      );
+      if (!posterColumn) {
+        posterColumn = document.createElement("div");
+        posterColumn.className = "collection-poster-column";
+        imageContainer.parentNode.insertBefore(posterColumn, imageContainer);
+        posterColumn.appendChild(imageContainer);
+      }
+
       imageContainer.innerHTML = "";
       imageContainer.classList.remove(
         "quality-none",
@@ -277,6 +290,51 @@ function renderFilms() {
         "collectionInfoDescription",
         collection.collectionDescription || "",
       );
+      const canDeleteCollection = films.every((film) => film.fileCount === 0);
+      if (canDeleteCollection) {
+        const deleteButton = document.createElement("button");
+        deleteButton.type = "button";
+        deleteButton.className = "collection-delete-button";
+        deleteButton.textContent = "Supprimer";
+        deleteButton.onclick = async (event) => {
+          event.stopPropagation();
+          if (!confirm("Êtes-vous sûr de vouloir supprimer la collection ?")) {
+            return;
+          }
+          if (!mediaServerAvailable) {
+            showToast("MediaServer indisponible", "error");
+            return;
+          }
+          try {
+            const response = await fetch(
+              "http://localhost:9876/delete-collection",
+              {
+                method: "POST",
+                headers: {
+                  "Content-Type": "application/json",
+                },
+                body: JSON.stringify({
+                  collectionId: collection.collectionId,
+                }),
+              },
+            );
+            if (!response.ok) {
+              throw new Error(await response.text());
+            }
+            showToast("Collection supprimée");
+            setTimeout(() => {
+              window.location.href = "collections.html";
+            }, 1000);
+          } catch (error) {
+            console.error(error);
+            showToast(
+              error.message || "Impossible de supprimer la collection",
+              "error",
+            );
+          }
+        };
+        posterColumn.appendChild(deleteButton);
+      }
       collectionInfoCard.classList.remove("hidden");
     }
   } else {

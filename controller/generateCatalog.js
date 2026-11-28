@@ -733,6 +733,7 @@ function syncFilm(catalog, analyse, sourceFilePath) {
     image: analyse.image,
     fichier: analyse.fichier,
     nomFichier: analyse.nomFichier,
+    fichierOriginal: analyse.nomFichier,
     imdbId: null,
     tmdbId: null,
     tmdbUrl: null,
