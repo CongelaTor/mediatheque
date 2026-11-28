@@ -174,6 +174,14 @@ function updateStats() {
   }
   const nouveautesCount = nouveautesFilms.size;
   const nouveauxCount = catalog.films.filter(isFilmNouveau).length;
+  const downloadIds = Array.isArray(catalog.telechargements)
+    ? [
+        ...new Set(
+          catalog.telechargements.map((id) => Number(id)).filter(Boolean),
+        ),
+      ]
+    : [];
+  const telechargementsCount = downloadIds.length;
   const seriesCount = catalog.series.length;
   const episodesCount = countEpisodes();
 
@@ -218,6 +226,43 @@ function updateStats() {
     sideNouveauxTextEl.nextSibling.textContent =
       nouveauxCount > 1 ? " Nouveaux" : " Nouveau";
   }
+
+const sideTelechargementsEl = document.getElementById("sideTelechargements");
+  if (sideTelechargementsEl) {
+    setText("sideTelechargements", telechargementsCount);
+    if (sideTelechargementsEl.nextSibling) {
+      sideTelechargementsEl.nextSibling.textContent =
+        telechargementsCount > 1
+          ? " À télécharger"
+          : " À télécharger";
+    }
+    const statRow = sideTelechargementsEl.closest(".sidebar-stat");
+    if (statRow) {
+      statRow.style.display = telechargementsCount > 0 ? "" : "none";
+      if (telechargementsCount > 0) {
+        statRow.style.cursor = "pointer";
+        statRow.title = "Afficher les films à télécharger";
+        statRow.onclick = () => {
+          if (typeof setActiveFilmsContext === "function") {
+            setActiveFilmsContext();
+          }
+          if (typeof saveSidebarFiltersState === "function") {
+            saveSidebarFiltersState({ ajouts: "À télécharger" });
+          }
+          if (currentPage === "films" && typeof selectAjouts === "function") {
+            selectAjouts("À télécharger");
+          } else {
+            window.location.href = "films.html";
+          }
+        };
+      } else {
+        statRow.style.cursor = "default";
+        statRow.title = "";
+        statRow.onclick = null;
+      }
+    }
+  }
+  
   setText("sideSeries", seriesCount);
   setText("sideEpisodes", episodesCount);
 

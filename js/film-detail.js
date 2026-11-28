@@ -196,14 +196,47 @@ function initFilmDownloadFlag(tmdbId) {
   button.onclick = () => {
     const index = catalog.telechargements.indexOf(tmdbId);
     const nextActive = index === -1;
+    const previousTelechargements = [...catalog.telechargements];
     if (nextActive) {
       catalog.telechargements.push(tmdbId);
     } else {
       catalog.telechargements.splice(index, 1);
     }
     updateFilmDownloadFlagButton(button, nextActive);
+    fetch("http://localhost:9876/save-film-download-flag", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        tmdbId,
+        shouldDownload: nextActive,
+      }),
+    })
+      .then(async (response) => {
+        if (!response.ok) {
+          throw new Error(await response.text());
+        }
+        return response.json();
+      })
+      .then((result) => {
+        catalog.telechargements = Array.isArray(result.telechargements)
+          ? result.telechargements
+          : catalog.telechargements;
+      })
+      .catch((error) => {
+        catalog.telechargements = previousTelechargements;
+        updateFilmDownloadFlagButton(
+          button,
+          catalog.telechargements.includes(tmdbId),
+        );
+        if (typeof showToast === "function") {
+          showToast(error.message || "Erreur d'enregistrement", "error");
+        }
+      });
   };
 }
+  
 
 function showFilmMetadataChoices(field, label, choices, films) {
   const choicesContainer = document.getElementById("filmMetadataChoices");

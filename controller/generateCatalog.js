@@ -57,17 +57,23 @@ const targetDriveEntry = Object.entries(mediaServerPaths.driveMappings).find(
 const targetFilmsRootName = targetDriveEntry
   ? `${targetDriveEntry[0]}_Films`
   : null;
+
 normalizeIgnoreWordsConfig(ignoreWordsConfig);
 writeJson(ignoreWordsPath, ignoreWordsConfig);
 logTiming("Normalisation et écriture ignoreWords");
+
 const existingFilmByPath = buildExistingFilmByPath(existingCatalog);
 logTiming("Index films par chemin");
+
 const existingFilmsByName = buildExistingFilmsByName(existingCatalog);
 logTiming("Index films par nom");
+
 const existingEpisodeByPath = buildExistingEpisodeByPath(existingCatalog);
 logTiming("Index épisodes par chemin");
+
 const existingSerieByKey = buildExistingSerieByKey(existingCatalog);
 logTiming("Index séries");
+
 const syncedCatalog = {
   version: existingCatalog.version || 1,
   dateDernierScan: null,
@@ -82,6 +88,9 @@ const syncedCatalog = {
     scanType === "films" || scanType === "nouveaux"
       ? [...(existingCatalog.series || [])]
       : [],
+  telechargements: Array.isArray(existingCatalog.telechargements)
+    ? [...existingCatalog.telechargements]
+    : [],
 };
 let totalVideos = 0;
 let totalNewFilms = 0;
