@@ -42,6 +42,7 @@ async function initFilmDetailPage() {
   updateStats();
   initResumeButtons();
   updateResumeButtons();
+  initFilmDownloadFlag(tmdbId);
 
   const films = catalog.films.filter((film) => film.tmdbId === tmdbId);
   if (films.length === 0) {
@@ -168,10 +169,41 @@ async function initFilmDetailPage() {
 
 function openFilmsNouveautes() {
   setActiveFilmsContext();
- saveSidebarFiltersState({ ajouts: "Nouveautés" });
+  saveSidebarFiltersState({ ajouts: "Nouveautés" });
   window.location.href = "films.html";
 }
 window.openFilmsNouveautes = openFilmsNouveautes;
+
+function updateFilmDownloadFlagButton(button, isActive) {
+  if (!button) {
+    return;
+  }
+  button.classList.toggle("active", isActive);
+  button.textContent = isActive ? "📌 À télécharger" : "À télécharger";
+}
+
+function initFilmDownloadFlag(tmdbId) {
+  const button = document.getElementById("filmDownloadFlagButton");
+  if (!button) {
+    return;
+  }
+  if (!Array.isArray(catalog?.telechargements)) {
+    catalog.telechargements = [];
+  }
+  const isInitiallyActive = catalog.telechargements.includes(tmdbId);
+  updateFilmDownloadFlagButton(button, isInitiallyActive);
+
+  button.onclick = () => {
+    const index = catalog.telechargements.indexOf(tmdbId);
+    const nextActive = index === -1;
+    if (nextActive) {
+      catalog.telechargements.push(tmdbId);
+    } else {
+      catalog.telechargements.splice(index, 1);
+    }
+    updateFilmDownloadFlagButton(button, nextActive);
+  };
+}
 
 function showFilmMetadataChoices(field, label, choices, films) {
   const choicesContainer = document.getElementById("filmMetadataChoices");
@@ -983,10 +1015,8 @@ function createFilmFileCard(film) {
   const hasValidType = Boolean(film.type);
   const films = catalog.films.filter((item) => item.tmdbId === film.tmdbId);
 
-const hasTypeError =
-    Array.isArray(film.type) ||
-    !film.type ||
-    !FILTER_TYPES.includes(film.type);
+  const hasTypeError =
+    Array.isArray(film.type) || !film.type || !FILTER_TYPES.includes(film.type);
   const hasGenreError = Array.isArray(film.genre)
     ? film.genre.length !== 1 || !FILTER_GENRES.includes(film.genre[0])
     : !film.genre || !FILTER_GENRES.includes(film.genre);

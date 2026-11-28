@@ -152,6 +152,9 @@ function renderFilms() {
     })
     .filter((film) => {
       if (!window.selectedCollectionId) {
+        if (currentAjouts === "À télécharger") {
+          return film.fileCount > 0;
+        }
         return (
           (currentAjouts === "Nouveautés" ||
             currentAjouts === "À déplacer" ||
@@ -310,6 +313,12 @@ function filmMatchesAjouts(film) {
         normalizedPath?.replaceAll("\\", "/")
       );
     });
+  }
+  if (currentAjouts === "À télécharger") {
+    const downloadIds = Array.isArray(catalog?.telechargements)
+      ? catalog.telechargements
+      : [];
+    return Boolean(film.tmdbId) && downloadIds.includes(Number(film.tmdbId));
   }
   return false;
 }

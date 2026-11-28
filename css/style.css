@@ -1245,6 +1245,27 @@ max-width: var(--cadres-max-width);
 .film-detail-actions-row .language-filters {
     margin: 0;
 }
+.film-download-flag-button {
+    border: none;
+    border-radius: 14px;
+    padding: 10px 16px;
+    background: #616A7A;
+    color: white;
+    cursor: pointer;
+    white-space: nowrap;
+    font-size: calc(15px * var(--font-scale));
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: auto;
+}
+.film-download-flag-button:hover {
+    transform: translateY(-1px);
+}
+.film-download-flag-button.active {
+    background: #616A7A;
+    color: white;
+}
 .film-metadata-choices {  
     display: grid;  
     grid-template-columns: repeat(5, max-content);  

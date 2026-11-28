@@ -3,11 +3,11 @@ const SIDEBAR_HOVER_CLOSE_DELAY_MS = 120;
 
 const FILTER_DOUBLONS_NB_FICHIERS = 3;
 const FILTER_AJOUTS = {
-  collections: ["Nouveautés", "Récents", "À compléter", "Doublons"],
-  films: ["Nouveautés", "Récents", "Doublons", "À déplacer"],
-  "film-detail": ["Nouveautés", "Récents", "Doublons", "À déplacer"],
-  tools: ["Nouveautés", "Récents", "Doublons", "Erreurs", "À déplacer"],
-  series: ["Nouveautés", "Récents", "À compléter"],
+  collections: ["Nouveautés", "Récents", "À télécharger", "À compléter", "Doublons"],
+  films: ["Nouveautés", "Récents", "À télécharger", "Doublons", "À déplacer"],
+  "film-detail": ["Nouveautés", "Récents", "À télécharger", "Doublons", "À déplacer"],
+  tools: ["Nouveautés", "Récents", "À télécharger", "Doublons", "Erreurs", "À déplacer"],
+  series: ["Nouveautés", "Récents", "À télécharger", "À compléter"],
 };
 const FILTER_TYPES = ["Animation", "Anime", "Film", "Spectacle"];
 const FILTER_GENRES = [
@@ -468,6 +468,15 @@ function initFiltersSidebar(ecran) {
 
 function selectAjouts(ajouts) {
   currentAjouts = ajouts;
+  if (
+    currentPage !== "films" &&
+    (ajouts === "À télécharger" || ajouts === "Nouveautés")
+  ) {
+    setActiveFilmsContext();
+    saveSidebarFiltersState({ ajouts: "À télécharger" });
+    window.location.href = "films.html";
+    return;
+  }
   document.querySelectorAll(".sidebar-link[data-ajouts]").forEach((button) => {
     button.classList.remove("active");
   });
