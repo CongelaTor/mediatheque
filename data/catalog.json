@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "dateDernierScan": "2026-11-28T21:28:34.347Z",
+    "dateDernierScan": "2026-11-28T22:06:33.645Z",
     "collections": [
         {
             "collectionId": 645,
@@ -8,6 +8,13 @@
             "collectionImage": "/5KhvmlY1tvwrhDbfx2TvL8mYyFn.jpg",
             "collectionDescription": "James Bond, agent 007, autorisé à tuer, est le héros de la plus longue saga cinématographique de tous les temps, au succès sans égal. Armé de son Walther PPK, accompagné des plus jolies filles de la terre et opposé aux plus cyniques des méchants, il a poursuivi le mal aux quatre coins du monde, survécu à la guerre froide et à la chute du mur de Berlin.",
             "collectionFilmCount": 27
+        },
+        {
+            "collectionId": 100693,
+            "collectionNom": "Les 101 Dalmatiens (Animation) - Saga",
+            "collectionImage": "/7jO80eingxlYROa5HbZh82kClzP.jpg",
+            "collectionDescription": "La saga Disney d'animation des 101 Dalmatiens",
+            "collectionFilmCount": 2
         },
         {
             "collectionId": 221622,
@@ -28,20 +35,6 @@
             "collectionNom": "Spider-Man - Saga",
             "collectionImage": "/mW2jg5bQjfY4oTzmdUNpqrY9GGB.jpg",
             "collectionDescription": "Série de films réalisée par Sam Raimi et librement inspirée par les aventures du personnage de bande dessinée de Marvel, Spider-Man.",
-            "collectionFilmCount": 3
-        },
-        {
-            "collectionId": 86311,
-            "collectionNom": "Avengers - Saga",
-            "collectionImage": "/qvWDDPlo2MT7YCU4NSVxCgStxqu.jpg",
-            "collectionDescription": "Une série de films de super-héros produite par Marvel Studios qui se base sur l'équipe de super-héros issue de l'univers de Marvel Comics. La série met en scène des super-héros unissant leurs forces pour aider l'organisation de maintien de la paix SHIELD dirigée par Nick Fury.",
-            "collectionFilmCount": 6
-        },
-        {
-            "collectionId": 529892,
-            "collectionNom": "Black Panther - Saga",
-            "collectionImage": "/1bVrlIR6snwTglKtl5umYmGpnsb.jpg",
-            "collectionDescription": "Le Wakanda et sa métropole, dominée par des gratte-ciel modernes, est une nation africaine techniquement avancée qui est coupée du monde extérieur et se fait passer pour un pays pauvre du tiers-monde. Grâce à l'impact d'une météorite et à la source de matière première qui en résulte, le seul métal local, le vibranium, le pays africain peut se rendre invisible au reste du monde sous un immense dispositif de camouflage. Aussi, parce que la source de progrès pourrait faire des ravages entre de mauvaises mains, les premiers dirigeants du Wakanda ont opté pour l'isolement, qui perdure encore aujourd'hui.",
             "collectionFilmCount": 3
         },
         {
@@ -115,6 +108,13 @@
             "collectionFilmCount": 5
         },
         {
+            "collectionId": 86311,
+            "collectionNom": "Avengers - Saga",
+            "collectionImage": "/qvWDDPlo2MT7YCU4NSVxCgStxqu.jpg",
+            "collectionDescription": "Une série de films de super-héros produite par Marvel Studios qui se base sur l'équipe de super-héros issue de l'univers de Marvel Comics. La série met en scène des super-héros unissant leurs forces pour aider l'organisation de maintien de la paix SHIELD dirigée par Nick Fury.",
+            "collectionFilmCount": 6
+        },
+        {
             "collectionId": 531241,
             "collectionNom": "Spider-Man (MCU) - Saga",
             "collectionImage": "/3BVng0lmJyYIUqm5dxLS2eZ2625.jpg",
@@ -169,6 +169,13 @@
             "collectionImage": "/7faV6GjZzACZz452n0EEVNlBTDC.jpg",
             "collectionDescription": "Les mésaventures humoristiques de personnages confrontés aux chocs culturels et aux préjugés régionaux entre le Nord de la France et d'autres horizons. À travers des quiproquos tendres et des amitiés inattendues, elle explore avec dérision les traditions, l'accent et la chaleur humaine des gens du Nord.",
             "collectionFilmCount": 2
+        },
+        {
+            "collectionId": 529892,
+            "collectionNom": "Black Panther - Saga",
+            "collectionImage": "/1bVrlIR6snwTglKtl5umYmGpnsb.jpg",
+            "collectionDescription": "Le Wakanda et sa métropole, dominée par des gratte-ciel modernes, est une nation africaine techniquement avancée qui est coupée du monde extérieur et se fait passer pour un pays pauvre du tiers-monde. Grâce à l'impact d'une météorite et à la source de matière première qui en résulte, le seul métal local, le vibranium, le pays africain peut se rendre invisible au reste du monde sous un immense dispositif de camouflage. Aussi, parce que la source de progrès pourrait faire des ravages entre de mauvaises mains, les premiers dirigeants du Wakanda ont opté pour l'isolement, qui perdure encore aujourd'hui.",
+            "collectionFilmCount": 3
         },
         {
             "collectionId": 87118,
@@ -484,13 +491,6 @@
             "collectionImage": "/8hRJlzbK0KYPCEmIPvQoKctIAwc.jpg",
             "collectionDescription": "Suivez les exploits de Frank Martin, un coursier freelance professionnel qui livre des colis sans poser de questions.",
             "collectionFilmCount": 3
-        },
-        {
-            "collectionId": 100693,
-            "collectionNom": "Les 101 Dalmatiens (Animation) - Saga",
-            "collectionImage": "/7jO80eingxlYROa5HbZh82kClzP.jpg",
-            "collectionDescription": "La saga Disney d'animation des 101 Dalmatiens",
-            "collectionFilmCount": 2
         },
         {
             "collectionId": 1231053,
@@ -2369,71 +2369,6 @@
             "fichierNormalise": "2013_Albator - Corsaire de l’espace_VF.avi"
         },
         {
-            "id": "alfie",
-            "titre": "Alfie",
-            "annee": null,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 730163200,
-            "genre": [
-                "Comédie"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/aHM3WOgW4jfosO2Qysa7xtcbMkV.jpg",
-            "fichier": "/Box_Films/Comédie/Irrésistible Alfie_2004_TBD.avi",
-            "nomFichier": "Irrésistible Alfie_2004_TBD.avi",
-            "imdbId": null,
-            "tmdbId": 8849,
-            "tmdbUrl": "https://www.themoviedb.org/movie/8849",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": "2007-09-19T14:24:14.000Z",
-            "titreTmdb": "Irrésistible Alfie",
-            "anneeTmdb": "2004",
-            "dureeTmdb": 106,
-            "descriptionTmdb": "Manhattan est le terrain de chasse favori d'Alfie qui y trouve chaque soir l'occasion de faire de nouvelles conquêtes. Cinq femmes se partagent ses faveurs. Trouvant de plus en plus facile de se mentir à lui-même, Alfie passe de l'une à l'autre, s'éclipsant chaque fois que l'une d'elles prétend s'accrocher. Mais il est bientôt rattrapé par les conséquences de ses actes et par le temps, qui porte une emprise inaltérable sur lui.",
-            "collectionId": null,
-            "collectionNom": null,
-            "type": "Film",
-            "studio": null,
-            "technique": {
-                "largeur": 592,
-                "hauteur": 320,
-                "resolution": "592x320",
-                "ratioImage": 1.85,
-                "codecVideo": "mpeg4",
-                "profilVideo": "Advanced Simple Profile",
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 826215,
-                "framerate": 25,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 6076.92,
-                "bitrateGlobal": 961227,
-                "formatConteneur": "avi",
-                "audio": [
-                    {
-                        "codec": "mp3",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": 122136,
-                        "frequence": 48000,
-                        "langue": null
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "Alfie",
-            "langueOriginale": "en",
-            "fichierNormalise": "Irrésistible Alfie_2004_TBD.avi"
-        },
-        {
             "id": "american_gangster",
             "titre": "American gangster",
             "annee": null,
@@ -2807,7 +2742,8 @@
             "collectionTmdbUrl": "https://www.themoviedb.org/collection/422834",
             "languesSousTitres": [
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "ant_man_and_the_quantumania_ddlpz_2023",
@@ -4134,7 +4070,8 @@
             "languesSousTitres": [
                 "EN",
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "avengers_engdame_encore_2026",
@@ -4277,7 +4214,8 @@
             "languesSousTitres": [
                 "EN",
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "tmdb_1003598",
@@ -6093,7 +6031,8 @@
             "languesSousTitres": [
                 "EN",
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "tmdb_1386618",
@@ -6231,7 +6170,8 @@
             "collectionTmdbUrl": "https://www.themoviedb.org/collection/529892",
             "languesSousTitres": [
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "black_widow_2021",
@@ -10018,7 +9958,8 @@
             "languesSousTitres": [
                 "EN",
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "die_hard_5_1_1988",
@@ -20306,71 +20247,6 @@
             "fichierOriginal": "Johnny.English.Strikes.Again.2018.1080p.BluRay.x264-.mp4"
         },
         {
-            "id": "le_jour_d_apres",
-            "titre": "jour d'après",
-            "annee": null,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 736477368,
-            "genre": [
-                "Science-Fiction"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/iVNKT7SMbYSa8MECJtcdxmhpPAS.jpg",
-            "fichier": "/Box_Films/Science-Fiction/Le Jour d'après_2004_TBD.avi",
-            "nomFichier": "Le Jour d'après_2004_TBD.avi",
-            "imdbId": null,
-            "tmdbId": 435,
-            "tmdbUrl": "https://www.themoviedb.org/movie/435",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": "2006-06-03T18:01:02.000Z",
-            "titreTmdb": "Le Jour d'après",
-            "anneeTmdb": "2004",
-            "dureeTmdb": 123,
-            "descriptionTmdb": "Le climatologue Jack Hall avait prédit l’arrivée d’un autre âge de glace, mais n’avait jamais pensé que cela se produirait de son vivant. Un changement climatique imprévu et violent à l’échelle mondiale entraîne à travers toute la planète de gigantesques ravages : inondations, grêle, tornades et températures d’une magnitude inédite. Jack a peu de temps pour convaincre le président des États-Unis d’évacuer le pays pour sauver des millions de personnes en danger, dont son fils Sam bloqué à New York par -70°C...",
-            "collectionId": null,
-            "collectionNom": null,
-            "type": "Film",
-            "studio": null,
-            "technique": {
-                "largeur": 640,
-                "hauteur": 272,
-                "resolution": "640x272",
-                "ratioImage": 2.353,
-                "codecVideo": "mpeg4",
-                "profilVideo": "Advanced Simple Profile",
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 657824,
-                "framerate": 23.976,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 7412.287287,
-                "bitrateGlobal": 794871,
-                "formatConteneur": "avi",
-                "audio": [
-                    {
-                        "codec": "mp3",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": 127704,
-                        "frequence": 44100,
-                        "langue": null
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "The Day After Tomorrow",
-            "langueOriginale": "en",
-            "fichierNormalise": "Le Jour d'après_2004_TBD.avi"
-        },
-        {
             "id": "tmdb_8844",
             "titre": "Jumanji",
             "annee": 1995,
@@ -26627,71 +26503,6 @@
             "fichierOriginal": "Mike.And.Nick.And.Nick.And.Alice.2026.Multi.WEBRIP.mp4"
         },
         {
-            "id": "milk",
-            "titre": "Milk",
-            "annee": null,
-            "langue": [
-                "VF"
-            ],
-            "taille": 732090368,
-            "genre": [
-                "Biopic"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/qyHbqrAQEC7ZprqFa05pqsnxTmI.jpg",
-            "fichier": "/Box_Films/Biopic/Harvey Milk_2008_VF.avi",
-            "nomFichier": "Harvey Milk_2008_VF.avi",
-            "imdbId": null,
-            "tmdbId": 10139,
-            "tmdbUrl": "https://www.themoviedb.org/movie/10139",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": "2009-03-02T02:39:44.000Z",
-            "titreTmdb": "Harvey Milk",
-            "anneeTmdb": "2008",
-            "dureeTmdb": 128,
-            "descriptionTmdb": "Le film retrace les 8 dernières années de la vie d'Harvey Milk. Dans les années 70, il fut le premier homme politique américain ouvertement gay à être élu à des fonctions officielles, à San Francisco en Californie. Son combat pour la tolérance et l'intégration des communautés homosexuelles lui coûta la vie. Son action a changé les mentalités, et son engagement a changé l'histoire.",
-            "collectionId": null,
-            "collectionNom": null,
-            "type": "Film",
-            "studio": null,
-            "technique": {
-                "largeur": 640,
-                "hauteur": 336,
-                "resolution": "640x336",
-                "ratioImage": 1.905,
-                "codecVideo": "mpeg4",
-                "profilVideo": "Advanced Simple Profile",
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 628304,
-                "framerate": 23.976,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 7649.232566,
-                "bitrateGlobal": 765661,
-                "formatConteneur": "avi",
-                "audio": [
-                    {
-                        "codec": "mp3",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": 128000,
-                        "frequence": 48000,
-                        "langue": null
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "Milk",
-            "langueOriginale": "en",
-            "fichierNormalise": "Harvey Milk_2008_VF.avi"
-        },
-        {
             "id": "minority_report",
             "titre": "Minority Report",
             "annee": null,
@@ -30938,74 +30749,6 @@
             "fichierNormalise": "La Proie_2011_VF.avi"
         },
         {
-            "id": "public_enemies",
-            "titre": "Public Enemies",
-            "annee": null,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 735552759,
-            "genre": [
-                "Policier"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/hM4UMGbLdf4NoyTvqnxdu18okA6.jpg",
-            "fichier": "/Box_Films/Policier/Public Enemies_2009_TBD.mp4",
-            "nomFichier": "Public Enemies_2009_TBD.mp4",
-            "imdbId": null,
-            "tmdbId": 11322,
-            "tmdbUrl": "https://www.themoviedb.org/movie/11322",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": "2009-11-27T18:47:24.000Z",
-            "titreTmdb": "Public Enemies",
-            "anneeTmdb": "2009",
-            "dureeTmdb": 133,
-            "descriptionTmdb": "Basé sur l’histoire vraie de John Dillinger, un braqueur de banque hors pair qui a sévi à de nombreuses reprises dans l’Amérique des années 30. Avancé comme « l’ennemi public numéro 1 » par le patron du FBI, John Edgar Hoover, Dillinger sera traqué sans relache par Melvin Purvis, l’un des agents fédéraux des plus efficaces.",
-            "collectionId": null,
-            "collectionNom": null,
-            "collectionDescription": null,
-            "collectionImage": null,
-            "collectionTmdbUrl": null,
-            "type": "Film",
-            "studio": null,
-            "technique": {
-                "largeur": 720,
-                "hauteur": 352,
-                "resolution": "720x352",
-                "ratioImage": 2.045,
-                "codecVideo": "h264",
-                "profilVideo": "High",
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": 8,
-                "bitrateVideo": 628979,
-                "framerate": 23.976,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 8404.138667,
-                "bitrateGlobal": 700181,
-                "formatConteneur": "mov,mp4,m4a,3gp,3g2,mj2",
-                "audio": [
-                    {
-                        "codec": "aac",
-                        "profil": "HE-AAC",
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": 68329,
-                        "frequence": 48000,
-                        "langue": "eng"
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "Public Enemies",
-            "langueOriginale": "en",
-            "fichierNormalise": "Public Enemies_2009_TBD.mp4"
-        },
-        {
             "id": "push",
             "titre": "Push",
             "annee": null,
@@ -31985,7 +31728,8 @@
             "collectionNom": "Retour vers le futur - Saga",
             "collectionDescription": "Retour vers le futur est une trilogie cinématographique écrite par Bob Gale et Robert Zemeckis, réalisée par ce dernier et dont les différents volets sont sortis respectivement en 1985, 1989 et 1990. Elle raconte les aventures d'un lycéen, Marty McFly (Michael J. Fox) et d'un scientifique, le Dr Emmett Brown (Christopher Lloyd) qui voyagent à travers le temps à l'aide d'une DeLorean DMC-12 modifiée à cet effet.",
             "collectionImage": "https://image.tmdb.org/t/p/w500/nykumUbCw1o43fHGkRqj9hO2c2h.jpg",
-            "collectionTmdbUrl": "https://www.themoviedb.org/collection/264"
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/264",
+            "ignoreInCollection": false
         },
         {
             "id": "retour_vers_le_futur_ii",
@@ -32088,7 +31832,8 @@
             "collectionNom": "Retour vers le futur - Saga",
             "collectionDescription": "Retour vers le futur est une trilogie cinématographique écrite par Bob Gale et Robert Zemeckis, réalisée par ce dernier et dont les différents volets sont sortis respectivement en 1985, 1989 et 1990. Elle raconte les aventures d'un lycéen, Marty McFly (Michael J. Fox) et d'un scientifique, le Dr Emmett Brown (Christopher Lloyd) qui voyagent à travers le temps à l'aide d'une DeLorean DMC-12 modifiée à cet effet.",
             "collectionImage": "https://image.tmdb.org/t/p/w500/nykumUbCw1o43fHGkRqj9hO2c2h.jpg",
-            "collectionTmdbUrl": "https://www.themoviedb.org/collection/264"
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/264",
+            "ignoreInCollection": false
         },
         {
             "id": "retour_vers_le_futur_iii",
@@ -32191,7 +31936,8 @@
             "collectionNom": "Retour vers le futur - Saga",
             "collectionDescription": "Retour vers le futur est une trilogie cinématographique écrite par Bob Gale et Robert Zemeckis, réalisée par ce dernier et dont les différents volets sont sortis respectivement en 1985, 1989 et 1990. Elle raconte les aventures d'un lycéen, Marty McFly (Michael J. Fox) et d'un scientifique, le Dr Emmett Brown (Christopher Lloyd) qui voyagent à travers le temps à l'aide d'une DeLorean DMC-12 modifiée à cet effet.",
             "collectionImage": "https://image.tmdb.org/t/p/w500/nykumUbCw1o43fHGkRqj9hO2c2h.jpg",
-            "collectionTmdbUrl": "https://www.themoviedb.org/collection/264"
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/264",
+            "ignoreInCollection": false
         },
         {
             "id": "tmdb_699",
@@ -35034,7 +34780,8 @@
             "collectionNom": "Spider-Man - Saga",
             "collectionDescription": "Série de films réalisée par Sam Raimi et librement inspirée par les aventures du personnage de bande dessinée de Marvel, Spider-Man.",
             "collectionImage": "https://image.tmdb.org/t/p/w500/mW2jg5bQjfY4oTzmdUNpqrY9GGB.jpg",
-            "collectionTmdbUrl": "https://www.themoviedb.org/collection/556"
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/556",
+            "ignoreInCollection": false
         },
         {
             "id": "spider_man_brand_new_day_5_1_2026",
@@ -35153,7 +34900,8 @@
             "languesSousTitres": [
                 "EN",
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "spider_man_into_the_spider_verse_2018",
@@ -35251,7 +34999,8 @@
             "collectionTmdbUrl": "https://www.themoviedb.org/collection/573436",
             "languesSousTitres": [
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "spider_man_no_way_home_2021",
@@ -35349,7 +35098,8 @@
             "collectionTmdbUrl": "https://www.themoviedb.org/collection/531241",
             "languesSousTitres": [
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "tmdb_911916",
@@ -43381,7 +43131,8 @@
             "languesSousTitres": [
                 "EN",
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "x_men_first_class_2011",
@@ -64361,17 +64112,19 @@
         9882,
         9738,
         9654,
-        608
+        608,
+        9359,
+        8909
     ],
     "stockage": [
         {
             "lecteur": "Y",
-            "espaceLibre": 210579771392,
+            "espaceLibre": 219915730944,
             "capaciteTotale": 2000396742656
         },
         {
             "lecteur": "Z",
-            "espaceLibre": 164155064320,
+            "espaceLibre": 164155023360,
             "capaciteTotale": 1000169533440
         }
     ]
