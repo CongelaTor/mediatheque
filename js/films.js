@@ -63,9 +63,19 @@ async function initFilmsPage() {
       .querySelector('.nav-button[data-page="collections"]')
       ?.classList.add("active");
   }
-  document
-    .getElementById("sideCollectionsRow")
-    ?.classList.toggle("hidden", !isCollectionContextActive());
+
+  const sideCollectionsEl = document.getElementById("sideCollections");
+  const sideCollectionsRow = sideCollectionsEl?.closest(".sidebar-stat");
+  if (sideCollectionsEl && sideCollectionsRow) {
+    if (!isCollectionContextActive()) {
+      sideCollectionsRow.style.display = "";
+      sideCollectionsRow.style.cursor = "default";
+      sideCollectionsRow.title = "";
+      sideCollectionsRow.onclick = null;
+      sideCollectionsRow.innerHTML =
+        '<span id="sideCollections" style="color: var(--muted); font-weight: 400;">Hors collection</span>';
+    }
+  }
   updateSidebarTitle("ajoutsTitle", "SELECTION", currentAjouts);
   updateSidebarTitle("genreTitle", "GENRE", currentGenre);
   updateSidebarTitle("typeTitle", "TYPE", currentType);
@@ -154,15 +164,14 @@ function renderFilms() {
     })
     .filter((film) => {
       if (!window.selectedCollectionId) {
-        if (currentAjouts === "À télécharger") {
-          return film.fileCount > 0;
-        }
         if (currentAjouts === "Manquants") {
           return true;
         }
         return (
           (currentAjouts === "Nouveautés" ||
+            currentAjouts === "À télécharger" ||
             currentAjouts === "À déplacer" ||
+            currentAjouts === "Doublons" ||
             currentStudio !== "all" ||
             !film.collectionId ||
             !film.collectionNom) &&
@@ -176,7 +185,7 @@ function renderFilms() {
         return true;
       }
       return (
-        filmMatchesAjouts(film) &&
+        matchesAjouts(film) &&
         matchesGenre(film) &&
         matchesType(film) &&
         matchesStudio(film) &&
@@ -364,7 +373,7 @@ function renderFilms() {
   updateResumeButtons();
 }
 
-function filmMatchesAjouts(film) {
+function matchesAjouts(film) {
   if (currentAjouts === "all") {
     return true;
   }

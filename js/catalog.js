@@ -239,7 +239,6 @@ function updateStats() {
     nouveautesFilms.add(key);
   }
   const nouveautesCount = nouveautesFilms.size;
-  const nouveauxCount = catalog.films.filter(isFilmNouveau).length;
   const downloadIds = Array.isArray(catalog.telechargements)
     ? [
         ...new Set(
@@ -304,37 +303,27 @@ function updateStats() {
 
   let aDeplacerCount = 0;
   if (typeof filmNormalization !== "undefined") {
-    if (currentPage === "tools") {
-      aDeplacerCount = catalog.films.filter((file) => {
-        if (!file.fichier) {
-          return false;
-        }
-        const normalizedPath = filmNormalization.getNormalizedFilmPath(file);
-        return normalizedPath && file.fichier !== normalizedPath;
-      }).length;
-    } else {
-      const moveGroups = new Map();
-      for (const file of catalog.films) {
-        if (!file.fichier && !file.nomFichier) {
-          continue;
-        }
-        const key = getFilmGroupKey(file);
-        if (!moveGroups.has(key)) {
-          moveGroups.set(key, []);
-        }
-        moveGroups.get(key).push(file);
+    const moveGroups = new Map();
+    for (const file of catalog.films) {
+      if (!file.fichier && !file.nomFichier) {
+        continue;
       }
-      aDeplacerCount = [...moveGroups.values()].filter((files) =>
-        files.some((file) => {
-          const normalizedPath = filmNormalization.getNormalizedFilmPath(file);
-          return (
-            file.fichier &&
-            file.fichier.replaceAll("\\", "/") !==
-              normalizedPath?.replaceAll("\\", "/")
-          );
-        }),
-      ).length;
+      const key = getFilmGroupKey(file);
+      if (!moveGroups.has(key)) {
+        moveGroups.set(key, []);
+      }
+      moveGroups.get(key).push(file);
     }
+    aDeplacerCount = [...moveGroups.values()].filter((files) =>
+      files.some((file) => {
+        const normalizedPath = filmNormalization.getNormalizedFilmPath(file);
+        return (
+          file.fichier &&
+          file.fichier.replaceAll("\\", "/") !==
+            normalizedPath?.replaceAll("\\", "/")
+        );
+      }),
+    ).length;
   }
 
   const allFileGroups = new Map();
@@ -348,41 +337,9 @@ function updateStats() {
     }
     allFileGroups.get(key).push(film);
   }
-  let doublonsCount = 0;
-  if (currentPage === "collections") {
-    doublonsCount = collectionList.filter((films) => {
-      const colGroups = new Map();
-      for (const film of films) {
-        if (!film.fichier && !film.nomFichier) {
-          continue;
-        }
-        const key = getFilmGroupKey(film);
-        if (!colGroups.has(key)) {
-          colGroups.set(key, []);
-        }
-        colGroups.get(key).push(film);
-      }
-      return [...colGroups.values()].some(isFilmGroupDuplicate);
-    }).length;
-  } else if (currentPage === "tools") {
-    doublonsCount = catalog.films.filter(
-      (file) =>
-        file.fichier &&
-        isFilmGroupDuplicate(allFileGroups.get(getFilmGroupKey(file)) || []),
-    ).length;
-  } else {
-    const outsideGroups = new Map();
-    for (const file of filmsOutsideCollections) {
-      const key = getFilmGroupKey(file);
-      if (!outsideGroups.has(key)) {
-        outsideGroups.set(key, []);
-      }
-      outsideGroups.get(key).push(file);
-    }
-    doublonsCount = [...outsideGroups.values()].filter(
-      isFilmGroupDuplicate,
-    ).length;
-  }
+  const doublonsCount = [...allFileGroups.values()].filter(
+    isFilmGroupDuplicate,
+  ).length;
 
   const erreursCount =
     typeof getMetadataErrorCount === "function" ? getMetadataErrorCount() : 0;
@@ -473,12 +430,6 @@ function updateStats() {
     pluralLabel: "Nouveautés",
     title: "Filtrer par Nouveautés",
   });
-  bindStatFilterRow("sideNouveaux", nouveauxCount, {
-    ajouts: "Nouveaux",
-    singularLabel: "Nouveau",
-    pluralLabel: "Nouveaux",
-    title: "Filtrer par Nouveaux",
-  });
   bindStatFilterRow("sideTelechargements", telechargementsCount, {
     ajouts: "À télécharger",
     singularLabel: "À télécharger",
@@ -539,14 +490,15 @@ function updateStatsHighlight() {
     {
       id: "sideFilms",
       active:
-        currentAjouts === "all" && !isCollectionsAll && currentPage !== "series",
+        currentAjouts === "all" &&
+        !isCollectionsAll &&
+        currentPage !== "series",
     },
     {
       id: "sideSeries",
       active: currentPage === "series" && currentAjouts === "all",
     },
     { id: "sideNouveautes", active: currentAjouts === "Nouveautés" },
-    { id: "sideNouveaux", active: currentAjouts === "Nouveaux" },
     { id: "sideTelechargements", active: currentAjouts === "À télécharger" },
     { id: "sideACompleter", active: currentAjouts === "À compléter" },
     { id: "sideManquants", active: currentAjouts === "Manquants" },

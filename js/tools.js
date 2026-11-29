@@ -266,9 +266,6 @@ function filmMatchesAjouts(fichier, duplicateGroupKeys = null) {
   if (currentAjouts === "Nouveautés") {
     return isFilmNouveaute(fichier);
   }
-  if (currentAjouts === "Nouveaux") {
-    return isFilmNouveau(fichier);
-  }
   if (currentAjouts === "Doublons") {
     return Boolean(duplicateGroupKeys?.has(getFilmGroupKey(fichier)));
   }

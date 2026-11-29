@@ -279,7 +279,7 @@ function initFiltersSidebar(ecran) {
       tousLabel = "Tous les films";
       break;
     case "tools":
-      validAjouts = ["all", "Nouveaux", ...FILTER_AJOUTS.tools];
+      validAjouts = ["all", ...FILTER_AJOUTS.tools];
       tousLabel = "Tous les films";
       break;
     case "series":
@@ -504,22 +504,44 @@ function initRecentSortButton() {
 
 function selectAjouts(ajouts) {
   currentAjouts = ajouts;
-  const shouldOpenFilmsFromTools =
+
+  currentGenre = "all";
+  currentType = "all";
+  currentStudio = "all";
+  currentLanguage = "all";
+  currentQuality = "all";
+
+  const stayOnTools =
     currentPage === "tools" &&
-    (ajouts === "À télécharger" || ajouts === "Manquants");
-  const shouldOpenFilmsFromOther =
-    currentPage !== "films" &&
-    currentPage !== "tools" &&
-    (currentPage === "film-detail" ||
-      ajouts === "À télécharger" ||
-      ajouts === "Nouveautés" ||
-      ajouts === "Manquants");
-  if (shouldOpenFilmsFromTools || shouldOpenFilmsFromOther) {
+    ["Nouveautés", "À déplacer", "Doublons", "Erreurs"].includes(ajouts);
+
+  if (ajouts === "À compléter") {
+    if (currentPage !== "collections") {
+      saveSidebarFiltersState({
+        ajouts,
+        genre: "all",
+        type: "all",
+        studio: "all",
+        language: "all",
+        quality: "all",
+      });
+      window.location.href = "collections.html";
+      return;
+    }
+  } else if (!stayOnTools && currentPage !== "films") {
     setActiveFilmsContext();
-    saveSidebarFiltersState({ ajouts });
+    saveSidebarFiltersState({
+      ajouts,
+      genre: "all",
+      type: "all",
+      studio: "all",
+      language: "all",
+      quality: "all",
+    });
     window.location.href = "films.html";
     return;
   }
+
   document.querySelectorAll(".sidebar-link[data-ajouts]").forEach((button) => {
     button.classList.remove("active");
   });
@@ -530,41 +552,29 @@ function selectAjouts(ajouts) {
     activeButton.classList.add("active");
   }
 
-  if (ajouts === "Nouveautés") {
-    currentGenre = "all";
-    currentType = "all";
-    currentStudio = "all";
-    currentLanguage = "all";
-    currentQuality = "all";
-
-    document.querySelectorAll(".sidebar-link[data-genre]").forEach((button) => {
-      button.classList.toggle("active", button.dataset.genre === "all");
+  document.querySelectorAll(".sidebar-link[data-genre]").forEach((button) => {
+    button.classList.toggle("active", button.dataset.genre === "all");
+  });
+  document.querySelectorAll(".sidebar-link[data-type]").forEach((button) => {
+    button.classList.toggle("active", button.dataset.type === "all");
+  });
+  document.querySelectorAll(".sidebar-link[data-studio]").forEach((button) => {
+    button.classList.toggle("active", button.dataset.studio === "all");
+  });
+  document
+    .querySelectorAll(".sidebar-link[data-language]")
+    .forEach((button) => {
+      button.classList.toggle("active", button.dataset.language === "all");
     });
-    document.querySelectorAll(".sidebar-link[data-type]").forEach((button) => {
-      button.classList.toggle("active", button.dataset.type === "all");
-    });
-    document
-      .querySelectorAll(".sidebar-link[data-studio]")
-      .forEach((button) => {
-        button.classList.toggle("active", button.dataset.studio === "all");
-      });
-    document
-      .querySelectorAll(".sidebar-link[data-language]")
-      .forEach((button) => {
-        button.classList.toggle("active", button.dataset.language === "all");
-      });
-    document
-      .querySelectorAll(".sidebar-link[data-quality]")
-      .forEach((button) => {
-        button.classList.toggle("active", button.dataset.quality === "all");
-      });
+  document.querySelectorAll(".sidebar-link[data-quality]").forEach((button) => {
+    button.classList.toggle("active", button.dataset.quality === "all");
+  });
 
-    updateSidebarTitle("genreTitle", "GENRE", currentGenre);
-    updateSidebarTitle("typeTitle", "TYPE", currentType);
-    updateSidebarTitle("studioTitle", "STUDIO", currentStudio);
-    updateSidebarTitle("languageTitle", "LANGUE", currentLanguage);
-    updateSidebarTitle("qualityTitle", "QUALITÉ", currentQuality);
-  }
+  updateSidebarTitle("genreTitle", "GENRE", currentGenre);
+  updateSidebarTitle("typeTitle", "TYPE", currentType);
+  updateSidebarTitle("studioTitle", "STUDIO", currentStudio);
+  updateSidebarTitle("languageTitle", "LANGUE", currentLanguage);
+  updateSidebarTitle("qualityTitle", "QUALITÉ", currentQuality);
 
   saveSidebarFiltersState();
 
