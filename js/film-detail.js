@@ -29,6 +29,7 @@ async function initFilmDetailPage() {
   await loadFilmSearchConfig();
   initFiltersSidebar();
   updateSidebarTitle("ajoutsTitle", "SELECTION", currentAjouts);
+  updateSidebarTitle("actionsTitle", "ACTIONS", currentAjouts);
   updateSidebarTitle("genreTitle", "GENRE", currentGenre);
   updateSidebarTitle("typeTitle", "TYPE", currentType);
   updateSidebarTitle("studioTitle", "STUDIO", currentStudio);
@@ -849,7 +850,8 @@ function createFilmFileCard(film) {
       showToast(await response.text(), "error");
       return;
     }
-    showToast("Fichier supprimé");
+          showToast(`Fichier supprimé`, "error", "55%");
+
 
     const remainingFiles = (catalog?.films || []).filter(
       (item) =>
@@ -958,12 +960,7 @@ function createFilmFileCard(film) {
   const pathInfo = document.createElement("div");
   pathInfo.className = "film-file-folder mediaserver-only";
   pathInfo.textContent = film.fichier;
-  const normalizedFileName = getNormalizedFilmFileName(film);
-
-  const normalizedPathInfo = document.createElement("div");
-  normalizedPathInfo.className = "film-file-folder mediaserver-only";
-  normalizedPathInfo.textContent = normalizedFileName;
-  normalizedPathInfo.hidden = true;
+  // const normalizedFileName = getNormalizedFilmFileName(film);
 
   const fileMetadataButtons = document.createElement("div");
   fileMetadataButtons.className = "language-filters";
@@ -1090,7 +1087,6 @@ function createFilmFileCard(film) {
   pathInfo.onclick = () => {
     const showDetails = originalPathInfo.hidden;
     originalPathInfo.hidden = !showDetails;
-    normalizedPathInfo.hidden = !showDetails;
     fileMetadataButtons.hidden = !showDetails && !hasMetadataError;
     fileMetadataChoices.hidden = true;
     fileMetadataChoices.dataset.field = "";
@@ -1098,7 +1094,6 @@ function createFilmFileCard(film) {
   card.appendChild(playbackRow);
   card.appendChild(pathInfo);
   card.appendChild(originalPathInfo);
-  card.appendChild(normalizedPathInfo);
   card.appendChild(fileMetadataButtons);
   card.appendChild(fileMetadataChoices);
   return card;
@@ -1195,7 +1190,7 @@ async function moveFilmFile(film, pathInfo) {
   film.nomFichier = result.nomFichier;
   const card = pathInfo.closest(".film-file-card");
   card.replaceWith(createFilmFileCard(film));
-  showToast("Fichier déplacé");
+  showToast(`Fichier déplacé`, "success", "55%");
 }
 
 function requestFilmDownload(film) {

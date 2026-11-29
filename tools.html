@@ -17,27 +17,11 @@
         <main>
             <section id="page-films" class="page active">
                 <div class="layout">
-                <div class="layout">
                     <aside class="sidebar">
-                        <div class="sidebar-title">Sélection</div>
-                        <div class="sidebar-stat">
+                        <div id="sideCollectionsRow" class="sidebar-stat">
                             <span id="sideCollections">0</span> Collections</div>
                         <div class="sidebar-stat">
                             <span id="sideFilms">0</span> Films</div>
-                        <div class="sidebar-stat" style="cursor: pointer;">
-                            <span id="sideNouveautes">0</span> Nouveautés</div>
-                        <div class="sidebar-stat" style="cursor: pointer;">
-                            <span id="sideTelechargements">0</span> À télécharger</div>
-                        <div class="sidebar-stat">
-                            <span id="sideACompleter">0</span> À compléter</div>
-                        <div class="sidebar-stat" style="cursor: pointer;">
-                            <span id="sideManquants">0</span> Manquants</div>
-                        <div class="sidebar-stat">
-                            <span id="sideADeplacer">0</span> À déplacer</div>
-                        <div class="sidebar-stat">
-                            <span id="sideDoublons">0</span> Doublons</div>
-                        <div class="sidebar-stat">
-                            <span id="sideErreurs">0</span> Erreurs</div>                            
                         <div class="sidebar-section"></div>
 
                         <div class="sidebar-title" id="storageTitle">Espace disponible</div>
@@ -47,6 +31,10 @@
                             <div class="sidebar-stat" style="cursor: pointer;" onclick="reloadCatalog('films')">Scan des films</div>                  
                             <div class="sidebar-stat" style="cursor: pointer;" onclick="reloadCatalog('nouveaux')">Scan rapide</div>                  
                         </div>
+                        <div class="sidebar-section"></div>
+
+                        <div class="sidebar-title" id="actionsTitle">Actions</div>
+                        <div id="actionsFilters"></div>
                         <div class="sidebar-section"></div>
 
                         <div class="sidebar-title" id="genreTitle">Genre</div>

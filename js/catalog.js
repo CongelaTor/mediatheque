@@ -344,6 +344,25 @@ function updateStats() {
   const erreursCount =
     typeof getMetadataErrorCount === "function" ? getMetadataErrorCount() : 0;
 
+  const actionCountsMap = {
+    Nouveautés: nouveautesCount,
+    "À télécharger": telechargementsCount,
+    "À compléter": aCompleterCount,
+    Manquants: manquantsCount,
+    "À déplacer": aDeplacerCount,
+    Doublons: doublonsCount,
+    Erreurs: erreursCount,
+  };
+  document
+    .querySelectorAll("#actionsFilters .sidebar-link[data-actions]")
+    .forEach((button) => {
+      const actionName = button.dataset.actions;
+      const countSpan = button.querySelector("span");
+      if (countSpan && actionName in actionCountsMap) {
+        countSpan.textContent = actionCountsMap[actionName];
+      }
+    });
+
   const seriesCount = catalog.series.length;
   const episodesCount = countEpisodes();
 

@@ -40,6 +40,7 @@ async function initToolsPage() {
   initFiltersSidebar();
   initLanguageFilters();
   updateSidebarTitle("ajoutsTitle", "SELECTION", currentAjouts);
+  updateSidebarTitle("actionsTitle", "ACTIONS", currentAjouts);
   updateSidebarTitle("genreTitle", "GENRE", currentGenre);
   updateSidebarTitle("typeTitle", "TYPE", currentType);
   updateSidebarTitle("studioTitle", "STUDIO", currentStudio);

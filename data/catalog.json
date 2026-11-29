@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "dateDernierScan": "2026-11-29T15:41:16.964Z",
+    "dateDernierScan": "2026-11-29T22:07:58.539Z",
     "collections": [
         {
             "collectionId": 645,
@@ -3798,68 +3798,6 @@
             "fichierNormalise": "2009_Avatar_VO.mp4"
         },
         {
-            "id": "tmdb_83533",
-            "titre": "Avatar : De feu et de cendres",
-            "annee": 2025,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 0,
-            "genre": [
-                "Science-Fiction"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/kG3N8oQ10qiw2MsnSHFGJpQNyEy.jpg",
-            "fichier": null,
-            "nomFichier": null,
-            "tmdbId": 83533,
-            "tmdbUrl": "https://www.themoviedb.org/movie/83533",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": null,
-            "titreTmdb": "Avatar : De feu et de cendres",
-            "titreOriginal": "Avatar: Fire and Ash",
-            "anneeTmdb": 2025,
-            "descriptionTmdb": "Après la mort de Neteyam, Jake et Neytiri affrontent leur chagrin tout en faisant face au Peuple des Cendres, une tribu Na’vi redoutable menée par la fougueuse Varang, alors que le conflit sur Pandora s’intensifie et qu’une nouvelle quête morale s’amorce.",
-            "collectionId": 87096,
-            "collectionNom": "Avatar - Saga",
-            "type": "Film",
-            "studio": null,
-            "ignoreInCollection": false,
-            "langueOriginale": "en"
-        },
-        {
-            "id": "tmdb_76600",
-            "titre": "Avatar : La Voie de l'eau",
-            "annee": 2022,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 0,
-            "genre": [
-                "Science-Fiction"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/6WXn6RE1NAqcP2TfPcbVRawHUfE.jpg",
-            "fichier": null,
-            "nomFichier": null,
-            "tmdbId": 76600,
-            "tmdbUrl": "https://www.themoviedb.org/movie/76600",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": null,
-            "titreTmdb": "Avatar : La Voie de l'eau",
-            "titreOriginal": "Avatar: The Way of Water",
-            "anneeTmdb": 2022,
-            "descriptionTmdb": "Une dizaine d'années s'est écoulée depuis les précédents évènements survenus sur Pandora. Jake Sully et Neytiri sont devenus parents. Leur vie idyllique, proche de la nature, est menacée lorsque la « Ressources Développement Administration », dangereuse organisation non-gouvernementale, est de retour sur Pandora. Contraints de quitter leur habitat naturel, Jake et sa famille se rendent sur les récifs, où ils pensent trouver asile. Mais ils tombent sur un clan, les Metkayina, aux mœurs différentes des leurs.",
-            "collectionId": 87096,
-            "collectionNom": "Avatar - Saga",
-            "type": "Film",
-            "studio": null,
-            "ignoreInCollection": false,
-            "langueOriginale": "en"
-        },
-        {
             "id": "tmdb_216527",
             "titre": "Avatar 4",
             "annee": 2029,
@@ -3920,6 +3858,192 @@
             "studio": null,
             "ignoreInCollection": true,
             "langueOriginale": "en"
+        },
+        {
+            "id": "avatar_fire_and_ash_10_bits_5_1_2025",
+            "titre": "Avatar Fire and Ash 10 bits 5 1",
+            "annee": 2025,
+            "langue": [
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
+            ],
+            "taille": 4236528181,
+            "genre": [
+                "Science-Fiction"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/kG3N8oQ10qiw2MsnSHFGJpQNyEy.jpg",
+            "fichier": "/Box_Films/Science-Fiction/Avatar/2025_Avatar De feu et de cendres_VO_VF_VOST_VOSTFR.mkv",
+            "nomFichier": "2025_Avatar De feu et de cendres_VO_VF_VOST_VOSTFR.mkv",
+            "fichierOriginal": "Avatar.Fire.and.Ash.2025.MULTi.VFQ.1080p.WEBrip.10.bits.EAC3.5.1.x265-TyHD.mkv",
+            "imdbId": null,
+            "tmdbId": 83533,
+            "tmdbUrl": "https://www.themoviedb.org/movie/83533",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-11-29T21:05:00.927Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 1038,
+                "resolution": "1920x1038",
+                "ratioImage": 1.85,
+                "codecVideo": "hevc",
+                "profilVideo": "Main 10",
+                "pixelFormat": "yuv420p10le",
+                "bitsParComposante": null,
+                "bitrateVideo": null,
+                "framerate": 24,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 11844.896,
+                "bitrateGlobal": 2861335,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "eac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 320000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    },
+                    {
+                        "codec": "eac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 320000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "Forcés"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "Complets"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "SDH"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 1024,
+                    "x": 0,
+                    "y": 8
+                }
+            },
+            "fichierNormalise": "Avatar Fire and Ash 10 bits 5 1_2025_VO_VF.mkv",
+            "titreTmdb": "Avatar : De feu et de cendres",
+            "titreOriginal": "Avatar: Fire and Ash",
+            "langueOriginale": "en",
+            "anneeTmdb": "2025",
+            "dureeTmdb": 198,
+            "descriptionTmdb": "Après la mort de Neteyam, Jake et Neytiri affrontent leur chagrin tout en faisant face au Peuple des Cendres, une tribu Na’vi redoutable menée par la fougueuse Varang, alors que le conflit sur Pandora s’intensifie et qu’une nouvelle quête morale s’amorce.",
+            "collectionId": 87096,
+            "collectionNom": "Avatar - Saga",
+            "collectionDescription": "La saga Avatar raconte l'histoire du monde de Pandora, habité par les Na'vi, une race humanoïde indigène. Le protagoniste principal, Jake Sully, est envoyé sur Pandora en tant qu'avatar, un hybride entre un humain et un Na'vi. Au cours de sa mission, Jake découvre la beauté et la complexité du monde des Na'vi et tisse des liens profonds avec les habitants de la planète. La saga se concentre sur le conflit entre les humains et les Na'vi et la lutte pour sauver le monde de Pandora.",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/uO2yU3QiGHvVp0L5e5IatTVRkYk.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/87096",
+            "type": "Film",
+            "studio": null,
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ]
+        },
+        {
+            "id": "avatar_the_way_of_water_2022",
+            "titre": "Avatar The Way of Water",
+            "annee": 2022,
+            "langue": [
+                "VF"
+            ],
+            "taille": 3607901810,
+            "genre": [
+                "Science-Fiction"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/6WXn6RE1NAqcP2TfPcbVRawHUfE.jpg",
+            "fichier": "/Box_Films/Science-Fiction/Avatar/2022_Avatar La Voie de l'eau_VF.mkv",
+            "nomFichier": "2022_Avatar La Voie de l'eau_VF.mkv",
+            "fichierOriginal": "Avatar.The.Way.of.Water.2022.FRENCH.720p.WEBRip.H264-T911.mkv",
+            "imdbId": null,
+            "tmdbId": 76600,
+            "tmdbUrl": "https://www.themoviedb.org/movie/76600",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-11-29T21:43:16.939Z",
+            "technique": {
+                "largeur": 1280,
+                "hauteur": 720,
+                "resolution": "1280x720",
+                "ratioImage": 1.778,
+                "codecVideo": "h264",
+                "profilVideo": "Main",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 11574.105,
+                "bitrateGlobal": 2493775,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "aac",
+                        "profil": "LC",
+                        "canaux": 2,
+                        "disposition": "stereo",
+                        "bitrate": null,
+                        "frequence": 44100,
+                        "langue": "fre"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": null,
+                        "titre": "F"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1280,
+                    "hauteurUtile": 720,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "Avatar The Way of Water_2022_VF.mkv",
+            "titreTmdb": "Avatar : La Voie de l'eau",
+            "titreOriginal": "Avatar: The Way of Water",
+            "langueOriginale": "en",
+            "anneeTmdb": "2022",
+            "dureeTmdb": 192,
+            "descriptionTmdb": "Une dizaine d'années s'est écoulée depuis les précédents évènements survenus sur Pandora. Jake Sully et Neytiri sont devenus parents. Leur vie idyllique, proche de la nature, est menacée lorsque la « Ressources Développement Administration », dangereuse organisation non-gouvernementale, est de retour sur Pandora. Contraints de quitter leur habitat naturel, Jake et sa famille se rendent sur les récifs, où ils pensent trouver asile. Mais ils tombent sur un clan, les Metkayina, aux mœurs différentes des leurs.",
+            "collectionId": 87096,
+            "collectionNom": "Avatar - Saga",
+            "collectionDescription": "La saga Avatar raconte l'histoire du monde de Pandora, habité par les Na'vi, une race humanoïde indigène. Le protagoniste principal, Jake Sully, est envoyé sur Pandora en tant qu'avatar, un hybride entre un humain et un Na'vi. Au cours de sa mission, Jake découvre la beauté et la complexité du monde des Na'vi et tisse des liens profonds avec les habitants de la planète. La saga se concentre sur le conflit entre les humains et les Na'vi et la lutte pour sauver le monde de Pandora.",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/uO2yU3QiGHvVp0L5e5IatTVRkYk.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/87096",
+            "type": "Film",
+            "studio": null
         },
         {
             "id": "tmdb_1003596",
@@ -9854,6 +9978,121 @@
             "type": "Animation",
             "studio": "DreamWorks",
             "fichierNormalise": "2017_Moi, moche et méchant 3_VF.avi"
+        },
+        {
+            "id": "despicable_me_5_1_2010",
+            "titre": "Despicable Me 5 1",
+            "annee": 2010,
+            "langue": [
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
+            ],
+            "taille": 3086912286,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/wuhJx9bTbxHfJHeeR3L8uRjAZ7C.jpg",
+            "fichier": "/Box_Films/Animation/Moi, moche et méchant/2010_Moi, moche et méchant_VO_VF_VOST_VOSTFR.mkv",
+            "nomFichier": "2010_Moi, moche et méchant_VO_VF_VOST_VOSTFR.mkv",
+            "fichierOriginal": "Despicable.Me.2010.MULTi.VF2.1080p.HDLight.AC3.5.1.H264-LiHDL.mkv",
+            "imdbId": null,
+            "tmdbId": 20352,
+            "tmdbUrl": "https://www.themoviedb.org/movie/20352",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-11-29T22:07:06.940Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 1040,
+                "resolution": "1920x1040",
+                "ratioImage": 1.846,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 5688.704,
+                "bitrateGlobal": 4341111,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Forced : SRT"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Full : SRT"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "ENG Full : SRT"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 1040,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "Despicable Me 5 1_2010_VO_VF.mkv",
+            "titreTmdb": "Moi, moche et méchant",
+            "titreOriginal": "Despicable Me",
+            "langueOriginale": "en",
+            "anneeTmdb": "2010",
+            "dureeTmdb": 95,
+            "descriptionTmdb": "Dans un charmant quartier résidentiel délimité par des clôtures de bois blanc et orné de rosiers fleurissants se dresse une bâtisse noire entourée d’une pelouse en friche. Cette façade sinistre cache un secret : Gru, un méchant vilain, entouré d’une myriade de sous‐fifres et armé jusqu’aux dents, qui, à l’insu du voisinage, complote le plus gros casse de tous les temps : voler la lune (Oui, la lune !)… Gru affectionne toutes sortes de sales joujoux. Il possède une multitude de véhicules de combat aérien et terrestre et un arsenal de rayons immobilisants et rétrécissants avec lesquels il anéantit tous ceux qui osent lui barrer la route… jusqu’au jour où il tombe nez à nez avec trois petites orphelines qui voient en lui quelqu’un de tout à fait différent : un papa. Le plus grand vilain de tous les temps se retrouve confronté à sa plus dure épreuve : trois fillettes prénommées Margo, Édith et Agnès.",
+            "collectionId": 86066,
+            "collectionNom": "Moi, moche et méchant - Saga",
+            "collectionDescription": "Les aventures de Gru et des mignons.",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/wOBgRb2Fa0axJVsW7tQC3oNRLrf.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/86066",
+            "type": "Animation",
+            "studio": null,
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ]
         },
         {
             "id": "detention_secrete",
@@ -23051,35 +23290,103 @@
             "langueOriginale": "en"
         },
         {
-            "id": "tmdb_9335",
+            "id": "le_transporteur_2_2005",
             "titre": "Le Transporteur 2",
             "annee": 2005,
             "langue": [
-                "TBD"
+                "VO",
+                "VF",
+                "VOSTFR"
             ],
-            "taille": 0,
+            "taille": 2299699886,
             "genre": [
                 "Action"
             ],
             "image": "https://image.tmdb.org/t/p/w342/2lD4QVFhDmgxuJ9sQF9rw7bTsy0.jpg",
-            "fichier": null,
-            "nomFichier": null,
+            "fichier": "/Box_Films/Action/Le Transporteur/2005_Le Transporteur 2_VO_VF_VOSTFR.mkv",
+            "nomFichier": "2005_Le Transporteur 2_VO_VF_VOSTFR.mkv",
+            "fichierOriginal": "Le.Transporteur.2.2005.MULTi.VFF.AC3.1080p.HDLight.x264.GHT.mkv",
+            "imdbId": null,
             "tmdbId": 9335,
             "tmdbUrl": "https://www.themoviedb.org/movie/9335",
             "doublonExact": false,
             "doublonProbable": false,
             "groupeDoublon": null,
-            "dateAjout": null,
+            "dateAjout": "2026-11-29T22:01:06.948Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 816,
+                "resolution": "1920x816",
+                "ratioImage": 2.353,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 24,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 5287.439,
+                "bitrateGlobal": 3479491,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 384000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 384000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Full"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "fre",
+                        "titre": "FR Full PGS"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 816,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "Le Transporteur 2_2005_VO_VF.mkv",
             "titreTmdb": "Le Transporteur 2",
             "titreOriginal": "Transporter 2",
-            "anneeTmdb": 2005,
+            "langueOriginale": "en",
+            "anneeTmdb": "2005",
+            "dureeTmdb": 87,
             "descriptionTmdb": "À Miami pour dépanner un ami en vacances, Frank Martin doit conduire un enfant à l'école pendant quelques jours. Mais parce que le père du petit est désormais responsable de la lutte antidrogue, il va se retrouver malgré lui impliqué dans un incroyable complot…",
             "collectionId": 9518,
             "collectionNom": "Le Transporteur - Saga",
+            "collectionDescription": "Suivez les exploits de Frank Martin, un coursier freelance professionnel qui livre des colis sans poser de questions.",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/8hRJlzbK0KYPCEmIPvQoKctIAwc.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/9518",
             "type": "Film",
             "studio": null,
-            "ignoreInCollection": false,
-            "langueOriginale": "en"
+            "languesSousTitres": [
+                "FR"
+            ]
         },
         {
             "id": "tmdb_13387",
@@ -23686,83 +23993,6 @@
             "titreOriginal": "The Aristocats",
             "langueOriginale": "en",
             "fichierNormalise": "Les Aristochats_1970_VF.avi"
-        },
-        {
-            "id": "les_bad_guys_2022",
-            "titre": "Les Bad Guys",
-            "annee": 2022,
-            "langue": [
-                "VF"
-            ],
-            "taille": 805523356,
-            "genre": [
-                "Action"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/et1AcoH8cgEchcT6KdOi5QqKBjj.jpg",
-            "fichier": "/Box_Films/Animation/Les Bad Guys/2022_Les Bad Guys_VF.mkv",
-            "nomFichier": "2022_Les Bad Guys_VF.mkv",
-            "imdbId": null,
-            "tmdbId": 629542,
-            "tmdbUrl": "https://www.themoviedb.org/movie/629542",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": "2023-07-25T19:09:31.522Z",
-            "titreTmdb": "Les Bad Guys",
-            "anneeTmdb": "2022",
-            "dureeTmdb": 93,
-            "descriptionTmdb": "Après toute une vie de braquages légendaires, les criminels notoires M. Loup, M. Serpent, M. Piranha, M. Requin et Mme Tarantule sont enfin capturés. Pour éviter une peine de prison, les animaux hors-la-loi doivent réussir leur plus grande arnaque : devenir des citoyens modèles. Sous la tutelle de leur mentor, le professeur Marmelade, la bande entreprend de faire croire au monde qu'elle est en train de devenir honnête.",
-            "collectionId": 1231053,
-            "collectionNom": "Les Bad Guys - Saga",
-            "type": "Animation",
-            "studio": "DreamWorks",
-            "ignoreInCollection": false,
-            "technique": {
-                "largeur": 720,
-                "hauteur": 304,
-                "resolution": "720x304",
-                "ratioImage": 2.368,
-                "codecVideo": "h264",
-                "profilVideo": "High",
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": 8,
-                "bitrateVideo": null,
-                "framerate": 23.976,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 6007.028,
-                "bitrateGlobal": 1072774,
-                "formatConteneur": "matroska,webm",
-                "audio": [
-                    {
-                        "codec": "aac",
-                        "profil": "LC",
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": null,
-                        "frequence": 48000,
-                        "langue": "fre"
-                    }
-                ],
-                "sousTitres": [
-                    {
-                        "codec": "subrip",
-                        "langue": "fre",
-                        "titre": "Forced"
-                    },
-                    {
-                        "codec": "subrip",
-                        "langue": "fre",
-                        "titre": "French"
-                    }
-                ],
-                "zoneUtile": null
-            },
-            "titreOriginal": "The Bad Guys",
-            "langueOriginale": "en",
-            "fichierNormalise": "2022_Les Bad Guys_VF.mkv"
         },
         {
             "id": "les_confessions_de_stephane_rousseau_utt_2011",
@@ -27633,37 +27863,6 @@
             "descriptionTmdb": "",
             "collectionId": 1241984,
             "collectionNom": "Vaiana - Saga",
-            "type": "Animation",
-            "studio": null,
-            "ignoreInCollection": false,
-            "langueOriginale": "en"
-        },
-        {
-            "id": "tmdb_20352",
-            "titre": "Moi, moche et méchant",
-            "annee": 2010,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 0,
-            "genre": [
-                "Comédie"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/wuhJx9bTbxHfJHeeR3L8uRjAZ7C.jpg",
-            "fichier": null,
-            "nomFichier": null,
-            "tmdbId": 20352,
-            "tmdbUrl": "https://www.themoviedb.org/movie/20352",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": null,
-            "titreTmdb": "Moi, moche et méchant",
-            "titreOriginal": "Despicable Me",
-            "anneeTmdb": 2010,
-            "descriptionTmdb": "Dans un charmant quartier résidentiel délimité par des clôtures de bois blanc et orné de rosiers fleurissants se dresse une bâtisse noire entourée d’une pelouse en friche. Cette façade sinistre cache un secret : Gru, un méchant vilain, entouré d’une myriade de sous‐fifres et armé jusqu’aux dents, qui, à l’insu du voisinage, complote le plus gros casse de tous les temps : voler la lune (Oui, la lune !)… Gru affectionne toutes sortes de sales joujoux. Il possède une multitude de véhicules de combat aérien et terrestre et un arsenal de rayons immobilisants et rétrécissants avec lesquels il anéantit tous ceux qui osent lui barrer la route… jusqu’au jour où il tombe nez à nez avec trois petites orphelines qui voient en lui quelqu’un de tout à fait différent : un papa. Le plus grand vilain de tous les temps se retrouve confronté à sa plus dure épreuve : trois fillettes prénommées Margo, Édith et Agnès.",
-            "collectionId": 86066,
-            "collectionNom": "Moi, moche et méchant - Saga",
             "type": "Animation",
             "studio": null,
             "ignoreInCollection": false,
@@ -37419,6 +37618,80 @@
             "ignoreInCollection": false
         },
         {
+            "id": "the_avengers_destroy_2012",
+            "titre": "The Avengers DesTroY",
+            "annee": 2012,
+            "langue": [
+                "VOSTFR"
+            ],
+            "taille": 1471594496,
+            "genre": [
+                "Science-Fiction"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/ylsAO88v2tF0iXRFojPa0UaAJf1.jpg",
+            "fichier": "/Box_Films/Marvel/Avengers/2012_Avengers_VOSTFR.avi",
+            "nomFichier": "2012_Avengers_VOSTFR.avi",
+            "fichierOriginal": "The.Avengers.2012.PROPER.FASTSUB.VOSTFR.DVDRip.XviD-DesTroY.avi",
+            "imdbId": null,
+            "tmdbId": 24428,
+            "tmdbUrl": "https://www.themoviedb.org/movie/24428",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-11-29T20:04:30.935Z",
+            "technique": {
+                "largeur": 624,
+                "hauteur": 336,
+                "resolution": "624x336",
+                "ratioImage": 1.857,
+                "codecVideo": "mpeg4",
+                "profilVideo": "Advanced Simple Profile",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": null,
+                "bitrateVideo": 1293723,
+                "framerate": 25,
+                "espaceCouleur": null,
+                "transfertCouleur": null,
+                "primairesCouleur": null,
+                "hdr": false,
+                "dureeFichier": 8224.76,
+                "bitrateGlobal": 1431379,
+                "formatConteneur": "avi",
+                "audio": [
+                    {
+                        "codec": "mp3",
+                        "profil": null,
+                        "canaux": 2,
+                        "disposition": "stereo",
+                        "bitrate": 128000,
+                        "frequence": 48000,
+                        "langue": null
+                    }
+                ],
+                "sousTitres": [],
+                "zoneUtile": {
+                    "largeurUtile": 624,
+                    "hauteurUtile": 336,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "The Avengers DesTroY_2012_VOSTFR.avi",
+            "titreTmdb": "Avengers",
+            "titreOriginal": "The Avengers",
+            "langueOriginale": "en",
+            "anneeTmdb": "2012",
+            "dureeTmdb": 145,
+            "descriptionTmdb": "Lorsque la sécurité et l’équilibre de la planète sont menacés par un ennemi d’un genre nouveau, Nick Fury, le directeur du SHIELD, l’agence internationale du maintien de la paix, réunit une équipe pour empêcher le monde de basculer dans le chaos. Partout sur Terre, le recrutement des nouveaux héros dont le monde a besoin commence…",
+            "collectionId": 86311,
+            "collectionNom": "Avengers - Saga",
+            "collectionDescription": "Une série de films de super-héros produite par Marvel Studios qui se base sur l'équipe de super-héros issue de l'univers de Marvel Comics. La série met en scène des super-héros unissant leurs forces pour aider l'organisation de maintien de la paix SHIELD dirigée par Nick Fury.",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/qvWDDPlo2MT7YCU4NSVxCgStxqu.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/86311",
+            "type": "Film",
+            "studio": "Marvel"
+        },
+        {
             "id": "the_avengers_s_v_2012",
             "titre": "The Avengers S V",
             "annee": 2012,
@@ -37486,6 +37759,109 @@
             "titreOriginal": "The Avengers",
             "langueOriginale": "en",
             "fichierNormalise": "2012_Avengers_VF.avi"
+        },
+        {
+            "id": "the_bad_guys_2022",
+            "titre": "The Bad Guys",
+            "annee": 2022,
+            "langue": [
+                "VO",
+                "VF",
+                "VOSTFR"
+            ],
+            "taille": 7629810352,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/et1AcoH8cgEchcT6KdOi5QqKBjj.jpg",
+            "fichier": "/Box_Films/Animation/Les Bad Guys/2022_Les Bad Guys_VO_VF_VOSTFR.mkv",
+            "nomFichier": "2022_Les Bad Guys_VO_VF_VOSTFR.mkv",
+            "fichierOriginal": "The.Bad.Guys.2022.MULTi.1080p.BluRay.x264.AC3-EXTREME.mkv",
+            "imdbId": null,
+            "tmdbId": 629542,
+            "tmdbUrl": "https://www.themoviedb.org/movie/629542",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-11-29T17:55:59.943Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 804,
+                "resolution": "1920x804",
+                "ratioImage": 2.388,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": null,
+                "transfertCouleur": null,
+                "primairesCouleur": null,
+                "hdr": false,
+                "dureeFichier": 6007.008,
+                "bitrateGlobal": 10161212,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 640000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 640000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "Forced"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "French"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 800,
+                    "x": 0,
+                    "y": 2
+                }
+            },
+            "fichierNormalise": "The Bad Guys_2022_VO_VF.mkv",
+            "titreTmdb": "Les Bad Guys",
+            "titreOriginal": "The Bad Guys",
+            "langueOriginale": "en",
+            "anneeTmdb": "2022",
+            "dureeTmdb": 93,
+            "descriptionTmdb": "Après toute une vie de braquages légendaires, les criminels notoires M. Loup, M. Serpent, M. Piranha, M. Requin et Mme Tarantule sont enfin capturés. Pour éviter une peine de prison, les animaux hors-la-loi doivent réussir leur plus grande arnaque : devenir des citoyens modèles. Sous la tutelle de leur mentor, le professeur Marmelade, la bande entreprend de faire croire au monde qu'elle est en train de devenir honnête.",
+            "collectionId": 1231053,
+            "collectionNom": "Les Bad Guys - Saga",
+            "collectionDescription": "Collection de films d'animation des Bad Guys",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/OADNVTiVWT9lcuOSapQ9KlTX1D.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/1231053",
+            "type": "Animation",
+            "studio": null,
+            "languesSousTitres": [
+                "FR"
+            ],
+            "languesAudio": [
+                "EN",
+                "FR"
+            ]
         },
         {
             "id": "the_bad_guys_2_supply_2025",
@@ -41912,35 +42288,104 @@
             "langueOriginale": "ja"
         },
         {
-            "id": "tmdb_533514",
-            "titre": "Violet Evergarden, le film",
+            "id": "violet_evergarden_the_movie_2020",
+            "titre": "Violet Evergarden the Movie",
             "annee": 2020,
             "langue": [
-                "TBD"
+                "VO",
+                "VF",
+                "VOSTFR"
             ],
-            "taille": 0,
+            "taille": 2777458882,
             "genre": [
-                "Science-Fiction"
+                "Drame"
             ],
             "image": "https://image.tmdb.org/t/p/w342/bnRtOkGvrQZFgYuNv2whuRVvJSG.jpg",
-            "fichier": null,
-            "nomFichier": null,
+            "fichier": "/Box_Films/Animation/Violet Evergarden Collection/2020_Violet Evergarden, le film_VO_VF_VOSTFR.mkv",
+            "nomFichier": "2020_Violet Evergarden, le film_VO_VF_VOSTFR.mkv",
+            "fichierOriginal": "Violet.Evergarden.the.Movie.2020.MULTi.1080p.WEB.x264-EXTREME.mkv",
+            "imdbId": null,
             "tmdbId": 533514,
             "tmdbUrl": "https://www.themoviedb.org/movie/533514",
             "doublonExact": false,
             "doublonProbable": false,
             "groupeDoublon": null,
-            "dateAjout": null,
+            "dateAjout": "2026-11-29T20:48:21.933Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 1080,
+                "resolution": "1920x1080",
+                "ratioImage": 1.778,
+                "codecVideo": "h264",
+                "profilVideo": "Main",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 24,
+                "espaceCouleur": null,
+                "transfertCouleur": null,
+                "primairesCouleur": null,
+                "hdr": false,
+                "dureeFichier": 8416.544,
+                "bitrateGlobal": 2639999,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "eac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 640000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "eac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 640000,
+                        "frequence": 48000,
+                        "langue": "jpn"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "French [Forced]"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "French"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 848,
+                    "x": 0,
+                    "y": 116
+                }
+            },
+            "fichierNormalise": "Violet Evergarden the Movie_2020_VO_VF.mkv",
             "titreTmdb": "Violet Evergarden, le film",
             "titreOriginal": "劇場版 ヴァイオレット・エヴァーガーデン",
-            "anneeTmdb": 2020,
+            "langueOriginale": "ja",
+            "anneeTmdb": "2020",
+            "dureeTmdb": 140,
             "descriptionTmdb": "Violet Evergarden est toujours incapable d'oublier Gilbert, son ancien supérieur hiérarchique. Un jour, alors qu'elle reçoit une demande d'un jeune client, CH Postal découvre une lettre sans adresse dans leur entrepôt.",
             "collectionId": 1431054,
             "collectionNom": "Violet Evergarden Collection",
-            "type": "Anime",
-            "studio": null,
-            "ignoreInCollection": false,
-            "langueOriginale": "ja"
+            "collectionDescription": "La guerre opposant Leidenschaftreich à l'Empire Gardarik a finalement pris fin après quatre longues années de conflit.\r Violet, une jeune fille formée dans le seul but de décimer les lignes ennemies, est hospitalisée suite à une violente opération. Après avoir tout perdu, elle se raccroche aux derniers mots du Major, son supérieur hiérarchique, mais sans comprendre leur signification.\r Se remettant de ses blessures, Violet est adoptée par la famille Evergarden mais ne se sentant pas à l'aise dans sa famille d'adoption, elle décide de commencer une nouvelle vie à CH Postal, une entreprise postale.\r Un jour, elle assiste par pur hasard au travail d'une «poupée de souvenirs automatiques», une personne qui retranscrit les pensées et les sentiments d'autrui dans des lettres. Intéressée, Violet commence à travailler en tant que poupée de souvenirs automatiques, un métier qui va lui permettre d'aider ses clients et de comprendre les derniers mots de celui qu'elle aimait.",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/i1GeUWI9CfBVnpl3avGI4lfTCpS.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/1431054",
+            "type": "Animation",
+            "studio": "Autres",
+            "languesAudio": [
+                "EN",
+                "FR"
+            ]
         },
         {
             "id": "tmdb_253",
@@ -64160,7 +64605,9 @@
         608,
         9359,
         8909,
-        2085
+        2085,
+        24428,
+        610892
     ],
     "stockage": [
         {

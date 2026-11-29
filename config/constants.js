@@ -28,6 +28,16 @@ const FILTER_AJOUTS = Object.fromEntries(
   ]),
 );
 
+const FILTER_ACTIONS = [
+  "Nouveautés",
+  "À télécharger",
+  "À compléter",
+  "Manquants",
+  "À déplacer",
+  "Doublons",
+  "Erreurs",
+];
+
 const FILTER_TYPES = ["Animation", "Anime", "Film", "Spectacle"];
 const FILTER_GENRES = [
   "Action",
@@ -81,6 +91,7 @@ function loadSidebarState() {
   return loadFilterState("sidebarState", {
     ajoutsExpanded: false,
     storageExpanded: false,
+    actionsExpanded: false,
     genreExpanded: false,
     typeExpanded: false,
     studioExpanded: false,
@@ -119,6 +130,9 @@ function renderSidebarFilters(containerId, values, dataAttribute, allLabel) {
           if (value === "Moyenne") qualityClass = " film-technical-medium";
           if (value === "Basse") qualityClass = " film-technical-low";
         }
+        if (dataAttribute === "actions") {
+          return `<button class="sidebar-link" data-${dataAttribute}="${value}"><span style="color: #ffffff; font-weight: 700; font-size: 1.05em;">0</span> ${value}</button>`;
+        }
         return `<button class="sidebar-link${qualityClass}" data-${dataAttribute}="${value}">${value}</button>`;
       })
       .join("");
@@ -130,6 +144,12 @@ function renderAllSidebarFilters(tousValue) {
     FILTER_AJOUTS[currentPage],
     "ajouts",
     tousValue,
+  );
+  renderSidebarFilters(
+    "actionsFilters",
+    FILTER_ACTIONS,
+    "actions",
+    "Aucune action",
   );
   renderSidebarFilters(
     "genreFilters",
@@ -350,6 +370,9 @@ function initFiltersSidebar(ecran) {
   document.querySelectorAll(".sidebar-link[data-ajouts]").forEach((button) => {
     button.onclick = () => selectAjouts(button.dataset.ajouts);
   });
+  document.querySelectorAll(".sidebar-link[data-actions]").forEach((button) => {
+    button.onclick = () => selectAjouts(button.dataset.actions);
+  });
   document.querySelectorAll(".sidebar-link[data-genre]").forEach((button) => {
     button.onclick = () => selectGenre(button.dataset.genre);
   });
@@ -372,6 +395,9 @@ function initFiltersSidebar(ecran) {
     .querySelector(`.sidebar-link[data-ajouts="${currentAjouts}"]`)
     ?.classList.add("active");
   document
+    .querySelector(`.sidebar-link[data-actions="${currentAjouts}"]`)
+    ?.classList.add("active");
+  document
     .querySelector(`.sidebar-link[data-genre="${currentGenre}"]`)
     ?.classList.add("active");
   document
@@ -388,9 +414,14 @@ function initFiltersSidebar(ecran) {
     ?.classList.add("active");
 
   const state = loadSidebarState();
+  state.actionsExpanded = false;
+  saveSidebarState(state);
 
   if (!state.ajoutsExpanded) {
     document.getElementById("ajoutsFilters")?.classList.add("hidden");
+  }
+  if (!state.actionsExpanded) {
+    document.getElementById("actionsFilters")?.classList.add("hidden");
   }
   if (!state.storageExpanded) {
     document.getElementById("storageActions")?.classList.add("hidden");
@@ -418,6 +449,17 @@ function initFiltersSidebar(ecran) {
       actions.classList.toggle("hidden");
       const state = loadSidebarState();
       state.storageExpanded = !actions.classList.contains("hidden");
+      saveSidebarState(state);
+    };
+  }
+
+  const actionsTitle = document.getElementById("actionsTitle");
+  if (actionsTitle) {
+    actionsTitle.onclick = () => {
+      const items = document.getElementById("actionsFilters");
+      items.classList.toggle("hidden");
+      const state = loadSidebarState();
+      state.actionsExpanded = !items.classList.contains("hidden");
       saveSidebarState(state);
     };
   }
@@ -470,6 +512,7 @@ function initFiltersSidebar(ecran) {
 
   setupHoverExpand("ajoutsTitle", "ajoutsFilters", "ajoutsExpanded");
   setupHoverExpand("storageTitle", "storageActions", "storageExpanded");
+  setupHoverExpand("actionsTitle", "actionsFilters", "actionsExpanded");
   setupHoverExpand("genreTitle", "genreFilters", "genreExpanded");
   setupHoverExpand("typeTitle", "typeFilters", "typeExpanded");
   setupHoverExpand("studioTitle", "studioFilters", "studioExpanded");
@@ -525,8 +568,10 @@ function selectAjouts(ajouts) {
         language: "all",
         quality: "all",
       });
-      window.location.href = "collections.html";
-      return;
+      if (ajouts !== "all") {
+        window.location.href = "collections.html";
+        return;
+      }
     }
   } else if (!stayOnTools && currentPage !== "films") {
     setActiveFilmsContext();
@@ -538,8 +583,10 @@ function selectAjouts(ajouts) {
       language: "all",
       quality: "all",
     });
-    window.location.href = "films.html";
-    return;
+    if (ajouts !== "all") {
+      window.location.href = "films.html";
+      return;
+    }
   }
 
   document.querySelectorAll(".sidebar-link[data-ajouts]").forEach((button) => {
@@ -583,6 +630,12 @@ function selectAjouts(ajouts) {
   state.ajoutsExpanded = false;
   saveSidebarState(state);
   updateSidebarTitle("ajoutsTitle", "SELECTION", currentAjouts);
+
+  document.getElementById("actionsFilters")?.classList.add("hidden");
+  state.actionsExpanded = false;
+  saveSidebarState(state);
+  updateSidebarTitle("actionsTitle", "ACTIONS", currentAjouts);
+
   if (typeof updateStatsHighlight === "function") {
     updateStatsHighlight();
   }

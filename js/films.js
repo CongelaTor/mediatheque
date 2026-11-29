@@ -77,6 +77,7 @@ async function initFilmsPage() {
     }
   }
   updateSidebarTitle("ajoutsTitle", "SELECTION", currentAjouts);
+  updateSidebarTitle("actionsTitle", "ACTIONS", currentAjouts);
   updateSidebarTitle("genreTitle", "GENRE", currentGenre);
   updateSidebarTitle("typeTitle", "TYPE", currentType);
   updateSidebarTitle("studioTitle", "STUDIO", currentStudio);
