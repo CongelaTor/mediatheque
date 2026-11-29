@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "dateDernierScan": "2026-11-28T22:06:33.645Z",
+    "dateDernierScan": "2026-11-29T10:42:42.702Z",
     "collections": [
         {
             "collectionId": 645,
@@ -2844,6 +2844,91 @@
             ]
         },
         {
+            "id": "ant_man_and_the_wasp_quantumania_slay3r_2023",
+            "titre": "Ant Man and the Wasp Quantumania Slay3R",
+            "annee": 2023,
+            "langue": [
+                "VO",
+                "VF"
+            ],
+            "taille": 10358086493,
+            "genre": null,
+            "image": null,
+            "fichier": "/Box_Films/- Nouveaux/Ant.Man.and.the.Wasp.Quantumania.2023.MULTi.1080p.WEB-DL.x264-Slay3R.mkv",
+            "nomFichier": "Ant.Man.and.the.Wasp.Quantumania.2023.MULTi.1080p.WEB-DL.x264-Slay3R.mkv",
+            "fichierOriginal": "Ant.Man.and.the.Wasp.Quantumania.2023.MULTi.1080p.WEB-DL.x264-Slay3R.mkv",
+            "imdbId": null,
+            "tmdbId": null,
+            "tmdbUrl": null,
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-11-29T02:36:28.866Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 804,
+                "resolution": "1920x804",
+                "ratioImage": 2.388,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 7474.144,
+                "bitrateGlobal": 11086847,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 384000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "eac3",
+                        "profil": "Dolby Digital Plus + Dolby Atmos",
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 768000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "Forced"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "Full"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "Full"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 800,
+                    "x": 0,
+                    "y": 2
+                }
+            },
+            "fichierNormalise": "Ant Man and the Wasp Quantumania Slay3R_2023_VO_VF.mkv"
+        },
+        {
             "id": "antitrust",
             "titre": "Antitrust",
             "annee": null,
@@ -3939,6 +4024,113 @@
             "studio": "Marvel",
             "ignoreInCollection": false,
             "langueOriginale": "en"
+        },
+        {
+            "id": "avengers_age_of_ultron_2015",
+            "titre": "Avengers Age of Ultron",
+            "annee": 2015,
+            "langue": [
+                "TBD"
+            ],
+            "taille": 3610378591,
+            "genre": null,
+            "image": null,
+            "fichier": "/Box_Films/- Nouveaux/Avengers.Age.of.Ultron.2015.1080p.Bluray.AV1.Opus.Multi4-dAV1nci.mkv",
+            "nomFichier": "Avengers.Age.of.Ultron.2015.1080p.Bluray.AV1.Opus.Multi4-dAV1nci.mkv",
+            "fichierOriginal": "Avengers.Age.of.Ultron.2015.1080p.Bluray.AV1.Opus.Multi4-dAV1nci.mkv",
+            "imdbId": null,
+            "tmdbId": null,
+            "tmdbUrl": null,
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-11-29T05:53:34.645Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 804,
+                "resolution": "1920x804",
+                "ratioImage": 2.388,
+                "codecVideo": "av1",
+                "profilVideo": "Main",
+                "pixelFormat": "yuv420p10le",
+                "bitsParComposante": null,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": null,
+                "transfertCouleur": null,
+                "primairesCouleur": null,
+                "hdr": false,
+                "dureeFichier": 8478.768,
+                "bitrateGlobal": 3406512,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "opus",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1",
+                        "bitrate": null,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    },
+                    {
+                        "codec": "opus",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1",
+                        "bitrate": null,
+                        "frequence": 48000,
+                        "langue": "spa"
+                    },
+                    {
+                        "codec": "opus",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1",
+                        "bitrate": null,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "opus",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1",
+                        "bitrate": null,
+                        "frequence": 48000,
+                        "langue": "ger"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "eng",
+                        "titre": "English (SDH)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "spa",
+                        "titre": "Spanish"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "fre",
+                        "titre": "French"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "ger",
+                        "titre": "German"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 800,
+                    "x": 0,
+                    "y": 2
+                }
+            },
+            "fichierNormalise": "Avengers Age of Ultron_2015_TBD.mkv"
         },
         {
             "id": "avengers_age_of_ultron_multi4_dav1nci_2015",
@@ -7007,6 +7199,109 @@
             "type": "Film",
             "studio": "Marvel",
             "fichierNormalise": "2011_Captain America First Avenger_VF.avi"
+        },
+        {
+            "id": "captain_america_the_first_avenger_2011",
+            "titre": "Captain America The First Avenger ( )",
+            "annee": 2011,
+            "langue": [
+                "TBD"
+            ],
+            "taille": 3580549868,
+            "genre": null,
+            "image": null,
+            "fichier": "/Box_Films/- Nouveaux/Captain America The First Avenger (2011) VF2-ENG AC3 BluRay 1080p x264.GHT.mkv",
+            "nomFichier": "Captain America The First Avenger (2011) VF2-ENG AC3 BluRay 1080p x264.GHT.mkv",
+            "fichierOriginal": "Captain America The First Avenger (2011) VF2-ENG AC3 BluRay 1080p x264.GHT.mkv",
+            "imdbId": null,
+            "tmdbId": null,
+            "tmdbUrl": null,
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-11-29T07:22:45.642Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 816,
+                "resolution": "1920x816",
+                "ratioImage": 2.353,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 7451.699,
+                "bitrateGlobal": 3844009,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Forced"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Forced Colored"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Full"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "ENG Forced"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "ENG Full"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 816,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "Captain America The First Avenger ( )_2011_TBD.mkv"
         },
         {
             "id": "cars",
@@ -34782,6 +35077,100 @@
             "collectionImage": "https://image.tmdb.org/t/p/w500/mW2jg5bQjfY4oTzmdUNpqrY9GGB.jpg",
             "collectionTmdbUrl": "https://www.themoviedb.org/collection/556",
             "ignoreInCollection": false
+        },
+        {
+            "id": "spider_man_3_multi_truefrench_2007",
+            "titre": "Spider Man 3 ( )MULTI(TrueFrench)",
+            "annee": 2007,
+            "langue": [
+                "VF"
+            ],
+            "taille": 4080714150,
+            "genre": null,
+            "image": null,
+            "fichier": "/Box_Films/- Nouveaux/Spider Man 3 (2007)MULTI(TrueFrench) AC3.HDLight.1080p x264-T911.mkv",
+            "nomFichier": "Spider Man 3 (2007)MULTI(TrueFrench) AC3.HDLight.1080p x264-T911.mkv",
+            "fichierOriginal": "Spider Man 3 (2007)MULTI(TrueFrench) AC3.HDLight.1080p x264-T911.mkv",
+            "imdbId": null,
+            "tmdbId": null,
+            "tmdbUrl": null,
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-11-29T06:42:54.841Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 800,
+                "resolution": "1920x800",
+                "ratioImage": 2.4,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 8351.296,
+                "bitrateGlobal": 3909059,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Forced"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Full"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "ENG Full"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "fre",
+                        "titre": "FR Full PGS"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "eng",
+                        "titre": "ENG Full SDH PGS"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 800,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "Spider Man 3 ( )MULTI(TrueFrench)_2007_VF.mkv"
         },
         {
             "id": "spider_man_brand_new_day_5_1_2026",
@@ -64119,7 +64508,7 @@
     "stockage": [
         {
             "lecteur": "Y",
-            "espaceLibre": 219915730944,
+            "espaceLibre": 201220284416,
             "capaciteTotale": 2000396742656
         },
         {

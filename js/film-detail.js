@@ -28,6 +28,12 @@ async function initFilmDetailPage() {
   await loadCatalog();
   await loadFilmSearchConfig();
   initFiltersSidebar();
+  updateSidebarTitle("ajoutsTitle", "SELECTION", currentAjouts);
+  updateSidebarTitle("genreTitle", "GENRE", currentGenre);
+  updateSidebarTitle("typeTitle", "TYPE", currentType);
+  updateSidebarTitle("studioTitle", "STUDIO", currentStudio);
+  updateSidebarTitle("languageTitle", "LANGUE", currentLanguage);
+  updateSidebarTitle("qualityTitle", "QUALITÉ", currentQuality);
   const globalFilms = new Set();
   for (const film of catalog.films) {
     if (!film.fichier && !film.nomFichier) {

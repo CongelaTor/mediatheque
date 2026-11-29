@@ -224,9 +224,14 @@ function renderFilms() {
     : null;
   if (collectionName) {
     setText("filmsCount", `${collectionName.replace(/\s*-\s*saga$/i, "")}`);
+    const filmsCountLabel = `${films.length} film${films.length > 1 ? "s" : ""}`;
+    const studioLabel =
+      currentStudio === "Autres" ? "Autres studios" : `Studio ${currentStudio}`;
     setText(
       "filmsSubtitle",
-      `${films.length} film${films.length > 1 ? "s" : ""}`,
+      currentStudio !== "all"
+        ? `${studioLabel} (${filmsCountLabel})`
+        : filmsCountLabel,
     );
     const collection = (catalog.collections || []).find(
       (item) => String(item.collectionId) === window.selectedCollectionId,
@@ -340,11 +345,15 @@ function renderFilms() {
   } else {
     setText("filmsCount", `${films.length} film${films.length > 1 ? "s" : ""}`);
     const subtitleLabel =
-      currentAjouts === "Nouveautés" ||
-      currentAjouts === "À télécharger" ||
-      currentAjouts === "Manquants"
-        ? currentAjouts
-        : "Hors collections";
+      currentStudio !== "all"
+        ? currentStudio === "Autres"
+          ? "Autres studios"
+          : `Studio ${currentStudio}`
+        : currentAjouts === "Nouveautés" ||
+            currentAjouts === "À télécharger" ||
+            currentAjouts === "Manquants"
+          ? currentAjouts
+          : "Hors collections";
     setText("filmsSubtitle", subtitleLabel);
   }
   for (const film of films) {

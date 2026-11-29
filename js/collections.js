@@ -278,9 +278,14 @@ function renderCollections() {
     "collectionsCount",
     `${collectionList.length} collection${collectionList.length > 1 ? "s" : ""}`,
   );
+  const filmsCountLabel = `${uniqueFilms.size} film${uniqueFilms.size > 1 ? "s" : ""}`;
+  const studioLabel =
+    currentStudio === "Autres" ? "Autres studios" : `Studio ${currentStudio}`;
   setText(
     "collectionsFilmsCount",
-    `${uniqueFilms.size} film${uniqueFilms.size > 1 ? "s" : ""}`,
+    currentStudio !== "all"
+      ? `${studioLabel} (${filmsCountLabel})`
+      : filmsCountLabel,
   );
 
   for (const collection of collectionList) {
