@@ -45,6 +45,7 @@ async function initFilmsPage() {
   currentStudio = state.studio ?? "all";
   currentLanguage = state.language ?? "all";
   currentQuality = state.quality ?? "all";
+  sortRecent = Boolean(state.sortRecent);
 
   window.selectedCollectionId = isCollectionContextActive()
     ? sessionStorage.getItem("selectedCollectionId")
@@ -93,6 +94,7 @@ async function initFilmsPage() {
   if (window.selectedCollectionId && backToCollectionsButton) {
     backToCollectionsButton.classList.remove("hidden");
     searchInput.classList.add("hidden");
+    document.getElementById("sortRecentButton")?.classList.add("hidden");
 
     backToCollectionsButton.onclick = () => {
       window.location.href = "collections.html";
@@ -198,6 +200,11 @@ function renderFilms() {
       const titreB = b.titreTmdb || b.titre;
       return titreA.localeCompare(titreB, "fr");
     });
+  } else if (sortRecent) {
+    films = films.sort(
+      (a, b) =>
+        new Date(b.dateAjout).getTime() - new Date(a.dateAjout).getTime(),
+    );
   } else if (currentStudio !== "all") {
     films = films.sort((a, b) => {
       const anneeA = a.anneeTmdb || a.annee || 0;
@@ -209,11 +216,6 @@ function renderFilms() {
       const titreB = b.titreTmdb || b.titre;
       return titreA.localeCompare(titreB, "fr");
     });
-  } else if (currentAjouts === "Récents") {
-    films = films.sort(
-      (a, b) =>
-        new Date(b.dateAjout).getTime() - new Date(a.dateAjout).getTime(),
-    );
   } else {
     films = films.sort((a, b) =>
       (a.titreTmdb || a.titre).localeCompare(b.titreTmdb || b.titre, "fr"),
@@ -368,9 +370,6 @@ function filmMatchesAjouts(film) {
   }
   if (currentAjouts === "Nouveautés") {
     return isFilmNouveaute(film);
-  }
-  if (currentAjouts === "Récents") {
-    return true;
   }
   if (currentAjouts === "Doublons") {
     return (

@@ -18,7 +18,7 @@
             <section id="page-films" class="page active">
                 <div class="layout">
                     <aside class="sidebar">
-                        <div class="sidebar-title">Statistiques</div>
+                        <div class="sidebar-title">Sélection</div>
                         <div class="sidebar-stat">
                             <span id="sideCollections">0</span> Collections</div>
                         <div class="sidebar-stat">
@@ -27,10 +27,16 @@
                             <span id="sideNouveautes">0</span> Nouveautés</div>
                         <div class="sidebar-stat">
                             <span id="sideNouveaux">0</span> Nouveaux</div>
+                        <div class="sidebar-stat">
+                            <span id="sideNouveaux">0</span> Nouveaux</div>
                         <div class="sidebar-stat" style="cursor: pointer;">
                             <span id="sideTelechargements">0</span> À télécharger</div>
                         <div class="sidebar-stat" style="cursor: pointer;">
                             <span id="sideManquants">0</span> Manquants</div>
+                        <div class="sidebar-stat">
+                            <span id="sideADeplacer">0</span> À déplacer</div>
+                        <div class="sidebar-stat">
+                            <span id="sideDoublons">0</span> Doublons</div>
                         <div class="sidebar-stat">
                             <span id="sideErreurs">0</span> Erreurs</div>
                         <div class="sidebar-section"></div>
@@ -42,20 +48,6 @@
                             <div class="sidebar-stat" style="cursor: pointer;" onclick="reloadCatalog('films')">Scan des films</div>                  
                             <div class="sidebar-stat" style="cursor: pointer;" onclick="reloadCatalog('nouveaux')">Scan rapide</div>                  
                         </div>
-                        <div class="sidebar-section"></div>
-
-                        <div class="sidebar-title" id="ajoutsTitle">Selection</div>
-                        <div id="ajoutsFilters">
-                            <button class="sidebar-link" data-ajouts="all"
-                                onclick="selectAjouts('all')">Tous les films</button>
-                            <button class="sidebar-link" data-ajouts="Nouveautés"
-                                onclick="selectAjouts('Nouveautés')">Nouveautés</button>
-                            <button class="sidebar-link" data-ajouts="Récents"
-                                onclick="selectAjouts('Récents')">Récents</button>
-                            <button class="sidebar-link" data-ajouts="Erreurs"
-                                onclick="selectAjouts('À corriger')">À corriger</button>
-                            <button class="sidebar-link" data-ajouts="À déplacer"
-                                onclick="selectAjouts('À déplacer')">À déplacer</button>                        </div>
                         <div class="sidebar-section"></div>
 
                         <div class="sidebar-title" id="genreTitle">Genre</div>
@@ -84,12 +76,18 @@
                                 <h1 id="filmsCount">Tools</h1>
                                 <p id="filmsSubtitle">Correction rapide des films</p>
                             </div>
-                            <input id="searchInput"
-                                class="search-input"
-                                type="search"
-                                autocomplete="off"
-                                placeholder="Filtrer..."
-                                oninput="handleSearch()">
+                            <div class="header-search-group">
+                                <button id="sortRecentButton"
+                                    class="sort-button"
+                                    type="button"
+                                    title="Trier par ajouts récents"></button>
+                                <input id="searchInput"
+                                    class="search-input"
+                                    type="search"
+                                    autocomplete="off"
+                                    placeholder="Filtrer..."
+                                    oninput="handleSearch()">
+                            </div>
                         </div>
       
                         <div id="languageFilters" class="language-filters tools-sticky-bar">

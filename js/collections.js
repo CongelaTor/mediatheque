@@ -59,6 +59,7 @@ async function initCollectionsPage() {
   currentType = state.type ?? "all";
   currentStudio = state.studio ?? "all";
   currentQuality = state.quality ?? "all";
+  sortRecent = Boolean(state.sortRecent);
 
   updateSidebarTitle("ajoutsTitle", "SELECTION", currentAjouts);
   updateSidebarTitle("genreTitle", "GENRE", currentGenre);
@@ -242,7 +243,7 @@ function renderCollections() {
       );
     })
     .sort((a, b) => {
-      if (currentAjouts === "Récents") {
+      if (sortRecent) {
         const timeA = getCollectionLatestDate(a);
         const timeB = getCollectionLatestDate(b);
         if (timeA !== timeB) {

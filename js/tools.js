@@ -13,6 +13,7 @@ async function initToolsPage() {
   currentStudio = state.studio ?? "all";
   currentLanguage = state.language ?? "all";
   currentQuality = state.quality ?? "all";
+  sortRecent = Boolean(state.sortRecent);
   updateUserGreeting();
   await isMediaServerAvailable();
   await loadCatalog();
@@ -258,15 +259,18 @@ function getSelectedLanguages() {
   );
 }
 
-function filmMatchesAjouts(fichier) {
+function filmMatchesAjouts(fichier, duplicateGroupKeys = null) {
   if (currentAjouts === "all") {
     return true;
   }
   if (currentAjouts === "Nouveautés") {
     return isFilmNouveaute(fichier);
   }
-  if (currentAjouts === "Récents") {
-    return true;
+  if (currentAjouts === "Nouveaux") {
+    return isFilmNouveau(fichier);
+  }
+  if (currentAjouts === "Doublons") {
+    return Boolean(duplicateGroupKeys?.has(getFilmGroupKey(fichier)));
   }
   if (currentAjouts === "Erreurs") {
     return (
@@ -429,9 +433,28 @@ function findUnknownGenres() {
 
 function renderTools() {
   const container = document.getElementById("toolsContainer");
+  let duplicateGroupKeys = null;
+  if (currentAjouts === "Doublons") {
+    const groups = new Map();
+    for (const film of catalog.films) {
+      if (!film.fichier && !film.nomFichier) {
+        continue;
+      }
+      const key = getFilmGroupKey(film);
+      if (!groups.has(key)) {
+        groups.set(key, []);
+      }
+      groups.get(key).push(film);
+    }
+    duplicateGroupKeys = new Set(
+      [...groups.entries()]
+        .filter(([, files]) => isFilmGroupDuplicate(files))
+        .map(([key]) => key),
+    );
+  }
   let fichiers = catalog.films
     .filter((fichier) => fichier.fichier !== null)
-    .filter((fichier) => filmMatchesAjouts(fichier))
+    .filter((fichier) => filmMatchesAjouts(fichier, duplicateGroupKeys))
     .filter((fichier) => filmMatchesGenre(fichier))
     .filter((fichier) => filmMatchesType(fichier))
     .filter((fichier) => filmMatchesStudio(fichier))
@@ -453,7 +476,7 @@ function renderTools() {
       return titre.includes(filtre) || chemin.includes(filtre);
     });
 
-  if (currentAjouts === "Récents") {
+  if (sortRecent) {
     fichiers = fichiers.sort(
       (a, b) =>
         new Date(b.dateAjout).getTime() - new Date(a.dateAjout).getTime(),

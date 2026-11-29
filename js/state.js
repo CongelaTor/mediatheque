@@ -10,6 +10,7 @@ let currentType = "all";
 let currentStudio = "all";
 let currentLanguage = "all";
 let currentQuality = "all";
+let sortRecent = false;
 
 let currentSearch = "";
 
@@ -107,6 +108,7 @@ function saveSidebarFiltersState(changes = {}) {
     studio: currentStudio,
     language: currentLanguage,
     quality: currentQuality,
+    sortRecent,
     languages: [...document.querySelectorAll(".language-button.active")].map(
       (button) => button.dataset.language,
     ),
@@ -133,6 +135,7 @@ function saveToolsFiltersState() {
     state.studio = currentStudio;
     state.language = currentLanguage;
     state.quality = currentQuality;
+    state.sortRecent = sortRecent;
     localStorage.setItem(getSidebarFiltersStateKey(), JSON.stringify(state));
   }
 

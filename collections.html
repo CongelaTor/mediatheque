@@ -17,17 +17,23 @@
             <section id="page-collections" class="page active">
                 <div class="layout">
                     <aside class="sidebar">
-                        <div class="sidebar-title">Statistiques</div>
+                        <div class="sidebar-title">Sélection</div>
                         <div class="sidebar-stat">
                             <span id="sideCollections">0</span> Collections</div>
                         <div class="sidebar-stat">
                             <span id="sideFilms">0</span> Films</div>
-                        <div class="sidebar-stat" style="cursor: pointer;" onclick="openFilmsNouveautes()">
+                        <div class="sidebar-stat" style="cursor: pointer;">
                             <span id="sideNouveautes">0</span> Nouveautés</div>
                         <div class="sidebar-stat" style="cursor: pointer;">
                             <span id="sideTelechargements">0</span> À télécharger</div>
+                        <div class="sidebar-stat">
+                            <span id="sideACompleter">0</span> À compléter</div>
                         <div class="sidebar-stat" style="cursor: pointer;">
                             <span id="sideManquants">0</span> Manquants</div>
+                        <div class="sidebar-stat">
+                            <span id="sideDoublons">0</span> Doublons</div>
+                        <div class="sidebar-stat">
+                            <span id="sideErreurs">0</span> Erreurs</div>                            
                         <div class="sidebar-section"></div>
 
                         <div class="sidebar-title" id="storageTitle">Espace disponible</div>
@@ -39,10 +45,6 @@
                         </div>
                         <div class="sidebar-section"></div>
 
-                        <div class="sidebar-title" id="ajoutsTitle">Selection</div>
-                        <div id="ajoutsFilters"></div>
-                        <div class="sidebar-section"></div>
-                        
                         <div class="sidebar-title" id="genreTitle">Genre</div>
                         <div id="genreFilters"></div>
                         <div class="sidebar-section"></div>
@@ -69,12 +71,18 @@
                                 <h1 id="collectionsCount">0 collection</h1>
                                 <p id="collectionsFilmsCount">0 film</p>
                             </div>
-                            <input id="searchInput"
-                                class="search-input"
-                                type="search"
-                                autocomplete="off"
-                                placeholder="Filtrer..."
-                                oninput="handleSearch()">
+                            <div class="header-search-group">
+                                <button id="sortRecentButton"
+                                    class="sort-button"
+                                    type="button"
+                                    title="Trier par ajouts récents"></button>
+                                <input id="searchInput"
+                                    class="search-input"
+                                    type="search"
+                                    autocomplete="off"
+                                    placeholder="Filtrer..."
+                                    oninput="handleSearch()">
+                            </div>
                         </div>
 
                         <div id="collectionsGrid" class="cards-grid"></div>

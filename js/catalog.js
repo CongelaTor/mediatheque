@@ -100,6 +100,72 @@ function isFilmNouveaute(film) {
   return !film.titreTmdb || isFilmNouveau(film);
 }
 
+function getFilmGroupKey(film) {
+  return film.tmdbId
+    ? `tmdb:${film.tmdbId}`
+    : `title:${film.titre}|${film.annee || ""}`;
+}
+
+function isFilmGroupDuplicate(files) {
+  const hasExactDuplicate = files.some((file) => file.doublonExact);
+  const hasVoVfFile = files.some((file) => {
+    const audioLanguages = Array.isArray(file.languesAudio)
+      ? file.languesAudio
+      : Array.isArray(file.technique?.audio)
+        ? file.technique.audio.map((track) => track.langue).filter(Boolean)
+        : [];
+    return (
+      (Array.isArray(file.langue) &&
+        file.langue.includes("VO") &&
+        file.langue.includes("VF")) ||
+      (audioLanguages.includes("eng") && audioLanguages.includes("fre"))
+    );
+  });
+  return (
+    hasExactDuplicate ||
+    (hasVoVfFile && files.length > 1) ||
+    files.length >= FILTER_DOUBLONS_NB_FICHIERS
+  );
+}
+
+function bindStatFilterRow(elementId, count, options = {}) {
+  const element = document.getElementById(elementId);
+  if (!element) {
+    return;
+  }
+  if (count !== null && count !== undefined) {
+    setText(elementId, count);
+    if (options.singularLabel && element.nextSibling) {
+      const pluralLabel = options.pluralLabel || options.singularLabel;
+      element.nextSibling.textContent =
+        count > 1 ? ` ${pluralLabel}` : ` ${options.singularLabel}`;
+    }
+  }
+  const statRow = element.closest(".sidebar-stat");
+  if (!statRow) {
+    return;
+  }
+  const shouldHide = Boolean(options.hideWhenZero) && count === 0;
+  statRow.style.display = shouldHide ? "none" : "";
+  if (shouldHide || !options.ajouts) {
+    statRow.style.cursor = "default";
+    statRow.title = "";
+    statRow.onclick = null;
+    return;
+  }
+  statRow.style.cursor = "pointer";
+  statRow.title = options.title || "";
+  statRow.onclick = () => {
+    if (typeof options.onClick === "function") {
+      options.onClick();
+      return;
+    }
+    if (typeof selectAjouts === "function") {
+      selectAjouts(options.ajouts);
+    }
+  };
+}
+
 function updateStats() {
   if (!catalog) {
     return;
@@ -214,6 +280,113 @@ function updateStats() {
   }
   const manquantsCount = missingFilms.size;
 
+  const aCompleterCount =
+    currentPage === "series"
+      ? catalog.series.filter((serie) => serie.hasMissingEpisodes).length
+      : collectionList.filter((films) => {
+          const eligibleFilms = new Set();
+          const ownedFilms = new Set();
+          for (const film of films) {
+            const key = getFilmGroupKey(film);
+            const isFutureFilm =
+              film.anneeTmdb !== null &&
+              film.anneeTmdb !== undefined &&
+              Number(film.anneeTmdb) >= currentYear;
+            if (!isFutureFilm && !film.ignoreInCollection) {
+              eligibleFilms.add(key);
+            }
+            if (film.nomFichier) {
+              ownedFilms.add(key);
+            }
+          }
+          return [...eligibleFilms].some((key) => !ownedFilms.has(key));
+        }).length;
+
+  let aDeplacerCount = 0;
+  if (typeof filmNormalization !== "undefined") {
+    if (currentPage === "tools") {
+      aDeplacerCount = catalog.films.filter((file) => {
+        if (!file.fichier) {
+          return false;
+        }
+        const normalizedPath = filmNormalization.getNormalizedFilmPath(file);
+        return normalizedPath && file.fichier !== normalizedPath;
+      }).length;
+    } else {
+      const moveGroups = new Map();
+      for (const file of catalog.films) {
+        if (!file.fichier && !file.nomFichier) {
+          continue;
+        }
+        const key = getFilmGroupKey(file);
+        if (!moveGroups.has(key)) {
+          moveGroups.set(key, []);
+        }
+        moveGroups.get(key).push(file);
+      }
+      aDeplacerCount = [...moveGroups.values()].filter((files) =>
+        files.some((file) => {
+          const normalizedPath = filmNormalization.getNormalizedFilmPath(file);
+          return (
+            file.fichier &&
+            file.fichier.replaceAll("\\", "/") !==
+              normalizedPath?.replaceAll("\\", "/")
+          );
+        }),
+      ).length;
+    }
+  }
+
+  const allFileGroups = new Map();
+  for (const film of catalog.films) {
+    if (!film.fichier && !film.nomFichier) {
+      continue;
+    }
+    const key = getFilmGroupKey(film);
+    if (!allFileGroups.has(key)) {
+      allFileGroups.set(key, []);
+    }
+    allFileGroups.get(key).push(film);
+  }
+  let doublonsCount = 0;
+  if (currentPage === "collections") {
+    doublonsCount = collectionList.filter((films) => {
+      const colGroups = new Map();
+      for (const film of films) {
+        if (!film.fichier && !film.nomFichier) {
+          continue;
+        }
+        const key = getFilmGroupKey(film);
+        if (!colGroups.has(key)) {
+          colGroups.set(key, []);
+        }
+        colGroups.get(key).push(film);
+      }
+      return [...colGroups.values()].some(isFilmGroupDuplicate);
+    }).length;
+  } else if (currentPage === "tools") {
+    doublonsCount = catalog.films.filter(
+      (file) =>
+        file.fichier &&
+        isFilmGroupDuplicate(allFileGroups.get(getFilmGroupKey(file)) || []),
+    ).length;
+  } else {
+    const outsideGroups = new Map();
+    for (const file of filmsOutsideCollections) {
+      const key = getFilmGroupKey(file);
+      if (!outsideGroups.has(key)) {
+        outsideGroups.set(key, []);
+      }
+      outsideGroups.get(key).push(file);
+    }
+    doublonsCount = [...outsideGroups.values()].filter(
+      isFilmGroupDuplicate,
+    ).length;
+  }
+
+  const erreursCount =
+    typeof getMetadataErrorCount === "function" ? getMetadataErrorCount() : 0;
+
   const seriesCount = catalog.series.length;
   const episodesCount = countEpisodes();
 
@@ -245,190 +418,101 @@ function updateStats() {
   }
   setText("statSeries", seriesCount);
   setText("statEpisodes", episodesCount);
-  setText("sideFilms", filmsCount);
-  const sideNouveautesTextEl = document.getElementById("sideNouveautes");
-  if (sideNouveautesTextEl) {
-    setText("sideNouveautes", nouveautesCount);
-    sideNouveautesTextEl.nextSibling.textContent =
-      nouveautesCount > 1 ? " Nouveautés" : " Nouveauté";
-  }
-  const sideNouveauxTextEl = document.getElementById("sideNouveaux");
-  if (sideNouveauxTextEl) {
-    setText("sideNouveaux", nouveauxCount);
-    sideNouveauxTextEl.nextSibling.textContent =
-      nouveauxCount > 1 ? " Nouveaux" : " Nouveau";
-  }
-
-  const sideTelechargementsEl = document.getElementById("sideTelechargements");
-  if (sideTelechargementsEl) {
-    setText("sideTelechargements", telechargementsCount);
-    if (sideTelechargementsEl.nextSibling) {
-      sideTelechargementsEl.nextSibling.textContent =
-        telechargementsCount > 1 ? " À télécharger" : " À télécharger";
-    }
-    const statRow = sideTelechargementsEl.closest(".sidebar-stat");
-    if (statRow) {
-      statRow.style.display = telechargementsCount > 0 ? "" : "none";
-      if (telechargementsCount > 0) {
-        statRow.style.cursor = "pointer";
-        statRow.title = "Afficher les films à télécharger";
-        statRow.onclick = () => {
-          if (typeof setActiveFilmsContext === "function") {
-            setActiveFilmsContext();
-          }
-          if (typeof saveSidebarFiltersState === "function") {
-            saveSidebarFiltersState({ ajouts: "À télécharger" });
-          }
-          if (currentPage === "films" && typeof selectAjouts === "function") {
-            selectAjouts("À télécharger");
-          } else {
-            window.location.href = "films.html";
-          }
-        };
-      } else {
-        statRow.style.cursor = "default";
-        statRow.title = "";
-        statRow.onclick = null;
+  bindStatFilterRow("sideCollections", collectionsCount, {
+    ajouts: "all",
+    singularLabel: "Collection",
+    pluralLabel: "Collections",
+    title: "Afficher toutes les collections",
+    onClick: () => {
+      sessionStorage.setItem("allStatTarget", "collections");
+      if (
+        currentPage === "film-detail" ||
+        (currentPage === "films" &&
+          typeof isCollectionContextActive === "function" &&
+          isCollectionContextActive())
+      ) {
+        if (typeof setActiveCollectionContext === "function") {
+          setActiveCollectionContext();
+        }
+        if (typeof saveSidebarFiltersState === "function") {
+          saveSidebarFiltersState({ ajouts: "all" });
+        }
+        window.location.href = "collections.html";
+        return;
       }
-    }
-  }
-
-  const sideManquantsEl = document.getElementById("sideManquants");
-  if (sideManquantsEl) {
-    setText("sideManquants", manquantsCount);
-    if (sideManquantsEl.nextSibling) {
-      sideManquantsEl.nextSibling.textContent =
-        manquantsCount > 1 ? " Manquants" : " Manquant";
-    }
-    const statRow = sideManquantsEl.closest(".sidebar-stat");
-    if (statRow) {
-      statRow.style.display = manquantsCount > 0 ? "" : "none";
-      if (manquantsCount > 0) {
-        statRow.style.cursor = "pointer";
-        statRow.title = "Afficher les films manquants";
-        statRow.onclick = () => {
-          if (typeof setActiveFilmsContext === "function") {
-            setActiveFilmsContext();
-          }
-          if (typeof saveSidebarFiltersState === "function") {
-            saveSidebarFiltersState({ ajouts: "Manquants" });
-          }
-          if (currentPage === "films" && typeof selectAjouts === "function") {
-            selectAjouts("Manquants");
-          } else {
-            window.location.href = "films.html";
-          }
-        };
-      } else {
-        statRow.style.cursor = "default";
-        statRow.title = "";
-        statRow.onclick = null;
+      if (typeof selectAjouts === "function") {
+        selectAjouts("all");
       }
-    }
-  }
-
-  setText("sideSeries", seriesCount);
-  setText("sideEpisodes", episodesCount);
-
-  // --- Rendre la ligne des collections/films cliquable pour réinitialiser le filtre à "all" ---
-  // --- Rendre la ligne des films/collections cliquable pour réinitialiser le filtre à "all" selon l'écran ---
-  const sideFilmsEl = document.getElementById("sideFilms");
-  if (sideFilmsEl) {
-    const statRow = sideFilmsEl.closest(".sidebar-stat");
-    if (statRow) {
-      const isCollectionsScreen = currentPage === "collections";
-
-      statRow.style.cursor = "pointer";
-      statRow.title = isCollectionsScreen
+    },
+  });
+  bindStatFilterRow("sideFilms", filmsCount, {
+    ajouts: "all",
+    singularLabel: "Film",
+    pluralLabel: "Films",
+    title:
+      currentPage === "collections"
         ? "Afficher toutes les collections"
-        : "Afficher tous les films";
-
-      statRow.onclick = () => {
-        // Utiliser selectAjouts("all") pour synchroniser l'UI, le stockage et le rendu de l'écran actif
-        if (typeof selectAjouts === "function") {
-          selectAjouts("all");
-        } else {
-          currentAjouts = "all";
-          if (typeof updateSidebarTitle === "function") {
-            updateSidebarTitle("ajoutsTitle", "SELECTION", "all");
-          }
-          if (typeof saveSidebarFiltersState === "function") {
-            saveSidebarFiltersState({ ajouts: currentAjouts });
-          }
-          if (isCollectionsScreen && typeof renderCollections === "function") {
-            renderCollections();
-          } else if (
-            currentPage === "films" &&
-            typeof renderFilms === "function"
-          ) {
-            renderFilms();
-          }
-        }
-      };
-    }
-  }
-  // Rendre la ligne des nouveautés cliquable si count > 0 et masquer si contexte collection
-  const sideNouveautesEl = document.getElementById("sideNouveautes");
-  if (sideNouveautesEl) {
-    const statRow = sideNouveautesEl.closest(".sidebar-stat");
-    if (statRow) {
-      statRow.style.display = nouveautesCount > 0 ? "" : "none";
-      if (nouveautesCount > 0) {
-        statRow.style.cursor = "pointer";
-        statRow.title =
-          currentPage === "collections"
-            ? "Afficher les nouveautés dans Films"
-            : "Filtrer par Nouveautés";
-        statRow.onclick = () => {
-          if (currentPage === "collections") {
-            openFilmsNouveautes();
-            return;
-          }
-          const nouveautesButton =
-            document.querySelector('.sidebar-link[data-ajouts="Nouveautés"]') ||
-            [
-              ...document.querySelectorAll(
-                ".sidebar-link, .filter-button, [data-ajouts]",
-              ),
-            ].find((el) => el.textContent.includes("Nouveautés"));
-          if (nouveautesButton) {
-            nouveautesButton.click();
-          } else if (typeof currentAjouts !== "undefined") {
-            currentAjouts = "Nouveautés";
-            if (typeof updateSidebarTitle === "function") {
-              updateSidebarTitle("ajoutsTitle", "SELECTION", currentAjouts);
-            }
-            if (typeof saveSidebarFiltersState === "function") {
-              saveSidebarFiltersState({ ajouts: currentAjouts });
-            }
-            if (currentPage === "films" && typeof renderFilms === "function") {
-              renderFilms();
-            }
-          }
-        };
-      } else {
-        statRow.style.cursor = "default";
-        statRow.title = "";
-        statRow.onclick = null;
+        : "Afficher tous les films",
+    onClick: () => {
+      sessionStorage.setItem("allStatTarget", "films");
+      if (typeof selectAjouts === "function") {
+        selectAjouts("all");
       }
-    }
-  }
-  const sideErreursEl = document.getElementById("sideErreurs");
-  if (sideErreursEl) {
-    const statRow = sideErreursEl.closest(".sidebar-stat");
-    if (statRow) {
-      statRow.style.cursor = "pointer";
-      statRow.title = "Filtrer par Erreurs";
-      statRow.onclick = () => {
-        const erreursButton = document.querySelector(
-          '.sidebar-link[data-ajouts="Erreurs"]',
-        );
-        if (erreursButton) {
-          erreursButton.click();
-        }
-      };
-    }
-  }
+    },
+  });
+  bindStatFilterRow("sideSeries", seriesCount, {
+    ajouts: "all",
+    singularLabel: "Série",
+    pluralLabel: "Séries",
+    title: "Afficher toutes les séries",
+  });
+  setText("sideEpisodes", episodesCount);
+  bindStatFilterRow("sideNouveautes", nouveautesCount, {
+    ajouts: "Nouveautés",
+    singularLabel: "Nouveauté",
+    pluralLabel: "Nouveautés",
+    title: "Filtrer par Nouveautés",
+  });
+  bindStatFilterRow("sideNouveaux", nouveauxCount, {
+    ajouts: "Nouveaux",
+    singularLabel: "Nouveau",
+    pluralLabel: "Nouveaux",
+    title: "Filtrer par Nouveaux",
+  });
+  bindStatFilterRow("sideTelechargements", telechargementsCount, {
+    ajouts: "À télécharger",
+    singularLabel: "À télécharger",
+    title: "Afficher les films à télécharger",
+  });
+  bindStatFilterRow("sideACompleter", aCompleterCount, {
+    ajouts: "À compléter",
+    singularLabel: "À compléter",
+    title: "Filtrer par À compléter",
+  });
+  bindStatFilterRow("sideManquants", manquantsCount, {
+    ajouts: "Manquants",
+    singularLabel: "Manquant",
+    pluralLabel: "Manquants",
+    hideWhenZero: true,
+    title: "Afficher les films manquants",
+  });
+  bindStatFilterRow("sideADeplacer", aDeplacerCount, {
+    ajouts: "À déplacer",
+    singularLabel: "À déplacer",
+    title: "Filtrer par À déplacer",
+  });
+  bindStatFilterRow("sideDoublons", doublonsCount, {
+    ajouts: "Doublons",
+    singularLabel: "Doublon",
+    pluralLabel: "Doublons",
+    title: "Filtrer par Doublons",
+  });
+  bindStatFilterRow("sideErreurs", erreursCount, {
+    ajouts: "Erreurs",
+    singularLabel: "Erreur",
+    pluralLabel: "Erreurs",
+    title: "Filtrer par Erreurs",
+  });
   setText(
     "homeSeriesStats",
     `${seriesCount} séries • ${episodesCount} épisodes • ${formatMediaSize(seriesSize)}`,
@@ -439,6 +523,43 @@ function updateStats() {
     `Accédez à ${formatMediaSize(collectionsSize + filmsSize + seriesSize)} de medias.`,
   );
   updateStorageStats();
+  updateStatsHighlight();
+}
+
+function updateStatsHighlight() {
+  if (typeof currentAjouts === "undefined") {
+    return;
+  }
+  const isCollectionsAll =
+    currentPage === "collections" &&
+    currentAjouts === "all" &&
+    sessionStorage.getItem("allStatTarget") !== "films";
+  const activeMap = [
+    { id: "sideCollections", active: isCollectionsAll },
+    {
+      id: "sideFilms",
+      active:
+        currentAjouts === "all" && !isCollectionsAll && currentPage !== "series",
+    },
+    {
+      id: "sideSeries",
+      active: currentPage === "series" && currentAjouts === "all",
+    },
+    { id: "sideNouveautes", active: currentAjouts === "Nouveautés" },
+    { id: "sideNouveaux", active: currentAjouts === "Nouveaux" },
+    { id: "sideTelechargements", active: currentAjouts === "À télécharger" },
+    { id: "sideACompleter", active: currentAjouts === "À compléter" },
+    { id: "sideManquants", active: currentAjouts === "Manquants" },
+    { id: "sideADeplacer", active: currentAjouts === "À déplacer" },
+    { id: "sideDoublons", active: currentAjouts === "Doublons" },
+    { id: "sideErreurs", active: currentAjouts === "Erreurs" },
+  ];
+  for (const { id, active } of activeMap) {
+    const statRow = document.getElementById(id)?.closest(".sidebar-stat");
+    if (statRow) {
+      statRow.classList.toggle("sidebar-stat-active", active);
+    }
+  }
 }
 
 function updateStorageStats() {

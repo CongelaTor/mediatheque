@@ -5,7 +5,6 @@ const FILTER_DOUBLONS_NB_FICHIERS = 3;
 
 const ALL_AJOUTS = [
   "Nouveautés",
-  "Récents",
   "À télécharger",
   "À compléter",
   "Manquants",
@@ -280,7 +279,7 @@ function initFiltersSidebar(ecran) {
       tousLabel = "Tous les films";
       break;
     case "tools":
-      validAjouts = ["all", ...FILTER_AJOUTS.tools];
+      validAjouts = ["all", "Nouveaux", ...FILTER_AJOUTS.tools];
       tousLabel = "Tous les films";
       break;
     case "series":
@@ -338,6 +337,7 @@ function initFiltersSidebar(ecran) {
   currentStudio = viewState.studio || "all";
   currentLanguage = viewState.language || "all";
   currentQuality = viewState.quality || "all";
+  sortRecent = Boolean(viewState.sortRecent);
 
   console.log("currentPage     =", currentPage);
   console.log("currentAjouts   = ", currentAjouts);
@@ -411,15 +411,6 @@ function initFiltersSidebar(ecran) {
     document.getElementById("qualityFilters")?.classList.add("hidden");
   }
 
-  document.getElementById("ajoutsTitle").onclick = () => {
-    const filters = document.getElementById("ajoutsFilters");
-    filters.classList.toggle("hidden");
-
-    const state = loadSidebarState();
-    state.ajoutsExpanded = !filters.classList.contains("hidden");
-    saveSidebarState(state);
-  };
-
   const storageTitle = document.getElementById("storageTitle");
   if (storageTitle) {
     storageTitle.onclick = () => {
@@ -484,16 +475,46 @@ function initFiltersSidebar(ecran) {
   setupHoverExpand("studioTitle", "studioFilters", "studioExpanded");
   setupHoverExpand("languageTitle", "languageFilters", "languageExpanded");
   setupHoverExpand("qualityTitle", "qualityFilters", "qualityExpanded");
+  initRecentSortButton();
+}
+
+function initRecentSortButton() {
+  const sortButton = document.getElementById("sortRecentButton");
+  if (!sortButton) {
+    return;
+  }
+  sortButton.innerHTML = `
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M6 4v16"/>
+      <path d="M3 7l3-3 3 3"/>
+      <path d="M3 17l3 3 3-3"/>
+      <path d="M12 6h9"/>
+      <path d="M12 12h6"/>
+      <path d="M12 18h3"/>
+    </svg>
+  `;
+  sortButton.classList.toggle("active", sortRecent);
+  sortButton.onclick = () => {
+    sortRecent = !sortRecent;
+    saveSidebarFiltersState();
+    sortButton.classList.toggle("active", sortRecent);
+    renderCurrentScreen();
+  };
 }
 
 function selectAjouts(ajouts) {
   currentAjouts = ajouts;
-  if (
+  const shouldOpenFilmsFromTools =
+    currentPage === "tools" &&
+    (ajouts === "À télécharger" || ajouts === "Manquants");
+  const shouldOpenFilmsFromOther =
     currentPage !== "films" &&
-    (ajouts === "À télécharger" ||
+    currentPage !== "tools" &&
+    (currentPage === "film-detail" ||
+      ajouts === "À télécharger" ||
       ajouts === "Nouveautés" ||
-      ajouts === "Manquants")
-  ) {
+      ajouts === "Manquants");
+  if (shouldOpenFilmsFromTools || shouldOpenFilmsFromOther) {
     setActiveFilmsContext();
     saveSidebarFiltersState({ ajouts });
     window.location.href = "films.html";
@@ -552,6 +573,9 @@ function selectAjouts(ajouts) {
   state.ajoutsExpanded = false;
   saveSidebarState(state);
   updateSidebarTitle("ajoutsTitle", "SELECTION", currentAjouts);
+  if (typeof updateStatsHighlight === "function") {
+    updateStatsHighlight();
+  }
 
   renderCurrentScreen();
 }
