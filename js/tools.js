@@ -32,9 +32,9 @@ async function initToolsPage() {
   }
 
   const erreursCount = getMetadataErrorCount();
-  setText("sideErreurs", erreursCount);
-  document.getElementById("sideErreurs").nextSibling.textContent =
-    erreursCount > 1 ? " Erreurs" : " Erreur";
+  // setText("sideErreurs", erreursCount);
+  // document.getElementById("sideErreurs").nextSibling.textContent =
+  //   erreursCount > 1 ? " Erreurs" : " Erreur";
   initResumeButtons();
   updateResumeButtons();
   initFiltersSidebar();

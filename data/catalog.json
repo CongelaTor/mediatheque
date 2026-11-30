@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "dateDernierScan": "2026-11-29T22:07:58.539Z",
+    "dateDernierScan": "2026-11-30T14:33:41.067Z",
     "collections": [
         {
             "collectionId": 645,
@@ -444,13 +444,6 @@
             "collectionFilmCount": 4
         },
         {
-            "collectionId": 33085,
-            "collectionNom": "La Petite Sirène - Saga",
-            "collectionImage": "/hjsEPnLcphCfsgrqPK7uw4YMyon.jpg",
-            "collectionDescription": "La Petite Sirène est un film d'animation musical fantastique américain de 1989 produit par Walt Disney Feature Animation et sorti chez Walt Disney Pictures. Basé sur le conte de fées danois du même nom de Hans Christian Andersen, The Little Mermaid II : Return to the Sea est une suite directe en vidéo du premier film. Il est sorti en VHS aux États-Unis le 19 septembre 2000 par Walt Disney Studios Home Entertainment. La petite sirène : Ariel's Beginning est une préquelle directe en vidéo du premier film. Le film est sorti en DVD de la région 1 aux États-Unis le 26 août 2008 et en DVD de la région 2 en Europe le 22 septembre 2008.",
-            "collectionFilmCount": 3
-        },
-        {
             "collectionId": 374930,
             "collectionNom": "Snow Queen - Saga",
             "collectionImage": "/r2ONwf2TcKULpPAEpqfOAK2bgXi.jpg",
@@ -477,13 +470,6 @@
             "collectionImage": "/zhRdMHwitG9vOuRjrzZA4KdLEix.jpg",
             "collectionDescription": "Mary Poppins est un film américain de fantaisie musicale réalisé en 1964 par Robert Stevenson et produit par Walt Disney, avec des chansons écrites et composées par les frères Sherman. Une suite, Mary Poppins Returns, est sortie en 2018, ce qui en fait l'un des plus longs écarts entre les suites de films de l'histoire du cinéma, avec 54 ans.",
             "collectionFilmCount": 2
-        },
-        {
-            "collectionId": 94032,
-            "collectionNom": "Le Roi lion - Saga",
-            "collectionImage": "/f1snopqELT0z2mocc9KipMUD7sv.jpg",
-            "collectionDescription": "L'intégrale des aventures du Roi lion, de Mufasa à Kiara en passant par Simba et Nala, sans oublier les inséparables Timon et Pumba...",
-            "collectionFilmCount": 3
         },
         {
             "collectionId": 9518,
@@ -626,13 +612,6 @@
             "collectionFilmCount": 3
         },
         {
-            "collectionId": 100970,
-            "collectionNom": "Rox et Rouky - Saga",
-            "collectionImage": "/fk5VJKZxOAolnn2UGdOhcoxbJPP.jpg",
-            "collectionDescription": "Rox, un renardeau orphelin, est recueilli par une brave fermière, la veuve Tartine. Il se fait rapidement de nouveaux amis parmi les animaux vivant aux abords de la ferme, tels que la chouette Big Mama, le moineau Dinky et le pivert Piqueur. Il se lie également d'amitié avec Rouky, le plus jeune chien de chasse du voisin, Amos Slade. Mais avec l'âge adulte, la Nature reprend ses droits.",
-            "collectionFilmCount": 2
-        },
-        {
             "collectionId": 2980,
             "collectionNom": "S.O.S. Fantômes - Saga",
             "collectionImage": "/3WbSiHyxa1Y6M0JTdWmVydQZmzm.jpg",
@@ -715,13 +694,6 @@
             "collectionImage": "/60aoW1EVSXLACkHn0lqeKlW6LhS.jpg",
             "collectionDescription": "Série de films de super-héros basée sur le personnage de Marvel Comics Spider-Man. Il s'agit d'un redémarrage de la franchise de films Spider-Man. La première trilogie a eu lieu de 2002 à 2007.",
             "collectionFilmCount": 2
-        },
-        {
-            "collectionId": 10194,
-            "collectionNom": "Toy Story - Saga",
-            "collectionImage": "/eRs7ClNYvgbvBoZFQeeJqwFGSiY.jpg",
-            "collectionDescription": "Toy Story est une franchise de médias animés CGI créée par Pixar et distribuée par Walt Disney Pictures. La franchise est basée sur le concept anthropomorphique selon lequel tous les jouets, inconnus des humains, sont secrètement vivants, et les films se concentrent sur un groupe diversifié de jouets mettant en vedette un cow-boy classique nommé Sheriff Woody et un astronaute moderne nommé Buzz L'éclair. Le groupe se lance de manière inattendue dans des aventures qui les défient et les changent.",
-            "collectionFilmCount": 5
         },
         {
             "collectionId": 1431054,
@@ -2648,7 +2620,7 @@
         },
         {
             "id": "ant_man_and_the_2018",
-            "titre": "Ant Man and the",
+            "titre": "Ant Man and the Wasp",
             "annee": 2018,
             "langue": [
                 "VO",
@@ -4210,8 +4182,8 @@
             "ignoreInCollection": false
         },
         {
-            "id": "avengers_engdame_encore_2026",
-            "titre": "Avengers Engdame Encore",
+            "id": "avengers_engdame_2026",
+            "titre": "Avengers Engdame",
             "annee": 2026,
             "langue": [
                 "VO",
@@ -4219,24 +4191,25 @@
                 "VOSTFR",
                 "VOST"
             ],
-            "taille": 5486935724,
+            "taille": 9704027323,
             "genre": [
                 "Science-Fiction"
             ],
             "image": "https://image.tmdb.org/t/p/w342/qXekTarZKRrVfnBwhS6xevt6BGU.jpg",
             "fichier": "/Box_Films/Marvel/Avengers/2019_Avengers Endgame_VO_VF_VOST_VOSTFR.mkv",
             "nomFichier": "2019_Avengers Endgame_VO_VF_VOST_VOSTFR.mkv",
+            "fichierOriginal": "Avengers.Engdame.Encore.2026.MULTi.VF2.1080p.WEB.H264-SUPPLY.mkv",
             "imdbId": null,
             "tmdbId": 299534,
             "tmdbUrl": "https://www.themoviedb.org/movie/299534",
             "doublonExact": false,
             "doublonProbable": false,
             "groupeDoublon": null,
-            "dateAjout": "2026-11-28T14:40:04.213Z",
+            "dateAjout": "2026-11-30T03:18:00.820Z",
             "technique": {
-                "largeur": 1280,
-                "hauteur": 720,
-                "resolution": "1280x720",
+                "largeur": 1920,
+                "hauteur": 1080,
+                "resolution": "1920x1080",
                 "ratioImage": 1.778,
                 "codecVideo": "h264",
                 "profilVideo": "High",
@@ -4248,16 +4221,16 @@
                 "transfertCouleur": "bt709",
                 "primairesCouleur": "bt709",
                 "hdr": false,
-                "dureeFichier": 11090.282,
-                "bitrateGlobal": 3958013,
+                "dureeFichier": 11090.272,
+                "bitrateGlobal": 7000028,
                 "formatConteneur": "matroska,webm",
                 "audio": [
                     {
-                        "codec": "aac",
-                        "profil": "LC",
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": null,
+                        "codec": "eac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 256000,
                         "frequence": 48000,
                         "langue": "fre"
                     },
@@ -4271,20 +4244,20 @@
                         "langue": "fre"
                     },
                     {
-                        "codec": "aac",
-                        "profil": "LC",
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": null,
+                        "codec": "eac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 256000,
                         "frequence": 48000,
                         "langue": "fre"
                     },
                     {
-                        "codec": "aac",
-                        "profil": "LC",
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": null,
+                        "codec": "eac3",
+                        "profil": "Dolby Digital Plus + Dolby Atmos",
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 768000,
                         "frequence": 48000,
                         "langue": "eng"
                     }
@@ -4327,13 +4300,13 @@
                     }
                 ],
                 "zoneUtile": {
-                    "largeurUtile": 1280,
-                    "hauteurUtile": 720,
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 1024,
                     "x": 0,
-                    "y": 0
+                    "y": 28
                 }
             },
-            "fichierNormalise": "Avengers Engdame Encore_2026_VO_VF.mkv",
+            "fichierNormalise": "Avengers Engdame_2026_VO_VF.mkv",
             "titreTmdb": "Avengers : Endgame",
             "titreOriginal": "Avengers: Endgame",
             "langueOriginale": "en",
@@ -4345,13 +4318,12 @@
             "collectionDescription": "Une série de films de super-héros produite par Marvel Studios qui se base sur l'équipe de super-héros issue de l'univers de Marvel Comics. La série met en scène des super-héros unissant leurs forces pour aider l'organisation de maintien de la paix SHIELD dirigée par Nick Fury.",
             "collectionImage": "https://image.tmdb.org/t/p/w500/qvWDDPlo2MT7YCU4NSVxCgStxqu.jpg",
             "collectionTmdbUrl": "https://www.themoviedb.org/collection/86311",
-            "type": "Film",
-            "studio": "Marvel",
             "languesSousTitres": [
                 "EN",
                 "FR"
             ],
-            "ignoreInCollection": false
+            "type": "Film",
+            "studio": "Marvel"
         },
         {
             "id": "tmdb_1003598",
@@ -4519,75 +4491,6 @@
             ],
             "fichierNormalise": "2015_Ant-Man_VO_VF_VOST_VOSTFR.mkv",
             "fichierOriginal": "2015 b Ant Man 2015 1080p VFF EN x264 ac3 mHDgz.mkv"
-        },
-        {
-            "id": "b_avengers_endgame_2019",
-            "titre": "b Avengers Endgame",
-            "annee": 2019,
-            "langue": [
-                "VF"
-            ],
-            "taille": 3332755638,
-            "genre": [
-                "Science-Fiction"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/qXekTarZKRrVfnBwhS6xevt6BGU.jpg",
-            "fichier": "/Box_Films/Marvel/Avengers/2019_Avengers Endgame_VF.mp4",
-            "nomFichier": "2019_Avengers Endgame_VF.mp4",
-            "imdbId": null,
-            "tmdbId": 299534,
-            "tmdbUrl": "https://www.themoviedb.org/movie/299534",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": "2021-08-26T18:04:24.911Z",
-            "technique": {
-                "largeur": 1920,
-                "hauteur": 804,
-                "resolution": "1920x804",
-                "ratioImage": 2.388,
-                "codecVideo": "hevc",
-                "profilVideo": "Main",
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 2000744,
-                "framerate": 23.976,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 10872.128,
-                "bitrateGlobal": 2452329,
-                "formatConteneur": "mov,mp4,m4a,3gp,3g2,mj2",
-                "audio": [
-                    {
-                        "codec": "aac",
-                        "profil": "LC",
-                        "canaux": 6,
-                        "disposition": "5.1",
-                        "bitrate": 447578,
-                        "frequence": 48000,
-                        "langue": "fra"
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "fichierNormalise": "b Avengers Endgame_2019_VF.mp4",
-            "titreTmdb": "Avengers : Endgame",
-            "titreOriginal": "Avengers: Endgame",
-            "langueOriginale": "en",
-            "anneeTmdb": "2019",
-            "dureeTmdb": 181,
-            "descriptionTmdb": "Après leur défaite face au Titan Thanos qui dans le film précédent s'est approprié toutes les pierres du Gant de l'infini, les Avengers et les Gardiens de la Galaxie ayant survécu à son claquement de doigts qui a pulvérisé « la moitié de toute forme de vie dans l'Univers », Captain America, Thor, Bruce Banner, Natasha Romanoff, War Machine, Tony Stark, Nébula et Rocket, vont essayer de trouver une solution pour ramener leurs coéquipiers disparus et vaincre Thanos en se faisant aider par Ronin alias Clint Barton, Captain Marvel et Ant-Man.",
-            "collectionId": 86311,
-            "collectionNom": "Avengers - Saga",
-            "collectionDescription": "Une série de films de super-héros produite par Marvel Studios qui se base sur l'équipe de super-héros issue de l'univers de Marvel Comics. La série met en scène des super-héros unissant leurs forces pour aider l'organisation de maintien de la paix SHIELD dirigée par Nick Fury.",
-            "collectionImage": "https://image.tmdb.org/t/p/w500/qvWDDPlo2MT7YCU4NSVxCgStxqu.jpg",
-            "collectionTmdbUrl": "https://www.themoviedb.org/collection/86311",
-            "type": "Film",
-            "studio": "Marvel",
-            "ignoreInCollection": false
         },
         {
             "id": "b_avengers_infinity_war_2018",
@@ -7980,6 +7883,100 @@
             "fichierNormalise": "2016_Danse ta vie L'Affrontement_TBD.avi"
         },
         {
+            "id": "chapeau_melon_et_botte_de_cuir_1998",
+            "titre": "CHAPEAU MELON ET BOTTE DE CUIR",
+            "annee": 1998,
+            "langue": [
+                "VO",
+                "VF",
+                "VOSTFR"
+            ],
+            "taille": 2945285940,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/pUEK7gYcadKvnuxdSStjKbsswbQ.jpg",
+            "fichier": "/Box_Films/Action/Chapeau melon et Bottes de cuir_1998_VO_VF_VOSTFR.mkv",
+            "nomFichier": "Chapeau melon et Bottes de cuir_1998_VO_VF_VOSTFR.mkv",
+            "fichierOriginal": "CHAPEAU MELON ET BOTTE DE CUIR.1998.MULTi.VFF.1080p.BluRay.Light.AC3.x264-BigZT.mkv",
+            "imdbId": null,
+            "tmdbId": 9320,
+            "tmdbUrl": "https://www.themoviedb.org/movie/9320",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-11-30T01:51:59.871Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 1080,
+                "resolution": "1920x1080",
+                "ratioImage": 1.778,
+                "codecVideo": "h264",
+                "profilVideo": "Main",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 30,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 5363.616,
+                "bitrateGlobal": 4392985,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "fre",
+                        "titre": null
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 1072,
+                    "x": 0,
+                    "y": 4
+                }
+            },
+            "fichierNormalise": "CHAPEAU MELON ET BOTTE DE CUIR_1998_VO_VF.mkv",
+            "titreTmdb": "Chapeau melon et Bottes de cuir",
+            "titreOriginal": "The Avengers",
+            "langueOriginale": "en",
+            "anneeTmdb": "1998",
+            "dureeTmdb": 86,
+            "descriptionTmdb": "Londres 1999. À l'aube du troisième millénaire, le chaos idéologique est à son comble et l'avenir de la planète est plutôt sombre. Surtout en Grande-Bretagne où, de mémoire de grenouilles, on n'avait jamais vu un tel climat : tempêtes de neiges estivales, averses apocalyptiques, sautes de températures vertigineuses. Qui peut être assez puissant pour paniquer ainsi le pays ? C'est alors qu'un couple mythique, le plus sophistiqué des sixties, John Steed et Emma Peel, revient sur Terre pour la sauver d'un péril sans précédent.",
+            "collectionId": null,
+            "collectionNom": null,
+            "collectionDescription": null,
+            "collectionImage": null,
+            "collectionTmdbUrl": null,
+            "type": "Film",
+            "studio": null,
+            "languesSousTitres": [
+                "FR"
+            ]
+        },
+        {
             "id": "charlies_angels_2000",
             "titre": "Charlies Angels",
             "annee": 2000,
@@ -9978,6 +9975,112 @@
             "type": "Animation",
             "studio": "DreamWorks",
             "fichierNormalise": "2017_Moi, moche et méchant 3_VF.avi"
+        },
+        {
+            "id": "despicable_me_4_fw_2024",
+            "titre": "Despicable Me 4 FW",
+            "annee": 2024,
+            "langue": [
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
+            ],
+            "taille": 8085961976,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/bYovCvLV1RxB0zAR5cXu699P9P7.jpg",
+            "fichier": "/Box_Films/Animation/Moi, moche et méchant/2024_Moi, moche et méchant 4_VO_VF_VOST_VOSTFR.mkv",
+            "nomFichier": "2024_Moi, moche et méchant 4_VO_VF_VOST_VOSTFR.mkv",
+            "fichierOriginal": "Despicable.Me.4.2024.MULTi.VFQ.1080p.WEB.H264-FW.mkv",
+            "imdbId": null,
+            "tmdbId": 519182,
+            "tmdbUrl": "https://www.themoviedb.org/movie/519182",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-11-29T23:41:38.920Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 1040,
+                "resolution": "1920x1040",
+                "ratioImage": 1.846,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 6174.944,
+                "bitrateGlobal": 10475835,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "eac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 640000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "eac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 640000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "VFQ Forced"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "VFQ"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "SDH"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 1040,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "Despicable Me 4 FW_2024_VO_VF.mkv",
+            "titreTmdb": "Moi, moche et méchant 4",
+            "titreOriginal": "Despicable Me 4",
+            "langueOriginale": "en",
+            "anneeTmdb": "2024",
+            "dureeTmdb": 95,
+            "descriptionTmdb": "Gru, Lucy et les filles, Margo, Édith et Agnès accueillent le petit dernier de la famille, Gru Junior, qui semble n’avoir qu’une passion : faire tourner son père en bourrique. Mais Gru est confronté à un nouvel ennemi, Maxime Le Mal, qui avec l’aide de sa petite amie, la fatale Valentina, va obliger toute la famille à fuir.",
+            "collectionId": 86066,
+            "collectionNom": "Moi, moche et méchant - Saga",
+            "collectionDescription": "Les aventures de Gru et des mignons.",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/wOBgRb2Fa0axJVsW7tQC3oNRLrf.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/86066",
+            "type": "Animation",
+            "studio": null,
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ]
         },
         {
             "id": "despicable_me_5_1_2010",
@@ -15030,136 +15133,6 @@
             "titreOriginal": "Gad Elmaleh - La Vie normale",
             "langueOriginale": "fr",
             "fichierNormalise": "Gad Elmaleh - La Vie normale_2001_VF.avi"
-        },
-        {
-            "id": "gang_de_requins",
-            "titre": "Gang de requins",
-            "annee": null,
-            "langue": [
-                "VF"
-            ],
-            "taille": 733423616,
-            "genre": [
-                "Comédie"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/wCRT8jjUrAkITnhC31ZbOWIZpHV.jpg",
-            "fichier": "/Box_Films/Animation/Gang de Requins_2004_VF.avi",
-            "nomFichier": "Gang de Requins_2004_VF.avi",
-            "imdbId": null,
-            "tmdbId": 10555,
-            "tmdbUrl": "https://www.themoviedb.org/movie/10555",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": "2008-09-07T15:37:26.000Z",
-            "titreTmdb": "Gang de Requins",
-            "anneeTmdb": "2004",
-            "dureeTmdb": 90,
-            "descriptionTmdb": "Oscar, un jeune poisson bavard et affabulateur, assiste accidentellement à la mort d’un dangereux requin. Il profite de la situation pour se faire passer pour un grand chasseur de squales. Mais il ignore que le requin en question était le fils de Don Lino, le chef des requins‐gangsters…",
-            "collectionId": null,
-            "collectionNom": null,
-            "type": "Animation",
-            "studio": "DreamWorks",
-            "technique": {
-                "largeur": 624,
-                "hauteur": 336,
-                "resolution": "624x336",
-                "ratioImage": 1.857,
-                "codecVideo": "mpeg4",
-                "profilVideo": "Advanced Simple Profile",
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 998460,
-                "framerate": 25,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 5164.4,
-                "bitrateGlobal": 1136122,
-                "formatConteneur": "avi",
-                "audio": [
-                    {
-                        "codec": "mp3",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": 128000,
-                        "frequence": 48000,
-                        "langue": null
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "Shark Tale",
-            "langueOriginale": "en",
-            "fichierNormalise": "Gang de Requins_2004_VF.avi"
-        },
-        {
-            "id": "gardiens_de_l_ordre",
-            "titre": "Gardiens de l ordre",
-            "annee": null,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 735201280,
-            "genre": [
-                "Policier"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/aZHUvhP6X2dvVOdLgu66NbFSa3v.jpg",
-            "fichier": "/Box_Films/Policier/Gardiens de l'ordre_2010_TBD.avi",
-            "nomFichier": "Gardiens de l'ordre_2010_TBD.avi",
-            "imdbId": null,
-            "tmdbId": 43479,
-            "tmdbUrl": "https://www.themoviedb.org/movie/43479",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": "2010-08-13T16:59:16.000Z",
-            "titreTmdb": "Gardiens de l'ordre",
-            "anneeTmdb": "2010",
-            "dureeTmdb": 105,
-            "descriptionTmdb": "Lors d'une ronde de nuit qui tourne mal, Simon et Julie, deux simples gardiens de la paix, blessent un jeune cadre qui a abattu sans raison un de leurs coéquipiers. Accusés à tort de bavure et lâchés par leur hiérarchie, ils décident de prouver leur innocence en enquêtant sur la drogue responsable du coup de folie de leur agresseur.",
-            "collectionId": null,
-            "collectionNom": null,
-            "type": "Film",
-            "studio": null,
-            "technique": {
-                "largeur": 608,
-                "hauteur": 320,
-                "resolution": "608x320",
-                "ratioImage": 1.9,
-                "codecVideo": "mpeg4",
-                "profilVideo": "Advanced Simple Profile",
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 827999,
-                "framerate": 25,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 6053.08,
-                "bitrateGlobal": 971672,
-                "formatConteneur": "avi",
-                "audio": [
-                    {
-                        "codec": "mp3",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": 130832,
-                        "frequence": 48000,
-                        "langue": null
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "Gardiens de l'ordre",
-            "langueOriginale": "fr",
-            "fichierNormalise": "Gardiens de l'ordre_2010_TBD.avi"
         },
         {
             "id": "ghost_rider_2007",
@@ -22874,36 +22847,6 @@
             "fichierNormalise": "L'ombre Blanche_1996_VF.avi"
         },
         {
-            "id": "tmdb_10144",
-            "titre": "La Petite Sirène",
-            "annee": 1989,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 0,
-            "genre": [
-                "Comédie"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/fi7jHcwZje12iEslbBUo00EQDuB.jpg",
-            "fichier": null,
-            "nomFichier": null,
-            "tmdbId": 10144,
-            "tmdbUrl": "https://www.themoviedb.org/movie/10144",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": null,
-            "titreTmdb": "La Petite Sirène",
-            "titreOriginal": "The Little Mermaid",
-            "anneeTmdb": 1989,
-            "descriptionTmdb": "Ariel, une sirène fascinée par l'univers des humains, défie l'interdiction de son père de rester sous la surface. Lors d'une tempête, elle sauve le prince de ses rêves. Elle conclut un pacte avec la sorcière des mers : des jambes en échange de sa queue de sirène et de sa jolie voix. Ariel entame une course contre la montre pour conquérir le cœur de son prince et sauver le royaume de son père.",
-            "collectionId": 33085,
-            "collectionNom": "La Petite Sirène - Saga",
-            "type": "Animation",
-            "studio": "Disney",
-            "ignoreInCollection": true
-        },
-        {
             "id": "tmdb_564145",
             "titre": "La princesse des glaces, le monde des miroirs magiques",
             "annee": 2018,
@@ -23225,67 +23168,6 @@
             "collectionNom": "Mary Poppins - Saga",
             "type": "Animation",
             "studio": "Disney Classic",
-            "ignoreInCollection": true,
-            "langueOriginale": "en"
-        },
-        {
-            "id": "tmdb_8587",
-            "titre": "Le Roi lion",
-            "annee": 1994,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 0,
-            "genre": [
-                "Aventure"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/n6UChiAOSTHGih2FBactLjA4Cdt.jpg",
-            "fichier": null,
-            "nomFichier": null,
-            "tmdbId": 8587,
-            "tmdbUrl": "https://www.themoviedb.org/movie/8587",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": null,
-            "titreTmdb": "Le Roi lion",
-            "titreOriginal": "The Lion King",
-            "anneeTmdb": 1994,
-            "descriptionTmdb": "Disney présente l'histoire de Simba, un fougueux lionceau qui « voudrait déjà être roi ». Éloigné par son sombre et ambitieux oncle Scar, Simba profite de la vie avec ses drôles de compagnons Timon et Pumbaa, oubliant son rang et ses responsabilités. Mais son destin l'appelle à rentrer auprès des siens et à reprendre sa place dans le Grand Cercle de la Vie.",
-            "collectionId": 94032,
-            "collectionNom": "Le Roi lion - Saga",
-            "type": "Animation",
-            "studio": null,
-            "ignoreInCollection": true
-        },
-        {
-            "id": "tmdb_13676",
-            "titre": "Le Secret de la Petite Sirène",
-            "annee": 2008,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 0,
-            "genre": [
-                "Comédie"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/hQCZFWfznAu7rNgew5lBOWoiq5W.jpg",
-            "fichier": null,
-            "nomFichier": null,
-            "tmdbId": 13676,
-            "tmdbUrl": "https://www.themoviedb.org/movie/13676",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": null,
-            "titreTmdb": "Le Secret de la Petite Sirène",
-            "titreOriginal": "The Little Mermaid: Ariel's Beginning",
-            "anneeTmdb": 2008,
-            "descriptionTmdb": "Imaginez une époque bien antérieure à sa rencontre avec Éric, où la musique était interdite au royaume sous-marin d'Atlantica. Tiraillée entre ses devoirs familiaux et son amour de la musique, Ariel fait face à un choix difficile. Aidée de ses amis Sébastien et Polochon ainsi que ses six sœurs, la jeune sirène parviendra-t-elle à réconcilier son royaume avec la musique, l'amitié et l'amour ?",
-            "collectionId": 33085,
-            "collectionNom": "La Petite Sirène - Saga",
-            "type": "Animation",
-            "studio": "Disney",
             "ignoreInCollection": true,
             "langueOriginale": "en"
         },
@@ -25893,34 +25775,119 @@
             "ignoreInCollection": false
         },
         {
-            "id": "tmdb_604",
-            "titre": "Matrix Reloaded",
+            "id": "matrix_reloaded_2003",
+            "titre": "Matrix Reloaded ( )",
             "annee": 2003,
             "langue": [
-                "TBD"
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
             ],
-            "taille": 0,
+            "taille": 2992577326,
             "genre": [
                 "Science-Fiction"
             ],
             "image": "https://image.tmdb.org/t/p/w342/lF5HiiRmBlL3mc5SnO4QsdmlvOb.jpg",
-            "fichier": null,
-            "nomFichier": null,
+            "fichier": "/Box_Films/Science-Fiction/Matrix/2003_Matrix Reloaded_VO_VF_VOST_VOSTFR.mkv",
+            "nomFichier": "2003_Matrix Reloaded_VO_VF_VOST_VOSTFR.mkv",
+            "fichierOriginal": "Matrix Reloaded (2003) MULTi 1080p BluRay x264-PopHD.mkv",
+            "imdbId": null,
             "tmdbId": 604,
             "tmdbUrl": "https://www.themoviedb.org/movie/604",
             "doublonExact": false,
             "doublonProbable": false,
             "groupeDoublon": null,
-            "dateAjout": null,
+            "dateAjout": "2026-11-22T20:26:45.852Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 800,
+                "resolution": "1920x800",
+                "ratioImage": 2.4,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 8295.467,
+                "bitrateGlobal": 2885988,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 256000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 256000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    },
+                    {
+                        "codec": "aac",
+                        "profil": "LC",
+                        "canaux": 2,
+                        "disposition": "stereo",
+                        "bitrate": null,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": null,
+                        "titre": "titre"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "complet"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "complet"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 800,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "Matrix Reloaded ( )_2003_VO_VF.mkv",
             "titreTmdb": "Matrix Reloaded",
             "titreOriginal": "The Matrix Reloaded",
-            "anneeTmdb": 2003,
+            "langueOriginale": "en",
+            "anneeTmdb": "2003",
+            "dureeTmdb": 138,
             "descriptionTmdb": "Neo apprend à mieux contrôler ses dons naturels, alors même que Sion s'apprête à tomber sous l'assaut de l'Armée des Machines. D'ici quelques heures, 250 000 Sentinelles programmées pour anéantir notre espèce envahiront la dernière enclave humaine de la Terre. Mais Morpheus galvanise les citoyens de Sion en leur rappelant la Parole de l'Oracle : il est encore temps pour l’Élu d'arrêter la guerre contre les Machines. Tous les espoirs se reportent dès lors sur Neo. Au long de sa périlleuse plongée au sein de la Matrice et de sa propre destinée, ce dernier sera confronté à une résistance croissante, une vérité encore plus aveuglante, un choix encore plus douloureux que tout ce qu'il avait jamais imaginé.",
             "collectionId": 2344,
             "collectionNom": "Matrix - Saga",
+            "collectionDescription": "La collection Matrix représente une histoire de science-fiction complexe intégrant de nombreux éléments philosophiques. Écrit et réalisé par les sœurs Wachowski et produit par Joel Silver.",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/alQ1yfJR9cxAPOx0WsTYj37HawI.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/2344",
             "type": "Film",
             "studio": null,
-            "ignoreInCollection": false
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ]
         },
         {
             "id": "matrix_revolutions_2003",
@@ -27895,37 +27862,6 @@
             "collectionId": 86066,
             "collectionNom": "Moi, moche et méchant - Saga",
             "type": "Animation",
-            "studio": null,
-            "ignoreInCollection": false,
-            "langueOriginale": "en"
-        },
-        {
-            "id": "tmdb_519182",
-            "titre": "Moi, moche et méchant 4",
-            "annee": 2024,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 0,
-            "genre": [
-                "Comédie"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/bYovCvLV1RxB0zAR5cXu699P9P7.jpg",
-            "fichier": null,
-            "nomFichier": null,
-            "tmdbId": 519182,
-            "tmdbUrl": "https://www.themoviedb.org/movie/519182",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": null,
-            "titreTmdb": "Moi, moche et méchant 4",
-            "titreOriginal": "Despicable Me 4",
-            "anneeTmdb": 2024,
-            "descriptionTmdb": "Gru, Lucy et les filles, Margo, Édith et Agnès accueillent le petit dernier de la famille, Gru Junior, qui semble n’avoir qu’une passion : faire tourner son père en bourrique. Mais Gru est confronté à un nouvel ennemi, Maxime Le Mal, qui avec l’aide de sa petite amie, la fatale Valentina, va obliger toute la famille à fuir.",
-            "collectionId": 86066,
-            "collectionNom": "Moi, moche et méchant - Saga",
-            "type": "Film",
             "studio": null,
             "ignoreInCollection": false,
             "langueOriginale": "en"
@@ -30176,72 +30112,6 @@
             "studio": null,
             "ignoreInCollection": true,
             "langueOriginale": "en"
-        },
-        {
-            "id": "la_petite_sirene_2",
-            "titre": "Petite Sirène 2",
-            "annee": null,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 734257152,
-            "genre": [
-                "Comédie"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/xPDETpf216uj1ZMbN4XihkAf7OP.jpg",
-            "fichier": "/Box_Films/Animation/La Petite Sirène/2000_La Petite Sirène II Retour à l'océan_TBD.avi",
-            "nomFichier": "2000_La Petite Sirène II Retour à l'océan_TBD.avi",
-            "imdbId": null,
-            "tmdbId": 10898,
-            "tmdbUrl": "https://www.themoviedb.org/movie/10898",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": "2004-04-01T01:18:12.000Z",
-            "titreTmdb": "La Petite Sirène II : Retour à l'océan",
-            "anneeTmdb": "2000",
-            "dureeTmdb": 75,
-            "descriptionTmdb": "Replongez avec Ariel et ses acolytes dans une aventure débordante de chansons, de nouveaux personnages et d'action. Ariel et Éric doivent éviter que Morgana, la sœur vengeresse d'Ursula, n'apprenne que leur fille Mélodie est une sirène. Mais lorsque Mélodie succombe à l'appel des flots, ils doivent solliciter l'aide du roi Triton et de leurs alliés terrestres et marins pour la sauver.",
-            "collectionId": 33085,
-            "collectionNom": "La Petite Sirène - Saga",
-            "type": "Animation",
-            "studio": "Disney",
-            "ignoreInCollection": false,
-            "technique": {
-                "largeur": 640,
-                "hauteur": 384,
-                "resolution": "640x384",
-                "ratioImage": 1.667,
-                "codecVideo": "mpeg4",
-                "profilVideo": null,
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 1154943,
-                "framerate": 23.976,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 4527.193861,
-                "bitrateGlobal": 1297505,
-                "formatConteneur": "avi",
-                "audio": [
-                    {
-                        "codec": "mp3",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": 129872,
-                        "frequence": 48000,
-                        "langue": null
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "The Little Mermaid II: Return to the Sea",
-            "langueOriginale": "en",
-            "fichierNormalise": "2000_La Petite Sirène II Retour à l'océan_TBD.avi"
         },
         {
             "id": "petits_meurtres_a_l_anglaise",
@@ -32508,138 +32378,6 @@
             "fichierNormalise": "Robots_2005_VF.avi"
         },
         {
-            "id": "le_roi_lion_2",
-            "titre": "Roi Lion 2",
-            "annee": null,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 731056128,
-            "genre": [
-                "Aventure"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/k3bXkFnSdEeQa5WcK1R1tfDKcDp.jpg",
-            "fichier": "/Box_Films/Animation/Le Roi lion/1998_Le Roi lion 2 L'Honneur de la tribu_TBD.avi",
-            "nomFichier": "1998_Le Roi lion 2 L'Honneur de la tribu_TBD.avi",
-            "imdbId": null,
-            "tmdbId": 9732,
-            "tmdbUrl": "https://www.themoviedb.org/movie/9732",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": "2004-04-17T15:26:12.000Z",
-            "titreTmdb": "Le Roi lion 2 : L'Honneur de la tribu",
-            "anneeTmdb": "1998",
-            "dureeTmdb": 81,
-            "descriptionTmdb": "Kiara, fille de Simba et lionçonne au caractère affirmé, aspire partir à l'aventure et contourne la surveillance de son père. Timon et Pumbaa sont de bien impuissants baby-sitters, surtout quand elle rencontre un intrigant rival, Kovu, l'héritier de Scar. En cherchant leur place dans le Grand Cercle de la Vie, les deux lionceaux découvrent que l'unité vaut mieux que l'adversité.",
-            "collectionId": 94032,
-            "collectionNom": "Le Roi lion - Saga",
-            "type": "Animation",
-            "studio": "Disney",
-            "ignoreInCollection": false,
-            "technique": {
-                "largeur": 512,
-                "hauteur": 408,
-                "resolution": "512x408",
-                "ratioImage": 1.255,
-                "codecVideo": "mpeg4",
-                "profilVideo": null,
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 1145908,
-                "framerate": 25,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 4673.04,
-                "bitrateGlobal": 1251529,
-                "formatConteneur": "avi",
-                "audio": [
-                    {
-                        "codec": "mp3",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": 95856,
-                        "frequence": 44100,
-                        "langue": null
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "The Lion King II: Simba's Pride",
-            "langueOriginale": "en",
-            "fichierNormalise": "1998_Le Roi lion 2 L'Honneur de la tribu_TBD.avi"
-        },
-        {
-            "id": "le_roi_lion_3",
-            "titre": "Roi Lion 3",
-            "annee": null,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 723685326,
-            "genre": [
-                "Aventure"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/9Dn0gTnPoNgI4DBrVkwNklWF5XD.jpg",
-            "fichier": "/Box_Films/Animation/Le Roi lion/2004_Le Roi lion 3 Hakuna matata_TBD.avi",
-            "nomFichier": "2004_Le Roi lion 3 Hakuna matata_TBD.avi",
-            "imdbId": null,
-            "tmdbId": 11430,
-            "tmdbUrl": "https://www.themoviedb.org/movie/11430",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": "2004-03-22T10:42:34.000Z",
-            "titreTmdb": "Le Roi lion 3 : Hakuna matata",
-            "anneeTmdb": "2004",
-            "dureeTmdb": 77,
-            "descriptionTmdb": "Timon et Pumbaa racontent leur propre histoire et comment ils ont aidé Simba à sauver le Serengeti dans Le Roi Lion, à leur manière. Par exemple, le moment où le roi Mufasa présente Simba bébé au royaume des animaux. Savourez à nouveau cette fable tordante et musicale, où de nouveaux personnages se joignent à la partie, tels la mère de Timon et l'oncle Max.",
-            "collectionId": 94032,
-            "collectionNom": "Le Roi lion - Saga",
-            "type": "Animation",
-            "studio": "Disney",
-            "ignoreInCollection": false,
-            "technique": {
-                "largeur": 720,
-                "hauteur": 400,
-                "resolution": "720x400",
-                "ratioImage": 1.8,
-                "codecVideo": "mpeg4",
-                "profilVideo": null,
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 1209924,
-                "framerate": 25,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 4389.4,
-                "bitrateGlobal": 1318969,
-                "formatConteneur": "avi",
-                "audio": [
-                    {
-                        "codec": "mp3",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": 96000,
-                        "frequence": 48000,
-                        "langue": null
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "The Lion King 1½",
-            "langueOriginale": "en",
-            "fichierNormalise": "2004_Le Roi lion 3 Hakuna matata_TBD.avi"
-        },
-        {
             "id": "romeo_must_die",
             "titre": "Romeo Must Die",
             "annee": null,
@@ -32706,106 +32444,6 @@
             "titreOriginal": "Romeo Must Die",
             "langueOriginale": "en",
             "fichierNormalise": "Roméo doit mourir_2000_TBD.avi"
-        },
-        {
-            "id": "rox_rouky",
-            "titre": "Rox & Rouky",
-            "annee": null,
-            "langue": [
-                "VF"
-            ],
-            "taille": 720746496,
-            "genre": [
-                "Aventure"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/nae2Fo3Ulpzy3uTGjsFiH9K9FMX.jpg",
-            "fichier": "/Box_Films/Animation/Rox et Rouky/1981_Rox et Rouky_VF.AVI",
-            "nomFichier": "1981_Rox et Rouky_VF.AVI",
-            "imdbId": null,
-            "tmdbId": 10948,
-            "tmdbUrl": "https://www.themoviedb.org/movie/10948",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": "2002-06-06T08:58:31.000Z",
-            "titreTmdb": "Rox et Rouky",
-            "anneeTmdb": "1981",
-            "dureeTmdb": 83,
-            "descriptionTmdb": "Un fougueux petit renard appelé Rox grandit aux côtés de Rouky, un adorable chiot de chasse. Les deux se promettent une amitié éternelle. Mais lorsque Rouky atteint l'âge de la chasse, leur entente non conventionnelle est mise à l'épreuve.",
-            "collectionId": 100970,
-            "collectionNom": "Rox et Rouky - Saga",
-            "collectionDescription": "Rox, un renardeau orphelin, est recueilli par une brave fermière, la veuve Tartine. Il se fait rapidement de nouveaux amis parmi les animaux vivant aux abords de la ferme, tels que la chouette Big Mama, le moineau Dinky et le pivert Piqueur. Il se lie également d'amitié avec Rouky, le plus jeune chien de chasse du voisin, Amos Slade. Mais avec l'âge adulte, la Nature reprend ses droits.",
-            "collectionImage": "https://image.tmdb.org/t/p/w500/fk5VJKZxOAolnn2UGdOhcoxbJPP.jpg",
-            "collectionTmdbUrl": "https://www.themoviedb.org/collection/100970",
-            "type": "Animation",
-            "studio": "Disney Classic",
-            "ignoreInCollection": false,
-            "technique": {
-                "largeur": 640,
-                "hauteur": 368,
-                "resolution": "640x368",
-                "ratioImage": 1.739,
-                "codecVideo": "mpeg4",
-                "profilVideo": null,
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 1138604,
-                "framerate": 24.999,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 4758.478959,
-                "bitrateGlobal": 1211725,
-                "formatConteneur": "avi",
-                "audio": [
-                    {
-                        "codec": "wmav2",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": null,
-                        "bitrate": 64080,
-                        "frequence": 44100,
-                        "langue": null
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "The Fox and the Hound",
-            "langueOriginale": "en",
-            "fichierNormalise": "1981_Rox et Rouky_VF.AVI"
-        },
-        {
-            "id": "tmdb_9948",
-            "titre": "Rox et Rouky 2",
-            "annee": 2006,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 0,
-            "genre": [
-                "Aventure"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/fV5Prx26iq4uluZYTcsk3mR1H5o.jpg",
-            "fichier": null,
-            "nomFichier": null,
-            "tmdbId": 9948,
-            "tmdbUrl": "https://www.themoviedb.org/movie/9948",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": null,
-            "titreTmdb": "Rox et Rouky 2",
-            "titreOriginal": "The Fox and the Hound 2",
-            "anneeTmdb": 2006,
-            "descriptionTmdb": "En se rendant à la fête foraine du village, Rox et Rouky font la connaissance de Cash, le leader d'une troupe de chiens chantants. Celui-ci rêve de remporter le grand prix de la fête, mais Dixie, la diva du groupe, ne lui laisse guère l'occasion d'optimiser les répétitions. En revanche, la voix mélodieuse de Rouky charme Cash à tel point qu'il lui propose de prendre la place de Dixie dans la chorale, ce que le chiot accepte. Se sentant délaissé par son ami, Rox échafaude avec Dixie une singulière vengeance qui va rapidement tourner au drame…",
-            "collectionId": 100970,
-            "collectionNom": "Rox et Rouky - Saga",
-            "type": "Animation",
-            "studio": null,
-            "ignoreInCollection": true,
-            "langueOriginale": "en"
         },
         {
             "id": "s_o_s_fantomes_1_ghostbusters",
@@ -36077,74 +35715,6 @@
             "studio": null,
             "ignoreInCollection": true,
             "langueOriginale": "en"
-        },
-        {
-            "id": "storks_les_cigognes_2016",
-            "titre": "Storks Les cigognes",
-            "annee": 2016,
-            "langue": [
-                "VF"
-            ],
-            "taille": 730118490,
-            "genre": [
-                "Aventure"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/uXAA01xLmVOFLXr2uwL6NAwJHh4.jpg",
-            "fichier": "/Box_Films/Animation/Cigognes et compagnie_2016_VF.avi",
-            "nomFichier": "Cigognes et compagnie_2016_VF.avi",
-            "imdbId": null,
-            "tmdbId": 332210,
-            "tmdbUrl": "https://www.themoviedb.org/movie/332210",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": "2017-05-08T19:18:26.842Z",
-            "titreTmdb": "Cigognes et compagnie",
-            "anneeTmdb": "2016",
-            "dureeTmdb": 87,
-            "descriptionTmdb": "Pendant longtemps, les cigognes livraient les bébés. Désormais, elles acheminent des colis. Junior, coursier star des cigognes, va s'attirer un paquet d'ennuis après avoir activé la vieille machine à bébés, qui va fabriquer une adorable petite fille.",
-            "collectionId": null,
-            "collectionNom": null,
-            "collectionDescription": null,
-            "collectionImage": null,
-            "collectionTmdbUrl": null,
-            "type": "Animation",
-            "studio": "Autres",
-            "technique": {
-                "largeur": 720,
-                "hauteur": 304,
-                "resolution": "720x304",
-                "ratioImage": 2.368,
-                "codecVideo": "mpeg4",
-                "profilVideo": "Advanced Simple Profile",
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 985553,
-                "framerate": 23.976,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 5217.70833,
-                "bitrateGlobal": 1119446,
-                "formatConteneur": "avi",
-                "audio": [
-                    {
-                        "codec": "mp3",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": 128000,
-                        "frequence": 48000,
-                        "langue": null
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "Storks",
-            "langueOriginale": "en",
-            "fichierNormalise": "Cigognes et compagnie_2016_VF.avi"
         },
         {
             "id": "tmdb_85373",
@@ -40999,237 +40569,6 @@
             "langueOriginale": "en"
         },
         {
-            "id": "toy_story_1",
-            "titre": "Toy Story 1",
-            "annee": null,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 734459904,
-            "genre": [
-                "Comédie"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/4cWLRhub0yY9VJpdw0nqoTPYyiN.jpg",
-            "fichier": "/Box_Films/Animation/Toy Story/1995_Toy Story_TBD.avi",
-            "nomFichier": "1995_Toy Story_TBD.avi",
-            "imdbId": null,
-            "tmdbId": 862,
-            "tmdbUrl": "https://www.themoviedb.org/movie/862",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": "2005-12-06T00:23:42.000Z",
-            "titreTmdb": "Toy Story",
-            "anneeTmdb": "1995",
-            "dureeTmdb": 81,
-            "descriptionTmdb": "Dans un monde où les jouets vivent leur vie quand les humains ne sont pas présents, Toy Story emmène les spectateurs dans un voyage fantastique vu principalement par les yeux de deux rivaux : Woody, un cow-boy, et Buzz l'Éclair, un ranger de l’espace. Ce duo va devoir apprendre à mettre ses différences de côté et s'allier, lorsqu’il sera séparé de son propriétaire Andy.",
-            "collectionId": 10194,
-            "collectionNom": "Toy Story - Saga",
-            "collectionDescription": "Toy Story est une franchise de médias animés CGI créée par Pixar et distribuée par Walt Disney Pictures. La franchise est basée sur le concept anthropomorphique selon lequel tous les jouets, inconnus des humains, sont secrètement vivants, et les films se concentrent sur un groupe diversifié de jouets mettant en vedette un cow-boy classique nommé Sheriff Woody et un astronaute moderne nommé Buzz L'éclair. Le groupe se lance de manière inattendue dans des aventures qui les défient et les changent.",
-            "collectionImage": "https://image.tmdb.org/t/p/w500/eRs7ClNYvgbvBoZFQeeJqwFGSiY.jpg",
-            "collectionTmdbUrl": "https://www.themoviedb.org/collection/10194",
-            "type": "Animation",
-            "studio": "Pixar",
-            "ignoreInCollection": false,
-            "technique": {
-                "largeur": 640,
-                "hauteur": 352,
-                "resolution": "640x352",
-                "ratioImage": 1.818,
-                "codecVideo": "mpeg4",
-                "profilVideo": "Advanced Simple Profile",
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 1096633,
-                "framerate": 25,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 4639.88,
-                "bitrateGlobal": 1266342,
-                "formatConteneur": "avi",
-                "audio": [
-                    {
-                        "codec": "mp3",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": 160000,
-                        "frequence": 48000,
-                        "langue": null
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "Toy Story",
-            "langueOriginale": "en",
-            "fichierNormalise": "1995_Toy Story_TBD.avi"
-        },
-        {
-            "id": "toy_story_2",
-            "titre": "Toy Story 2",
-            "annee": null,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 492689408,
-            "genre": [
-                "Comédie"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/144DDQdfZxAK5xyPTETmygzGGuH.jpg",
-            "fichier": "/Box_Films/Animation/Toy Story/1999_Toy Story 2_TBD.avi",
-            "nomFichier": "1999_Toy Story 2_TBD.avi",
-            "imdbId": null,
-            "tmdbId": 863,
-            "tmdbUrl": "https://www.themoviedb.org/movie/863",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": "2003-02-24T15:18:36.000Z",
-            "titreTmdb": "Toy Story 2",
-            "anneeTmdb": "1999",
-            "dureeTmdb": 92,
-            "descriptionTmdb": "Andy part en colonie de vacances et laisse ses jouets à la maison. Les choses se gâtent quand le collectionneur Al McWhiggin kidnappe Woody. Dans l’appartement d’Al, Woody découvre qu’il est un objet de collection d’une émission des années 50, il rencontre d’autres jouets : Jessie, Pile-Poil, Papi Pépite. Buzz et les autres vont tenter de sauver Woody, avant qu’il ne devienne une pièce de musée.",
-            "collectionId": 10194,
-            "collectionNom": "Toy Story - Saga",
-            "collectionDescription": "Toy Story est une franchise de médias animés CGI créée par Pixar et distribuée par Walt Disney Pictures. La franchise est basée sur le concept anthropomorphique selon lequel tous les jouets, inconnus des humains, sont secrètement vivants, et les films se concentrent sur un groupe diversifié de jouets mettant en vedette un cow-boy classique nommé Sheriff Woody et un astronaute moderne nommé Buzz L'éclair. Le groupe se lance de manière inattendue dans des aventures qui les défient et les changent.",
-            "collectionImage": "https://image.tmdb.org/t/p/w500/eRs7ClNYvgbvBoZFQeeJqwFGSiY.jpg",
-            "collectionTmdbUrl": "https://www.themoviedb.org/collection/10194",
-            "type": "Animation",
-            "studio": "Pixar",
-            "ignoreInCollection": false,
-            "technique": {
-                "largeur": 512,
-                "hauteur": 272,
-                "resolution": "512x272",
-                "ratioImage": 1.882,
-                "codecVideo": "msmpeg4v3",
-                "profilVideo": null,
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 609357,
-                "framerate": 23.976,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 5310.268602,
-                "bitrateGlobal": 742244,
-                "formatConteneur": "avi",
-                "audio": [
-                    {
-                        "codec": "mp3",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": 128000,
-                        "frequence": 48000,
-                        "langue": null
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "Toy Story 2",
-            "langueOriginale": "en",
-            "fichierNormalise": "1999_Toy Story 2_TBD.avi"
-        },
-        {
-            "id": "tmdb_10193",
-            "titre": "Toy Story 3",
-            "annee": 2010,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 0,
-            "genre": [
-                "Comédie"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/zycAhl8iwRxu1NQ0tITqA6KXHIM.jpg",
-            "fichier": null,
-            "nomFichier": null,
-            "tmdbId": 10193,
-            "tmdbUrl": "https://www.themoviedb.org/movie/10193",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": null,
-            "titreTmdb": "Toy Story 3",
-            "titreOriginal": "Toy Story 3",
-            "anneeTmdb": 2010,
-            "descriptionTmdb": "Woody, Buzz l’Éclair et le reste des jouets reviennent dans une toute nouvelle aventure avec quelques nouveaux visages dont Ken et Barbie, le hérisson La Brosse et l’ours Lotso. Andy se prépare à partir pour l’université et Woody, Buzz, Jessie et les autres jouets se demandent ce qu’ils vont devenir. Quand ils arrivent à Sunnyside, c’est le début d’une nouvelle aventure.",
-            "collectionId": 10194,
-            "collectionNom": "Toy Story - Saga",
-            "type": "Animation",
-            "studio": null,
-            "ignoreInCollection": true,
-            "langueOriginale": "en"
-        },
-        {
-            "id": "tmdb_301528",
-            "titre": "Toy Story 4",
-            "annee": 2019,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 0,
-            "genre": [
-                "Comédie"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/qWtRA6rfUNm81A7ITDrq6WkfCNy.jpg",
-            "fichier": null,
-            "nomFichier": null,
-            "tmdbId": 301528,
-            "tmdbUrl": "https://www.themoviedb.org/movie/301528",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": null,
-            "titreTmdb": "Toy Story 4",
-            "titreOriginal": "Toy Story 4",
-            "anneeTmdb": 2019,
-            "descriptionTmdb": "Woody a toujours privilégié la joie et le bien‐être de ses jeunes propriétaires – Andy puis Bonnie – et de ses compagnons, n’hésitant pas à prendre tous les risques pour eux, aussi inconsidérés soient‐ils. L’arrivée de Forky, un nouveau jouet qui ne veut pas en être un dans la chambre de Bonnie, met toute la petite bande en émoi. C’est le début d’une grande aventure et d’un extraordinaire voyage pour Woody et ses amis. Le cowboy va découvrir à quel point le monde peut être vaste pour un jouet…",
-            "collectionId": 10194,
-            "collectionNom": "Toy Story - Saga",
-            "type": "Animation",
-            "studio": null,
-            "ignoreInCollection": true,
-            "langueOriginale": "en"
-        },
-        {
-            "id": "tmdb_1084244",
-            "titre": "Toy Story 5",
-            "annee": 2026,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 0,
-            "genre": [
-                "Comédie"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/zuqFWxKEwSCBuEihtRWbC9tri7R.jpg",
-            "fichier": null,
-            "nomFichier": null,
-            "tmdbId": 1084244,
-            "tmdbUrl": "https://www.themoviedb.org/movie/1084244",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": null,
-            "titreTmdb": "Toy Story 5",
-            "titreOriginal": "Toy Story 5",
-            "anneeTmdb": 2026,
-            "descriptionTmdb": "Buzz, Woody, Jessie et le reste de la bande verront leur travail remis en question lorsqu'ils découvriront que ce qui obsède les enfants d'aujourd'hui s’appelle... l'électronique !",
-            "collectionId": 10194,
-            "collectionNom": "Toy Story - Saga",
-            "type": "Animation",
-            "studio": null,
-            "ignoreInCollection": false,
-            "langueOriginale": "en"
-        },
-        {
             "id": "le_transporteur",
             "titre": "transporteur",
             "annee": null,
@@ -42181,41 +41520,31 @@
             "titre": "Violet Evergarden",
             "annee": 2019,
             "langue": [
+                "VO",
                 "VF"
             ],
-            "taille": 1219701249,
+            "taille": 1690160010,
             "genre": [
-                "Science-Fiction"
+                "Drame"
             ],
             "image": "https://image.tmdb.org/t/p/w342/h42ni8zSBCSGeoojtOLgcOQOfZC.jpg",
-            "fichier": "/Box_Films/Anime/Violet Evergarden Collection/2019_Violet Evergarden Éternité et la Poupée de Souvenirs Automatiques_VF.mkv",
-            "nomFichier": "2019_Violet Evergarden Éternité et la Poupée de Souvenirs Automatiques_VF.mkv",
+            "fichier": "/Box_Films/Anime/Violet Evergarden Collection/2019_Violet Evergarden Éternité et la Poupée de Souvenirs Automatiques_VO_VF.mkv",
+            "nomFichier": "2019_Violet Evergarden Éternité et la Poupée de Souvenirs Automatiques_VO_VF.mkv",
+            "fichierOriginal": "Violet.Evergarden.2019.MULTi.1080p.WEB.H264-EXTREME.mkv",
             "imdbId": null,
             "tmdbId": 610892,
             "tmdbUrl": "https://www.themoviedb.org/movie/610892",
             "doublonExact": false,
             "doublonProbable": false,
             "groupeDoublon": null,
-            "dateAjout": "2023-11-13T16:42:29.527Z",
-            "titreTmdb": "Violet Evergarden : Éternité et la Poupée de Souvenirs Automatiques",
-            "anneeTmdb": "2019",
-            "dureeTmdb": 90,
-            "descriptionTmdb": "Une jeune femme solitaire se sent à l'étroit dans son pensionnat jusqu'à ce qu'elle ait pour tutrice Violet, une rédactrice de lettres aux mains en métal.",
-            "collectionId": 1431054,
-            "collectionNom": "Violet Evergarden Collection",
-            "collectionDescription": "La guerre opposant Leidenschaftreich à l'Empire Gardarik a finalement pris fin après quatre longues années de conflit.\r Violet, une jeune fille formée dans le seul but de décimer les lignes ennemies, est hospitalisée suite à une violente opération. Après avoir tout perdu, elle se raccroche aux derniers mots du Major, son supérieur hiérarchique, mais sans comprendre leur signification.\r Se remettant de ses blessures, Violet est adoptée par la famille Evergarden mais ne se sentant pas à l'aise dans sa famille d'adoption, elle décide de commencer une nouvelle vie à CH Postal, une entreprise postale.\r Un jour, elle assiste par pur hasard au travail d'une «poupée de souvenirs automatiques», une personne qui retranscrit les pensées et les sentiments d'autrui dans des lettres. Intéressée, Violet commence à travailler en tant que poupée de souvenirs automatiques, un métier qui va lui permettre d'aider ses clients et de comprendre les derniers mots de celui qu'elle aimait.",
-            "collectionImage": "https://image.tmdb.org/t/p/w500/i1GeUWI9CfBVnpl3avGI4lfTCpS.jpg",
-            "collectionTmdbUrl": "https://www.themoviedb.org/collection/1431054",
-            "type": "Anime",
-            "studio": null,
-            "ignoreInCollection": false,
+            "dateAjout": "2026-11-30T07:35:56.903Z",
             "technique": {
-                "largeur": 1280,
-                "hauteur": 536,
-                "resolution": "1280x536",
-                "ratioImage": 2.388,
+                "largeur": 1920,
+                "hauteur": 1080,
+                "resolution": "1920x1080",
+                "ratioImage": 1.778,
                 "codecVideo": "h264",
-                "profilVideo": "High",
+                "profilVideo": "Main",
                 "pixelFormat": "yuv420p",
                 "bitsParComposante": 8,
                 "bitrateVideo": null,
@@ -42225,7 +41554,7 @@
                 "primairesCouleur": null,
                 "hdr": false,
                 "dureeFichier": 5458.592,
-                "bitrateGlobal": 1787569,
+                "bitrateGlobal": 2477063,
                 "formatConteneur": "matroska,webm",
                 "audio": [
                     {
@@ -42236,6 +41565,15 @@
                         "bitrate": 640000,
                         "frequence": 48000,
                         "langue": "fre"
+                    },
+                    {
+                        "codec": "eac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 640000,
+                        "frequence": 48000,
+                        "langue": "jpn"
                     }
                 ],
                 "sousTitres": [
@@ -42250,11 +41588,27 @@
                         "titre": "French"
                     }
                 ],
-                "zoneUtile": null
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 800,
+                    "x": 0,
+                    "y": 140
+                }
             },
+            "fichierNormalise": "Violet Evergarden_2019_VO_VF.mkv",
+            "titreTmdb": "Violet Evergarden : Éternité et la Poupée de Souvenirs Automatiques",
             "titreOriginal": "ヴァイオレット・エヴァーガーデン 外伝 - 永遠と自動手記人形 -",
             "langueOriginale": "ja",
-            "fichierNormalise": "2019_Violet Evergarden Éternité et la Poupée de Souvenirs Automatiques_VF.mkv"
+            "anneeTmdb": "2019",
+            "dureeTmdb": 90,
+            "descriptionTmdb": "Une jeune femme solitaire se sent à l'étroit dans son pensionnat jusqu'à ce qu'elle ait pour tutrice Violet, une rédactrice de lettres aux mains en métal.",
+            "collectionId": 1431054,
+            "collectionNom": "Violet Evergarden Collection",
+            "collectionDescription": "La guerre opposant Leidenschaftreich à l'Empire Gardarik a finalement pris fin après quatre longues années de conflit.\r Violet, une jeune fille formée dans le seul but de décimer les lignes ennemies, est hospitalisée suite à une violente opération. Après avoir tout perdu, elle se raccroche aux derniers mots du Major, son supérieur hiérarchique, mais sans comprendre leur signification.\r Se remettant de ses blessures, Violet est adoptée par la famille Evergarden mais ne se sentant pas à l'aise dans sa famille d'adoption, elle décide de commencer une nouvelle vie à CH Postal, une entreprise postale.\r Un jour, elle assiste par pur hasard au travail d'une «poupée de souvenirs automatiques», une personne qui retranscrit les pensées et les sentiments d'autrui dans des lettres. Intéressée, Violet commence à travailler en tant que poupée de souvenirs automatiques, un métier qui va lui permettre d'aider ses clients et de comprendre les derniers mots de celui qu'elle aimait.",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/i1GeUWI9CfBVnpl3avGI4lfTCpS.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/1431054",
+            "type": "Anime",
+            "studio": null
         },
         {
             "id": "tmdb_1052946",
@@ -42286,6 +41640,117 @@
             "studio": null,
             "ignoreInCollection": false,
             "langueOriginale": "ja"
+        },
+        {
+            "id": "violet_evergarden_gaiden_1080_dual_dd_ember_2019",
+            "titre": "Violet Evergarden Gaiden 1080 Dual DD EMBER",
+            "annee": 2019,
+            "langue": [
+                "VO",
+                "VOST"
+            ],
+            "taille": 1816444132,
+            "genre": [
+                "Drame"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/h42ni8zSBCSGeoojtOLgcOQOfZC.jpg",
+            "fichier": "/Box_Films/Anime/Violet Evergarden Collection/2019_Violet Evergarden Éternité et la Poupée de Souvenirs Automatiques_VO_VOST.mkv",
+            "nomFichier": "2019_Violet Evergarden Éternité et la Poupée de Souvenirs Automatiques_VO_VOST.mkv",
+            "fichierOriginal": "Violet.Evergarden.Gaiden.2019.1080..Dual.Audio.BDRip.10.bits.DD.x265-EMBER.mkv",
+            "imdbId": null,
+            "tmdbId": 610892,
+            "tmdbUrl": "https://www.themoviedb.org/movie/610892",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-11-30T02:43:13.299Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 800,
+                "resolution": "1920x800",
+                "ratioImage": 2.4,
+                "codecVideo": "hevc",
+                "profilVideo": "Main",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": null,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": null,
+                "transfertCouleur": null,
+                "primairesCouleur": null,
+                "hdr": false,
+                "dureeFichier": 5449.464,
+                "bitrateGlobal": 2666602,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "jpn"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "eng",
+                        "titre": "Dialogue@USBD"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "eng",
+                        "titre": "Signs & Songs@USBD"
+                    },
+                    {
+                        "codec": "ass",
+                        "langue": "eng",
+                        "titre": "Signs & Songs@D0ugyB0y)"
+                    },
+                    {
+                        "codec": "ass",
+                        "langue": "eng",
+                        "titre": "Dialogue@D0ugyB0y"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 800,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "Violet Evergarden Gaiden 1080 Dual DD EMBER_2019_TBD.mkv",
+            "titreTmdb": "Violet Evergarden : Éternité et la Poupée de Souvenirs Automatiques",
+            "titreOriginal": "ヴァイオレット・エヴァーガーデン 外伝 - 永遠と自動手記人形 -",
+            "langueOriginale": "ja",
+            "anneeTmdb": "2019",
+            "dureeTmdb": 90,
+            "descriptionTmdb": "Une jeune femme solitaire se sent à l'étroit dans son pensionnat jusqu'à ce qu'elle ait pour tutrice Violet, une rédactrice de lettres aux mains en métal.",
+            "collectionId": 1431054,
+            "collectionNom": "Violet Evergarden Collection",
+            "collectionDescription": "La guerre opposant Leidenschaftreich à l'Empire Gardarik a finalement pris fin après quatre longues années de conflit.\r Violet, une jeune fille formée dans le seul but de décimer les lignes ennemies, est hospitalisée suite à une violente opération. Après avoir tout perdu, elle se raccroche aux derniers mots du Major, son supérieur hiérarchique, mais sans comprendre leur signification.\r Se remettant de ses blessures, Violet est adoptée par la famille Evergarden mais ne se sentant pas à l'aise dans sa famille d'adoption, elle décide de commencer une nouvelle vie à CH Postal, une entreprise postale.\r Un jour, elle assiste par pur hasard au travail d'une «poupée de souvenirs automatiques», une personne qui retranscrit les pensées et les sentiments d'autrui dans des lettres. Intéressée, Violet commence à travailler en tant que poupée de souvenirs automatiques, un métier qui va lui permettre d'aider ses clients et de comprendre les derniers mots de celui qu'elle aimait.",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/i1GeUWI9CfBVnpl3avGI4lfTCpS.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/1431054",
+            "type": "Anime",
+            "studio": null,
+            "languesAudio": [
+                "EN"
+            ],
+            "languesSousTitres": [
+                "EN"
+            ]
         },
         {
             "id": "violet_evergarden_the_movie_2020",
@@ -42419,30 +41884,118 @@
             "langueOriginale": "en"
         },
         {
-            "id": "wanted",
+            "id": "wanted_2008",
             "titre": "Wanted",
-            "annee": null,
+            "annee": 2008,
             "langue": [
-                "TBD"
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
             ],
-            "taille": 728061952,
+            "taille": 3498383251,
             "genre": [
                 "Action"
             ],
             "image": "https://image.tmdb.org/t/p/w342/j0YQlXsfcYm5WQJS7i1XZWI5amk.jpg",
-            "fichier": "/Box_Films/Action/Wanted Choisis ton destin_2008_TBD.avi",
-            "nomFichier": "Wanted Choisis ton destin_2008_TBD.avi",
+            "fichier": "/Box_Films/Action/Wanted Choisis ton destin_2008_VO_VF_VOST_VOSTFR.mkv",
+            "nomFichier": "Wanted Choisis ton destin_2008_VO_VF_VOST_VOSTFR.mkv",
+            "fichierOriginal": "Wanted 2008 MULTi VFF VFQ VOSTFR AC3 HDLight 1080p x264.mkv",
             "imdbId": null,
             "tmdbId": 8909,
             "tmdbUrl": "https://www.themoviedb.org/movie/8909",
             "doublonExact": false,
             "doublonProbable": false,
             "groupeDoublon": null,
-            "dateAjout": "2008-08-04T10:59:20.000Z",
+            "dateAjout": "2026-11-30T00:48:49.943Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 816,
+                "resolution": "1920x816",
+                "ratioImage": 2.353,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 6600.48,
+                "bitrateGlobal": 4240156,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Forced"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Full"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "ENG Full"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "ENG Full SDH"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "spa",
+                        "titre": "SPA Full"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 816,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "Wanted_2008_VOSTFR.mkv",
             "titreTmdb": "Wanted : Choisis ton destin",
+            "titreOriginal": "Wanted",
+            "langueOriginale": "en",
             "anneeTmdb": "2008",
             "dureeTmdb": 110,
-            "descriptionTmdb": "Un employé de bureau frustré apprend qu'il est le fils d'un assassin professionnel et qu'il a les capacités surhumaines de tuer, ce qu'il partage avec son père",
+            "descriptionTmdb": "Wesley GIBSON, jeune employé angoissé et vulnérable, voit sa vie basculer lorsqu’une tueuse d’élite nommée Fox lui révèle qu’il est issu d’une lignée d’assassins dotés appartenant à une secte secrète. Sous l’impulsion de ses nouvelles capacités et du charismatique Sloan, Wesley s’entraîne à devenir un membre de cette confrérie afin de venger l'assassinat de son père. Cependant, tout n'est pas ce qui semble être...",
             "collectionId": null,
             "collectionNom": null,
             "collectionDescription": null,
@@ -42450,41 +42003,10 @@
             "collectionTmdbUrl": null,
             "type": "Film",
             "studio": null,
-            "technique": {
-                "largeur": 640,
-                "hauteur": 272,
-                "resolution": "640x272",
-                "ratioImage": 2.353,
-                "codecVideo": "mpeg4",
-                "profilVideo": "Advanced Simple Profile",
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 797640,
-                "framerate": 25,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 6216.6,
-                "bitrateGlobal": 936926,
-                "formatConteneur": "avi",
-                "audio": [
-                    {
-                        "codec": "mp3",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": 133280,
-                        "frequence": 48000,
-                        "langue": null
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "Wanted",
-            "langueOriginale": "en",
-            "fichierNormalise": "Wanted Choisis ton destin_2008_TBD.avi"
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ]
         },
         {
             "id": "wargames_dissolve_1983",
@@ -64604,20 +64126,21 @@
         9654,
         608,
         9359,
-        8909,
         2085,
         24428,
-        610892
+        610892,
+        299534,
+        1646
     ],
     "stockage": [
         {
             "lecteur": "Y",
-            "espaceLibre": 208594800640,
+            "espaceLibre": 202819727360,
             "capaciteTotale": 2000396742656
         },
         {
             "lecteur": "Z",
-            "espaceLibre": 164155023360,
+            "espaceLibre": 164154990592,
             "capaciteTotale": 1000169533440
         }
     ]

@@ -850,8 +850,7 @@ function createFilmFileCard(film) {
       showToast(await response.text(), "error");
       return;
     }
-          showToast(`Fichier supprimé`, "error", "55%");
-
+    showToast(`Fichier supprimé`, "error", "54%");
 
     const remainingFiles = (catalog?.films || []).filter(
       (item) =>
