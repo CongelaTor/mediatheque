@@ -230,6 +230,16 @@ function updateStats() {
     0,
   );
 
+  const allFilmsWithFiles = new Set();
+  for (const film of catalog.films) {
+    if (!film.fichier && !film.nomFichier) {
+      continue;
+    }
+    const key = getFilmGroupKey(film);
+    allFilmsWithFiles.add(key);
+  }
+  const allFilmsCount = allFilmsWithFiles.size;
+
   const nouveautes = catalog.films.filter(isFilmNouveaute);
   const nouveautesFilms = new Set();
   for (const film of nouveautes) {
@@ -421,21 +431,83 @@ function updateStats() {
       }
     },
   });
-  bindStatFilterRow("sideFilms", filmsCount, {
-    ajouts: "all",
-    singularLabel: "Film",
-    pluralLabel: "Films",
-    title:
-      currentPage === "collections"
-        ? "Afficher toutes les collections"
-        : "Afficher tous les films",
-    onClick: () => {
-      sessionStorage.setItem("allStatTarget", "films");
-      if (typeof selectAjouts === "function") {
-        selectAjouts("all");
-      }
-    },
-  });
+
+  const isExpandedScope =
+    (typeof currentStudio !== "undefined" && currentStudio !== "all") ||
+    (typeof currentAjouts !== "undefined" && currentAjouts !== "all");
+
+const sideCollectionsElt = document.getElementById("sideCollections");
+  const sideCollectionsRow = sideCollectionsElt?.closest(".sidebar-stat");
+  if (sideCollectionsElt && sideCollectionsRow) {
+    if (isExpandedScope) {
+      sideCollectionsRow.style.display = "";
+      sideCollectionsRow.style.cursor = "default";
+      sideCollectionsRow.title = "";
+      sideCollectionsRow.onclick = null;
+      const collectionsLabel =
+        collectionsCount > 1 ? "Collections au total" : "Collection au total";
+      sideCollectionsRow.innerHTML = `<span id="sideCollections">${collectionsCount}</span> ${collectionsLabel}`;
+    } else {
+      bindStatFilterRow("sideCollections", collectionsCount, {
+        ajouts: "all",
+        singularLabel: "Collection",
+        pluralLabel: "Collections",
+        title: "Afficher toutes les collections",
+        onClick: () => {
+          sessionStorage.setItem("allStatTarget", "collections");
+          if (
+            currentPage === "film-detail" ||
+            (currentPage === "films" &&
+              typeof isCollectionContextActive === "function" &&
+              isCollectionContextActive())
+          ) {
+            if (typeof setActiveCollectionContext === "function") {
+              setActiveCollectionContext();
+            }
+            if (typeof saveSidebarFiltersState === "function") {
+              saveSidebarFiltersState({ ajouts: "all" });
+            }
+            window.location.href = "collections.html";
+            return;
+          }
+          if (typeof selectAjouts === "function") {
+            selectAjouts("all");
+          }
+        },
+      });
+    }
+  }
+
+  const sideFilmsElt = document.getElementById("sideFilms");
+  const sideFilmsRow = sideFilmsElt?.closest(".sidebar-stat");
+  if (sideFilmsElt && sideFilmsRow) {
+    if (isExpandedScope) {
+      sideFilmsRow.style.display = "";
+      sideFilmsRow.style.cursor = "default";
+      sideFilmsRow.title = "";
+      sideFilmsRow.onclick = null;
+      const filmsLabel =
+        allFilmsCount > 1 ? "Films au total" : "Film au total";
+      sideFilmsRow.innerHTML = `<span id="sideFilms">${allFilmsCount}</span> ${filmsLabel}`;
+    } else {
+      bindStatFilterRow("sideFilms", filmsCount, {
+        ajouts: "all",
+        singularLabel: "Film",
+        pluralLabel: "Films",
+        title:
+          currentPage === "collections"
+            ? "Afficher toutes les collections"
+            : "Afficher tous les films",
+        onClick: () => {
+          sessionStorage.setItem("allStatTarget", "films");
+          if (typeof selectAjouts === "function") {
+            selectAjouts("all");
+          }
+        },
+      });
+    }
+  }
+  
   bindStatFilterRow("sideSeries", seriesCount, {
     ajouts: "all",
     singularLabel: "Série",

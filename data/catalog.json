@@ -11696,71 +11696,6 @@
             "fichierNormalise": "Edge of Tomorrow_2014_VF.avi"
         },
         {
-            "id": "edison_force",
-            "titre": "Edison Force",
-            "annee": null,
-            "langue": [
-                "VF"
-            ],
-            "taille": 734171136,
-            "genre": [
-                "Science-Fiction"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/hFgODkMtP5LalqmMTU9o122Pb9t.jpg",
-            "fichier": "/Box_Films/Science-Fiction/Edison_2005_VF.avi",
-            "nomFichier": "Edison_2005_VF.avi",
-            "imdbId": null,
-            "tmdbId": 10064,
-            "tmdbUrl": "https://www.themoviedb.org/movie/10064",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": "2008-03-26T21:20:02.000Z",
-            "titreTmdb": "Edison",
-            "anneeTmdb": "2005",
-            "dureeTmdb": 99,
-            "descriptionTmdb": "Pour avoir été le témoin de l'étrange lien qui existe entre le groupe d'intervention des forces de police de sa ville et un gang de trafiquants, un jeune journaliste, Josh Pollack, se retrouve en première ligne. Lâché par son patron, menacé par ceux dont il veut révéler le secret, il va devoir enquêter, et survivre…",
-            "collectionId": null,
-            "collectionNom": null,
-            "type": "Film",
-            "studio": null,
-            "technique": {
-                "largeur": 656,
-                "hauteur": 272,
-                "resolution": "656x272",
-                "ratioImage": 2.412,
-                "codecVideo": "mpeg4",
-                "profilVideo": "Advanced Simple Profile",
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 821595,
-                "framerate": 23.976,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 5951.952,
-                "bitrateGlobal": 986797,
-                "formatConteneur": "avi",
-                "audio": [
-                    {
-                        "codec": "mp3",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": 152440,
-                        "frequence": 48000,
-                        "langue": null
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "Edison",
-            "langueOriginale": "en",
-            "fichierNormalise": "Edison_2005_VF.avi"
-        },
-        {
             "id": "elektra_2005",
             "titre": "Elektra",
             "annee": 2005,
@@ -64130,7 +64065,8 @@
         24428,
         610892,
         299534,
-        1646
+        1646,
+        9502
     ],
     "stockage": [
         {

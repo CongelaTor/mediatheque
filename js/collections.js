@@ -2,7 +2,7 @@ let currentCollectionFilter = "all";
 
 function openFilmsNouveautes() {
   setActiveFilmsContext();
-saveSidebarFiltersState({ ajouts: "Nouveautés" });
+  saveSidebarFiltersState({ ajouts: "Nouveautés" });
   window.location.href = "films.html";
 }
 window.openFilmsNouveautes = openFilmsNouveautes;
@@ -316,6 +316,7 @@ function renderCollections() {
     );
     posterZone.onclick = () => {
       sessionStorage.setItem("collectionsSearch", currentSearch);
+      sessionStorage.setItem("collectionsScrollY", String(window.scrollY));
       sessionStorage.setItem("selectedCollectionId", collection.id);
       sessionStorage.setItem("selectedCollectionName", collection.nom);
       sessionStorage.setItem("collectionMode", "true");
@@ -360,6 +361,15 @@ function renderCollections() {
     posterZone.appendChild(badge);
     card.appendChild(posterZone);
     grid.appendChild(card);
+  }
+  const savedScrollY = Number(
+    sessionStorage.getItem("collectionsScrollY") || "0",
+  );
+  if (savedScrollY > 0) {
+    sessionStorage.removeItem("collectionsScrollY");
+    requestAnimationFrame(() => {
+      window.scrollTo({ top: savedScrollY, behavior: "instant" });
+    });
   }
 }
 

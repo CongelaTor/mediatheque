@@ -494,6 +494,10 @@ function renderTools() {
     `${fichiers.length} fichier${fichiers.length > 1 ? "s" : ""}`,
   );
 
+  if (typeof updateStats === "function") {
+    updateStats();
+  }
+  
   setText("filmsSubtitle", "Correction rapide");
 
   const titleCounts = {};

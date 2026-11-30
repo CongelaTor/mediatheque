@@ -66,15 +66,33 @@ async function initFilmsPage() {
 
   const sideCollectionsEl = document.getElementById("sideCollections");
   const sideCollectionsRow = sideCollectionsEl?.closest(".sidebar-stat");
-  if (sideCollectionsEl && sideCollectionsRow) {
-    if (!isCollectionContextActive()) {
-      sideCollectionsRow.style.display = "";
-      sideCollectionsRow.style.cursor = "default";
-      sideCollectionsRow.title = "";
-      sideCollectionsRow.onclick = null;
-      sideCollectionsRow.innerHTML =
-        '<span id="sideCollections" style="color: var(--muted); font-weight: 400;">Hors collection</span>';
+  const isExpandedScope =
+    (typeof currentStudio !== "undefined" && currentStudio !== "all") ||
+    (typeof currentAjouts !== "undefined" && currentAjouts !== "all");
+
+  const collectionsMap = new Map();
+  for (const film of catalog.films) {
+    if (!film.collectionId || !film.collectionNom) {
+      continue;
     }
+    if (!collectionsMap.has(film.collectionId)) {
+      collectionsMap.set(film.collectionId, []);
+    }
+    collectionsMap.get(film.collectionId).push(film);
+  }
+  const collectionsCount = collectionsMap.size;
+
+  if (sideCollectionsEl && sideCollectionsRow && isExpandedScope) {
+    sideCollectionsRow.style.display = "";
+    const collectionsLabel = isExpandedScope
+      ? collectionsCount > 1
+        ? "Collections au total"
+        : "Collection au total"
+      : collectionsCount > 1
+        ? "Collections"
+        : "Collection";
+    sideCollectionsRow.innerHTML = `<span id="sideCollections">${collectionsCount}
+      </span> ${collectionsLabel}`;
   }
   updateSidebarTitle("ajoutsTitle", "SELECTION", currentAjouts);
   updateSidebarTitle("actionsTitle", "ACTIONS", currentAjouts);
@@ -371,6 +389,13 @@ function renderFilms() {
   for (const film of films) {
     grid.appendChild(createFilmCard(film));
   }
+  const savedScrollY = Number(sessionStorage.getItem("filmsScrollY") || "0");
+  if (savedScrollY > 0) {
+    sessionStorage.removeItem("filmsScrollY");
+    requestAnimationFrame(() => {
+      window.scrollTo({ top: savedScrollY, behavior: "instant" });
+    });
+  }
   updateResumeButtons();
 }
 
@@ -436,6 +461,7 @@ function createFilmCard(film) {
       return;
     }
     if (film.titreTmdb) {
+      sessionStorage.setItem("filmsScrollY", String(window.scrollY));
       window.location.href = `film-detail.html?tmdbId=${film.tmdbId}`;
       return;
     }

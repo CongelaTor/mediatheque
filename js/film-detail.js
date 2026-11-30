@@ -13,9 +13,18 @@ async function initFilmDetailPage() {
       .querySelector('.nav-button[data-page="collections"]')
       ?.classList.add("active");
   }
-  document
-    .getElementById("sideCollectionsRow")
-    ?.classList.toggle("hidden", !isCollectionContextActive());
+
+  const sideCollectionsRow = document.getElementById("sideCollectionsRow");
+  if (sideCollectionsRow) {
+    sideCollectionsRow.classList.remove("hidden");
+    if (!isCollectionContextActive()) {
+      sideCollectionsRow.style.cursor = "default";
+      sideCollectionsRow.title = "";
+      sideCollectionsRow.onclick = null;
+      sideCollectionsRow.innerHTML =
+        '<span id="sideCollections" style="color: var(--muted); font-weight: 400;">Hors collection</span>';
+    }
+  }
 
   const params = new URLSearchParams(window.location.search);
   const tmdbId = Number(params.get("tmdbId"));
