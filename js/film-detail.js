@@ -37,6 +37,7 @@ async function initFilmDetailPage() {
   await loadCatalog();
   await loadFilmSearchConfig();
   initFiltersSidebar();
+  updateStats();
   updateSidebarTitle("ajoutsTitle", "SELECTION", currentAjouts);
   updateSidebarTitle("actionsTitle", "ACTIONS", currentAjouts);
   updateSidebarTitle("genreTitle", "GENRE", currentGenre);
@@ -55,7 +56,6 @@ async function initFilmDetailPage() {
     globalFilms.add(key);
   }
   setText("sideFilms", globalFilms.size);
-  updateStats();
   initResumeButtons();
   updateResumeButtons();
   initFilmDownloadFlag(tmdbId);
@@ -1198,6 +1198,8 @@ async function moveFilmFile(film, pathInfo) {
   film.nomFichier = result.nomFichier;
   const card = pathInfo.closest(".film-file-card");
   card.replaceWith(createFilmFileCard(film));
+  updateStats();
+  updateSidebarTitle("actionsTitle", "ACTIONS", currentAjouts);
   showToast(`Fichier déplacé`, "success", "55%");
 }
 

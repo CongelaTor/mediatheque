@@ -39032,93 +39032,20 @@
             "fichierNormalise": "The November Man_2014_VOSTFR.avi"
         },
         {
-            "id": "the_peacemaker_1997",
-            "titre": "The Peacemaker",
-            "annee": 1997,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 2132301039,
-            "genre": [
-                "Action"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/95M8ljYt6cfrO8RuBBxKujWXDTt.jpg",
-            "fichier": "/Box_Films/Action/Le Pacificateur_1997_TBD.mp4",
-            "nomFichier": "Le Pacificateur_1997_TBD.mp4",
-            "fichierOriginal": "The.Peacemaker.1997.1080p.BluRay.x264-.mp4",
-            "imdbId": null,
-            "tmdbId": 6623,
-            "tmdbUrl": "https://www.themoviedb.org/movie/6623",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": "2026-12-01T07:48:28.562Z",
-            "technique": {
-                "largeur": 1920,
-                "hauteur": 816,
-                "resolution": "1920x816",
-                "ratioImage": 2.353,
-                "codecVideo": "h264",
-                "profilVideo": "High",
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": 8,
-                "bitrateVideo": 2149143,
-                "framerate": 23.976,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 7430.464,
-                "bitrateGlobal": 2295739,
-                "formatConteneur": "mov,mp4,m4a,3gp,3g2,mj2",
-                "audio": [
-                    {
-                        "codec": "aac",
-                        "profil": "LC",
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": 139199,
-                        "frequence": 48000,
-                        "langue": "und"
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": {
-                    "largeurUtile": 1920,
-                    "hauteurUtile": 816,
-                    "x": 0,
-                    "y": 0
-                }
-            },
-            "fichierNormalise": "The Peacemaker_1997_TBD.mp4",
-            "titreTmdb": "Le Pacificateur",
-            "titreOriginal": "The Peacemaker",
-            "langueOriginale": "en",
-            "anneeTmdb": "1997",
-            "dureeTmdb": 124,
-            "descriptionTmdb": "Un train transportant des ogives nucléaires explose en Union Soviétique. Le docteur Kelly, spécialiste nucléaire, découvre que l'accident fait en réalité partie d'un complot destiné à dissimuler le vol des armes.",
-            "collectionId": null,
-            "collectionNom": null,
-            "collectionDescription": null,
-            "collectionImage": null,
-            "collectionTmdbUrl": null,
-            "type": "Film",
-            "studio": null
-        },
-        {
             "id": "the_peacemaker_5_1_1997",
             "titre": "The Peacemaker 5 1",
             "annee": 1997,
             "langue": [
-                "TBD"
+                "VO",
+                "VOST"
             ],
             "taille": 2137755825,
             "genre": [
                 "Action"
             ],
             "image": "https://image.tmdb.org/t/p/w342/95M8ljYt6cfrO8RuBBxKujWXDTt.jpg",
-            "fichier": "/Box_Films/- Nouveaux/The Peacemaker 1997 REMASTERED 1080p BluRay HEVC x265 5.1 BONE.mkv",
-            "nomFichier": "The Peacemaker 1997 REMASTERED 1080p BluRay HEVC x265 5.1 BONE.mkv",
+            "fichier": "/Box_Films/Action/Le Pacificateur_1997_VO_VOST.mkv",
+            "nomFichier": "Le Pacificateur_1997_VO_VOST.mkv",
             "fichierOriginal": "The Peacemaker 1997 REMASTERED 1080p BluRay HEVC x265 5.1 BONE.mkv",
             "imdbId": null,
             "tmdbId": 6623,
@@ -39201,7 +39128,10 @@
             "collectionNom": null,
             "collectionDescription": null,
             "collectionImage": null,
-            "collectionTmdbUrl": null
+            "collectionTmdbUrl": null,
+            "languesAudio": [
+                "EN"
+            ]
         },
         {
             "id": "the_pickup_rmteam_2025",
@@ -43715,89 +43645,21 @@
             ]
         },
         {
-            "id": "x_men_origins",
-            "titre": "X Men Origins",
-            "annee": null,
-            "langue": [
-                "VF"
-            ],
-            "taille": 734289920,
-            "genre": [
-                "Science-Fiction"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/ucJroLJ6RCqXY6hjYeLCW6jbWwE.jpg",
-            "fichier": "/Box_Films/Marvel/Wolverine/2009_X-Men Origins Wolverine_VF.Avi",
-            "nomFichier": "2009_X-Men Origins Wolverine_VF.Avi",
-            "imdbId": null,
-            "tmdbId": 2080,
-            "tmdbUrl": "https://www.themoviedb.org/movie/2080",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": "2010-06-12T23:29:46.953Z",
-            "titreTmdb": "X-Men Origins : Wolverine",
-            "anneeTmdb": "2009",
-            "dureeTmdb": 105,
-            "descriptionTmdb": "Ce film nous fait découvrir les origines du plus rebelle des héros Marvel et son histoire avant les événements de la trilogie X-Men. Hugh Jackman reprend son rôle fétiche de héros au pouvoir de régénération convoité par l'armée, et impitoyable jusqu'au bout des griffes. Après avoir intégré le programme militaire \"Weapon X\" qui transforme les mutants en armes vivantes, Wolverine n'a de cesse de retrouver ceux qui ont tué son père et la femme qu'il a aimée.",
-            "collectionId": 453993,
-            "collectionNom": "Wolverine - Saga",
-            "collectionDescription": "La saga basée sur l'histoire de Wolverine, le super-héros Marvel.",
-            "collectionImage": "https://image.tmdb.org/t/p/w500/oyKAIOQAK65LlEBKZaX4UkvU5wA.jpg",
-            "collectionTmdbUrl": "https://www.themoviedb.org/collection/453993",
-            "type": "Film",
-            "studio": "Marvel",
-            "ignoreInCollection": false,
-            "technique": {
-                "largeur": 640,
-                "hauteur": 272,
-                "resolution": "640x272",
-                "ratioImage": 2.353,
-                "codecVideo": "mpeg4",
-                "profilVideo": "Advanced Simple Profile",
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 772060,
-                "framerate": 23.976,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 6444.266016,
-                "bitrateGlobal": 911557,
-                "formatConteneur": "avi",
-                "audio": [
-                    {
-                        "codec": "mp3",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": 126832,
-                        "frequence": 48000,
-                        "langue": null
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "X-Men Origins: Wolverine",
-            "langueOriginale": "en",
-            "fichierNormalise": "2009_X-Men Origins Wolverine_VF.Avi"
-        },
-        {
             "id": "x_men_origins_wolverine_5_1_2009",
             "titre": "X Men Origins Wolverine 5 1",
             "annee": 2009,
             "langue": [
                 "VO",
-                "VF"
+                "VF",
+                "VOSTFR"
             ],
             "taille": 3138021736,
             "genre": [
                 "Science-Fiction"
             ],
             "image": "https://image.tmdb.org/t/p/w342/ucJroLJ6RCqXY6hjYeLCW6jbWwE.jpg",
-            "fichier": "/Box_Films/- Nouveaux/X-Men.Origins.Wolverine.2009.MULTi.VFF.1080p.HDLight.AC3.5.1.H264-LiHDL.mkv",
-            "nomFichier": "X-Men.Origins.Wolverine.2009.MULTi.VFF.1080p.HDLight.AC3.5.1.H264-LiHDL.mkv",
+            "fichier": "/Box_Films/Science-Fiction/Wolverine/2009_X-Men Origins Wolverine_VO_VF_VOSTFR.mkv",
+            "nomFichier": "2009_X-Men Origins Wolverine_VO_VF_VOSTFR.mkv",
             "fichierOriginal": "X-Men.Origins.Wolverine.2009.MULTi.VFF.1080p.HDLight.AC3.5.1.H264-LiHDL.mkv",
             "imdbId": null,
             "tmdbId": 2080,
@@ -43860,7 +43722,7 @@
             },
             "fichierNormalise": "X Men Origins Wolverine 5 1_2009_VO_VF.mkv",
             "type": "Film",
-            "studio": null,
+            "studio": "Marvel",
             "titreTmdb": "X-Men Origins : Wolverine",
             "titreOriginal": "X-Men Origins: Wolverine",
             "langueOriginale": "en",
@@ -43871,7 +43733,10 @@
             "collectionNom": "Wolverine - Saga",
             "collectionDescription": "La saga basée sur l'histoire de Wolverine, le super-héros Marvel.",
             "collectionImage": "https://image.tmdb.org/t/p/w500/oyKAIOQAK65LlEBKZaX4UkvU5wA.jpg",
-            "collectionTmdbUrl": "https://www.themoviedb.org/collection/453993"
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/453993",
+            "languesSousTitres": [
+                "FR"
+            ]
         },
         {
             "id": "xxx_2_next_level",
@@ -64595,7 +64460,6 @@
     "telechargements": [
         36668,
         1979,
-        2080,
         438695,
         9882,
         9738,
