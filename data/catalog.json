@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "dateDernierScan": "2026-12-01T13:13:49.791Z",
+    "dateDernierScan": "2026-12-01T15:54:59.400Z",
     "collections": [
         {
             "collectionId": 645,
@@ -33723,7 +33723,11 @@
             "langueOriginale": "en",
             "type": "Animation",
             "studio": "DreamWorks",
-            "fichierNormalise": "2021_Tous en scène 2_VF.avi"
+            "fichierNormalise": "2021_Tous en scène 2_VF.avi",
+            "languesSousTitres": [],
+            "languesAudio": [
+                "FR"
+            ]
         },
         {
             "id": "tmdb_1108794",
@@ -39110,7 +39114,7 @@
             ],
             "taille": 2137755825,
             "genre": [
-                "Thriller"
+                "Action"
             ],
             "image": "https://image.tmdb.org/t/p/w342/95M8ljYt6cfrO8RuBBxKujWXDTt.jpg",
             "fichier": "/Box_Films/- Nouveaux/The Peacemaker 1997 REMASTERED 1080p BluRay HEVC x265 5.1 BONE.mkv",
@@ -64616,7 +64620,7 @@
         },
         {
             "lecteur": "Z",
-            "espaceLibre": 164154957824,
+            "espaceLibre": 164154937344,
             "capaciteTotale": 1000169533440
         }
     ]

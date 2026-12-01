@@ -192,20 +192,32 @@ function hasMetadataError(fichier, category) {
     return false;
   }
   const categoryValue = fichier[category];
-  const valueCount = Array.isArray(categoryValue)
-    ? categoryValue.length
-    : categoryValue
-      ? 1
-      : 0;
-  if (category === "type" || category === "genre") {
-    return valueCount !== 1;
+  if (category === "type") {
+    return (
+      Array.isArray(categoryValue) ||
+      !categoryValue ||
+      !FILTER_TYPES.includes(categoryValue)
+    );
+  }
+  if (category === "genre") {
+    return Array.isArray(categoryValue)
+      ? categoryValue.length !== 1 || !FILTER_GENRES.includes(categoryValue[0])
+      : !categoryValue || !FILTER_GENRES.includes(categoryValue);
   }
   if (category === "studio") {
-    return fichier.type === "Animation" ? valueCount !== 1 : valueCount > 1;
+    return fichier.type === "Animation"
+      ? Array.isArray(categoryValue)
+        ? categoryValue.length !== 1 ||
+          !FILTER_STUDIOS.includes(categoryValue[0])
+        : !categoryValue || !FILTER_STUDIOS.includes(categoryValue)
+      : Array.isArray(categoryValue)
+        ? categoryValue.length > 1 ||
+          (categoryValue.length === 1 &&
+            !FILTER_STUDIOS.includes(categoryValue[0]))
+        : Boolean(categoryValue) && !FILTER_STUDIOS.includes(categoryValue);
   }
   return false;
 }
-
 function getMetadataErrorCount() {
   return catalog.films.filter(
     (fichier) =>

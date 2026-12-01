@@ -236,7 +236,7 @@ if (scanType === "films" || scanType === "nouveaux") {
   logStat("Séries au catalogue", syncedCatalog.series.length);
   console.log("");
 }
-console.log("Catalogue synchronisé.");
+console.log("Scan terminé.");
 
 function getStorageInfo(sources) {
   const storageByRoot = new Map();
