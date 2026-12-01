@@ -1065,8 +1065,8 @@ function createFilmFileCard(film) {
   const normalizedPath = getNormalizedFilmPath(film);
 
   const isCurrentPathCorrect =
-    film.fichier.replaceAll("\\", "/") ===
-    normalizedPath?.replaceAll("\\", "/");
+    film.fichier.replaceAll("\\", "/").toLowerCase() ===
+    normalizedPath?.replaceAll("\\", "/").toLowerCase();
   const hasValidDestination = Array.isArray(film.genre)
     ? film.genre.length === 1 && Boolean(film.genre[0])
     : Boolean(film.genre);

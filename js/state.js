@@ -117,6 +117,17 @@ function saveSidebarFiltersState(changes = {}) {
   localStorage.setItem(key, JSON.stringify(state));
 }
 
+ function resetSidebarFiltersState() {
+    currentAjouts = "all";
+    currentGenre = "all";
+    currentType = "all";
+    currentStudio = "all";
+    currentLanguage = "all";
+    currentQuality = "all";
+    sortRecent = false;
+    saveSidebarFiltersState();
+  }
+  
 function saveToolsButtonsState() {
   const state = {
     showType,

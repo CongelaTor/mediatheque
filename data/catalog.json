@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "dateDernierScan": "2026-11-30T14:33:41.067Z",
+    "dateDernierScan": "2026-12-01T13:13:49.791Z",
     "collections": [
         {
             "collectionId": 645,
@@ -1209,7 +1209,10 @@
             "titre": "2002 Spider Man",
             "annee": null,
             "langue": [
-                "VO"
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
             ],
             "taille": 3566048784,
             "genre": [
@@ -1321,7 +1324,11 @@
             "collectionTmdbUrl": "https://www.themoviedb.org/collection/556",
             "ignoreInCollection": false,
             "type": "Film",
-            "studio": "Marvel"
+            "studio": "Marvel",
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ]
         },
         {
             "id": "a_captain_2019",
@@ -2909,7 +2916,7 @@
                 "Science-Fiction"
             ],
             "image": "https://image.tmdb.org/t/p/w342/ghbBIweVDjTyx983GQmnCPGlE3U.jpg",
-            "fichier": "/Box_Films/Science-Fiction/Aquaman/2018_Aquaman_VO_VF_VOSTFR.mkv",
+            "fichier": "/Box_Films/Marvel/Aquaman/2018_Aquaman_VO_VF_VOSTFR.mkv",
             "nomFichier": "2018_Aquaman_VO_VF_VOSTFR.mkv",
             "imdbId": null,
             "tmdbId": 297802,
@@ -2992,7 +2999,8 @@
             "studio": "Marvel",
             "languesSousTitres": [
                 "FR"
-            ]
+            ],
+            "fichierOriginal": "2018_Aquaman_VO_VF_VOSTFR.mkv"
         },
         {
             "id": "aquaman_and_the_kingdom_2023",
@@ -9630,7 +9638,9 @@
             "titre": "Daredevil",
             "annee": null,
             "langue": [
-                "VO"
+                "VO",
+                "VF",
+                "VOSTFR"
             ],
             "taille": 6035723296,
             "genre": [
@@ -9716,7 +9726,11 @@
             "collectionNom": null,
             "collectionDescription": null,
             "collectionImage": null,
-            "collectionTmdbUrl": null
+            "collectionTmdbUrl": null,
+            "languesAudio": [
+                "EN",
+                "FR"
+            ]
         },
         {
             "id": "dark_phoenix_2019",
@@ -10076,7 +10090,7 @@
             "collectionImage": "https://image.tmdb.org/t/p/w500/wOBgRb2Fa0axJVsW7tQC3oNRLrf.jpg",
             "collectionTmdbUrl": "https://www.themoviedb.org/collection/86066",
             "type": "Animation",
-            "studio": null,
+            "studio": "DreamWorks",
             "languesSousTitres": [
                 "EN",
                 "FR"
@@ -10191,7 +10205,7 @@
             "collectionImage": "https://image.tmdb.org/t/p/w500/wOBgRb2Fa0axJVsW7tQC3oNRLrf.jpg",
             "collectionTmdbUrl": "https://www.themoviedb.org/collection/86066",
             "type": "Animation",
-            "studio": null,
+            "studio": "DreamWorks",
             "languesSousTitres": [
                 "EN",
                 "FR"
@@ -12221,7 +12235,7 @@
             ],
             "taille": 2932791366,
             "genre": [
-                "Comédie"
+                "Aventure"
             ],
             "image": "https://image.tmdb.org/t/p/w342/3pNUKmcLhix0qEXsOUEVN15risM.jpg",
             "fichier": "/Box_Films/Animation/Ernest & Célestine/2012_Ernest et Célestine_TBD.mkv",
@@ -12994,7 +13008,7 @@
                 "Science-Fiction"
             ],
             "image": "https://image.tmdb.org/t/p/w342/9Ejo1jwcq4T3CtB2fbUd2qLZOS6.jpg",
-            "fichier": "/Box_Films/Science-Fiction/Les 4 Fantastiques/2007_Les 4 Fantastiques et le Surfer d'argent_VO.mkv",
+            "fichier": "/Box_Films/Marvel/Les 4 Fantastiques/2007_Les 4 Fantastiques et le Surfer d'argent_VO.mkv",
             "nomFichier": "2007_Les 4 Fantastiques et le Surfer d'argent_VO.mkv",
             "imdbId": null,
             "tmdbId": 1979,
@@ -13052,7 +13066,8 @@
             "languesAudio": [
                 "EN"
             ],
-            "ignoreInCollection": false
+            "ignoreInCollection": false,
+            "fichierOriginal": "2007_Les 4 Fantastiques et le Surfer d'argent_VO.mkv"
         },
         {
             "id": "fast_and_2001",
@@ -13737,10 +13752,10 @@
             ],
             "taille": 1466618520,
             "genre": [
-                "Action"
+                "Sport"
             ],
             "image": "https://image.tmdb.org/t/p/w342/2KQI0x6AEdbiN6z4LWjKZHukMzZ.jpg",
-            "fichier": "/Box_Films/Action/Le Mans 66_2019_VF.avi",
+            "fichier": "/Box_Films/Sport/Le Mans 66_2019_VF.avi",
             "nomFichier": "Le Mans 66_2019_VF.avi",
             "imdbId": null,
             "tmdbId": 359724,
@@ -13794,7 +13809,8 @@
             "langueOriginale": "en",
             "type": "Film",
             "studio": null,
-            "fichierNormalise": "Le Mans 66_2019_VF.avi"
+            "fichierNormalise": "Le Mans 66_2019_VF.avi",
+            "fichierOriginal": "Le Mans 66_2019_VF.avi"
         },
         {
             "id": "forrest",
@@ -21225,53 +21241,177 @@
             "fichierNormalise": "2011_Au bout de la nuit 2_VO_VOST.mkv"
         },
         {
-            "id": "kung_fu_panda",
+            "id": "kung_fu_panda_2008",
             "titre": "Kung Fu Panda",
-            "annee": null,
+            "annee": 2008,
             "langue": [
-                "VF"
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
             ],
-            "taille": 920915968,
+            "taille": 2663785200,
             "genre": [
                 "Action"
             ],
             "image": "https://image.tmdb.org/t/p/w342/pxZNY88UWH0uic83QHBSh2yFEYL.jpg",
-            "fichier": "/Box_Films/Animation/Kung Fu Panda/2008_Kung Fu Panda_VF.avi",
-            "nomFichier": "2008_Kung Fu Panda_VF.avi",
+            "fichier": "/Box_Films/Animation/Kung Fu Panda/2008_Kung Fu Panda_VO_VF_VOST_VOSTFR.mkv",
+            "nomFichier": "2008_Kung Fu Panda_VO_VF_VOST_VOSTFR.mkv",
+            "fichierOriginal": "Kung Fu Panda 2008 MULTi VFF-VFQ-VOA AC3 1080p HDLight x264.mkv",
             "imdbId": null,
             "tmdbId": 9502,
             "tmdbUrl": "https://www.themoviedb.org/movie/9502",
             "doublonExact": false,
             "doublonProbable": false,
             "groupeDoublon": null,
-            "dateAjout": "2009-01-16T13:36:45.906Z",
+            "dateAjout": "2026-11-30T21:00:30.543Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 816,
+                "resolution": "1920x816",
+                "ratioImage": 2.353,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 5529.582,
+                "bitrateGlobal": 3853868,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 384000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 384000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 384000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Full"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "ENG Full"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 816,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "Kung Fu Panda_2008_VO_VF.mkv",
             "titreTmdb": "Kung Fu Panda",
+            "titreOriginal": "Kung Fu Panda",
+            "langueOriginale": "en",
             "anneeTmdb": "2008",
             "dureeTmdb": 82,
             "descriptionTmdb": "Passionné, costaud et quelque peu maladroit, Po est sans conteste le plus grand fan de kung‐fu. Serveur dans le restaurant de nouilles de son père, son habileté reste encore à prouver. Élu pour accomplir une ancienne prophétie, Po rejoint le monde du kung‐fu afin d'apprendre les arts martiaux auprès de ses idoles, les légendaires Cinq Cyclones : Tigresse, Grue, Mante, Vipère et Singe, sous les ordres de leur professeur et entraîneur, Maître Shifu. Mais Taï Lung, le léopard des neiges fourbe et animé d'un désir de vengeance, approche à grands pas, et c'est Po qui sera chargé de défendre la vallée face à cette menace grandissante.",
             "collectionId": 77816,
             "collectionNom": "Kung Fu Panda - Saga",
+            "collectionDescription": "Les aventures de Po et des Cinq Cyclones : Tigresse, Grue, Mante, Vipère, et Singe, sous les ordres du maître Shifu.",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/3L8wOe5R1WyzaHMpyfjdWpHhcjN.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/77816",
             "type": "Animation",
             "studio": "DreamWorks",
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ]
+        },
+        {
+            "id": "kung_fu_panda_2_2011",
+            "titre": "Kung Fu Panda 2",
+            "annee": 2011,
+            "langue": [
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
+            ],
+            "taille": 2612868975,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/wKVBcZn7v7PH7jbjMGtP4Vhd1Rx.jpg",
+            "fichier": "/Box_Films/Animation/Kung Fu Panda/2011_Kung Fu Panda 2_VO_VF_VOST_VOSTFR.mkv",
+            "nomFichier": "2011_Kung Fu Panda 2_VO_VF_VOST_VOSTFR.mkv",
+            "fichierOriginal": "Kung Fu Panda 2 2011 MULTi VFF-VFQ-VOA AC3 1080p HDLight x264.mkv",
+            "imdbId": null,
+            "tmdbId": 49444,
+            "tmdbUrl": "https://www.themoviedb.org/movie/49444",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-11-30T18:34:41.537Z",
             "technique": {
-                "largeur": 608,
-                "hauteur": 256,
-                "resolution": "608x256",
-                "ratioImage": 2.375,
-                "codecVideo": "mpeg4",
-                "profilVideo": "Advanced Simple Profile",
+                "largeur": 1920,
+                "hauteur": 816,
+                "resolution": "1920x816",
+                "ratioImage": 2.353,
+                "codecVideo": "h264",
+                "profilVideo": "High",
                 "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 1001841,
-                "framerate": 25,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
                 "hdr": false,
-                "dureeFichier": 5293.08,
-                "bitrateGlobal": 1391879,
-                "formatConteneur": "avi",
+                "dureeFichier": 5424.119,
+                "bitrateGlobal": 3853704,
+                "formatConteneur": "matroska,webm",
                 "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 384000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 384000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    },
                     {
                         "codec": "ac3",
                         "profil": null,
@@ -21282,106 +21422,265 @@
                         "langue": null
                     }
                 ],
-                "sousTitres": [],
-                "zoneUtile": null
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Full"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "ENG Full"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 816,
+                    "x": 0,
+                    "y": 0
+                }
             },
-            "titreOriginal": "Kung Fu Panda",
-            "langueOriginale": "en",
-            "fichierNormalise": "2008_Kung Fu Panda_VF.avi",
-            "ignoreInCollection": false
-        },
-        {
-            "id": "tmdb_49444",
-            "titre": "Kung Fu Panda 2",
-            "annee": 2011,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 0,
-            "genre": [
-                "Action"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/wKVBcZn7v7PH7jbjMGtP4Vhd1Rx.jpg",
-            "fichier": null,
-            "nomFichier": null,
-            "tmdbId": 49444,
-            "tmdbUrl": "https://www.themoviedb.org/movie/49444",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": null,
+            "fichierNormalise": "Kung Fu Panda 2_2011_VO_VF.mkv",
             "titreTmdb": "Kung Fu Panda 2",
             "titreOriginal": "Kung Fu Panda 2",
-            "anneeTmdb": 2011,
+            "langueOriginale": "en",
+            "anneeTmdb": "2011",
+            "dureeTmdb": 95,
             "descriptionTmdb": "Le rêve de Po s’est réalisé. Il est devenu le Guerrier Dragon, qui protège la Vallée de la Paix avec ses amis les Cinq Cyclones : Tigresse, Grue, Mante, Vipère et Singe. Mais cette vie topissime est menacée par un nouvel ennemi, décidé à conquérir la Chine et anéantir le kung‐fu à l’aide d’une arme secrète et indestructible. Comment Po pourra‐t‐il triompher d’une arme plus forte que le kung‐fu ? Il devra se tourner vers son passé et découvrir le secret de ses mystérieuses origines. Alors seulement, il pourra libérer la force nécessaire pour vaincre.",
             "collectionId": 77816,
             "collectionNom": "Kung Fu Panda - Saga",
+            "collectionDescription": "Les aventures de Po et des Cinq Cyclones : Tigresse, Grue, Mante, Vipère, et Singe, sous les ordres du maître Shifu.",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/3L8wOe5R1WyzaHMpyfjdWpHhcjN.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/77816",
             "type": "Animation",
-            "studio": null,
-            "ignoreInCollection": false,
-            "langueOriginale": "en"
+            "studio": "DreamWorks",
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ]
         },
         {
-            "id": "tmdb_140300",
-            "titre": "Kung Fu Panda 3",
+            "id": "kung_fu_panda_3_rav1ne_2016",
+            "titre": "Kung Fu Panda 3 RAV1NE",
             "annee": 2016,
             "langue": [
-                "TBD"
+                "VO",
+                "VF",
+                "VOST"
             ],
-            "taille": 0,
+            "taille": 2456188482,
             "genre": [
                 "Action"
             ],
             "image": "https://image.tmdb.org/t/p/w342/qUrLaT8NLUXpP9cOmLftdKt98Ag.jpg",
-            "fichier": null,
-            "nomFichier": null,
+            "fichier": "/Box_Films/Animation/Kung Fu Panda/2016_Kung Fu Panda 3_VO_VF_VOST.mkv",
+            "nomFichier": "2016_Kung Fu Panda 3_VO_VF_VOST.mkv",
+            "fichierOriginal": "Kung.Fu.Panda.3.2016.1080p.BluRay.AV1.Opus.MULTi4-RAV1NE.mkv",
+            "imdbId": null,
             "tmdbId": 140300,
             "tmdbUrl": "https://www.themoviedb.org/movie/140300",
             "doublonExact": false,
             "doublonProbable": false,
             "groupeDoublon": null,
-            "dateAjout": null,
+            "dateAjout": "2026-12-01T01:36:03.573Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 816,
+                "resolution": "1920x816",
+                "ratioImage": 2.353,
+                "codecVideo": "av1",
+                "profilVideo": "Main",
+                "pixelFormat": "yuv420p10le",
+                "bitsParComposante": null,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": null,
+                "transfertCouleur": null,
+                "primairesCouleur": null,
+                "hdr": false,
+                "dureeFichier": 5694.727,
+                "bitrateGlobal": 3450474,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "opus",
+                        "profil": null,
+                        "canaux": 8,
+                        "disposition": "7.1",
+                        "bitrate": null,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    },
+                    {
+                        "codec": "opus",
+                        "profil": null,
+                        "canaux": 2,
+                        "disposition": "stereo",
+                        "bitrate": null,
+                        "frequence": 48000,
+                        "langue": "fin"
+                    },
+                    {
+                        "codec": "opus",
+                        "profil": null,
+                        "canaux": 2,
+                        "disposition": "stereo",
+                        "bitrate": null,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "opus",
+                        "profil": null,
+                        "canaux": 2,
+                        "disposition": "stereo",
+                        "bitrate": null,
+                        "frequence": 48000,
+                        "langue": "spa"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "eng",
+                        "titre": "English PGS"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "English SRT"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 816,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "Kung Fu Panda 3 RAV1NE_2016_TBD.mkv",
             "titreTmdb": "Kung Fu Panda 3",
             "titreOriginal": "Kung Fu Panda 3",
-            "anneeTmdb": 2016,
+            "langueOriginale": "en",
+            "anneeTmdb": "2016",
+            "dureeTmdb": 95,
             "descriptionTmdb": "Po avait toujours cru son père panda disparu, mais le voilà qui réapparaît ! Enfin réunis, père et fils vont voyager jusqu’au paradis secret du peuple panda. Ils y feront la connaissance de certains de leurs semblables, tous plus déjantés les uns que les autres. Mais lorsque le maléfique Kaï décide de s’attaquer aux plus grands maîtres de kung‐fu à travers toute la Chine, Po va devoir réussir l’impossible : transformer tout un village de pandas maladroits et rigolards en experts des arts martiaux, les redoutables Kung‐Fu Pandas !",
             "collectionId": 77816,
             "collectionNom": "Kung Fu Panda - Saga",
+            "collectionDescription": "Les aventures de Po et des Cinq Cyclones : Tigresse, Grue, Mante, Vipère, et Singe, sous les ordres du maître Shifu.",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/3L8wOe5R1WyzaHMpyfjdWpHhcjN.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/77816",
+            "languesSousTitres": [
+                "EN"
+            ],
             "type": "Animation",
-            "studio": null,
-            "ignoreInCollection": false,
-            "langueOriginale": "en"
+            "studio": "DreamWorks",
+            "languesAudio": [
+                "EN",
+                "FR"
+            ]
         },
         {
-            "id": "tmdb_1011985",
+            "id": "kung_fu_panda_4_2024",
             "titre": "Kung Fu Panda 4",
             "annee": 2024,
             "langue": [
-                "TBD"
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
             ],
-            "taille": 0,
+            "taille": 5446741719,
             "genre": [
                 "Action"
             ],
             "image": "https://image.tmdb.org/t/p/w342/y8K9wRRv7YK1ACHqaDlMBrNebVU.jpg",
-            "fichier": null,
-            "nomFichier": null,
+            "fichier": "/Box_Films/Animation/Kung Fu Panda/2024_Kung Fu Panda 4_VO_VF_VOST_VOSTFR.mkv",
+            "nomFichier": "2024_Kung Fu Panda 4_VO_VF_VOST_VOSTFR.mkv",
+            "fichierOriginal": "Kung.Fu.Panda.4.2024.MULTi.VFQ.1080p.WEB.H264-FW.mkv",
+            "imdbId": null,
             "tmdbId": 1011985,
             "tmdbUrl": "https://www.themoviedb.org/movie/1011985",
             "doublonExact": false,
             "doublonProbable": false,
             "groupeDoublon": null,
-            "dateAjout": null,
+            "dateAjout": "2026-11-30T20:04:08.546Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 800,
+                "resolution": "1920x800",
+                "ratioImage": 2.4,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 5713.856,
+                "bitrateGlobal": 7626011,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "eac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 640000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "eac3",
+                        "profil": "Dolby Digital Plus + Dolby Atmos",
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 768000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "VFQ"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "SDH"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 800,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "Kung Fu Panda 4_2024_VO_VF.mkv",
             "titreTmdb": "Kung Fu Panda 4",
             "titreOriginal": "Kung Fu Panda 4",
-            "anneeTmdb": 2024,
+            "langueOriginale": "en",
+            "anneeTmdb": "2024",
+            "dureeTmdb": 94,
             "descriptionTmdb": "Après trois aventures dans lesquelles le guerrier dragon Po a combattu les maîtres du mal les plus redoutables grâce à un courage et des compétences en arts martiaux inégalés, le destin va de nouveau frapper à sa porte pour l'inviter à enfin se reposer. Plus précisément, pour être nommé chef spirituel de la vallée de la Paix.",
             "collectionId": 77816,
             "collectionNom": "Kung Fu Panda - Saga",
+            "collectionDescription": "Les aventures de Po et des Cinq Cyclones : Tigresse, Grue, Mante, Vipère, et Singe, sous les ordres du maître Shifu.",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/3L8wOe5R1WyzaHMpyfjdWpHhcjN.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/77816",
             "type": "Animation",
-            "studio": null,
-            "ignoreInCollection": false,
-            "langueOriginale": "en"
+            "studio": "DreamWorks",
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ]
         },
         {
             "id": "kung_fu_panda_les_secrets_des_cinq_cyclones",
@@ -22112,104 +22411,6 @@
             "fichierNormalise": "L'Apprenti sorcier_2010_VF.avi"
         },
         {
-            "id": "l_arme_fatale_3",
-            "titre": "L'arme fatale 3",
-            "annee": null,
-            "langue": [
-                "VO",
-                "VF",
-                "VOSTFR",
-                "VOST"
-            ],
-            "taille": 3174251312,
-            "genre": [
-                "Action"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/zsrpmK8H9LokswJYJaUKLL6yHEB.jpg",
-            "fichier": "/Box_Films/Action/L'arme fatale/1992_L'Arme fatale 3_VO_VF_VOST_VOSTFR.mkv",
-            "nomFichier": "1992_L'Arme fatale 3_VO_VF_VOST_VOSTFR.mkv",
-            "imdbId": null,
-            "tmdbId": 943,
-            "tmdbUrl": "https://www.themoviedb.org/movie/943",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": "2026-11-26T18:12:34.048Z",
-            "titreTmdb": "L'Arme fatale 3",
-            "anneeTmdb": "1992",
-            "dureeTmdb": 118,
-            "descriptionTmdb": "Le sergent Murtaugh est à deux doigts de la retraite, mais une imprudence de son partenaire Riggs leur vaut d'être rétrogradés au rang de simple flic. Ils n'en décident pas moins de continuer à leur compte l'enquête commencée sur un trafic d'armes volées dans leur commissariat, en compagnie de Lorna Cole, énergique inspectrice de l'IGS.",
-            "collectionId": 945,
-            "collectionNom": "L'Arme Fatale - Saga",
-            "type": "Film",
-            "studio": null,
-            "ignoreInCollection": false,
-            "technique": {
-                "largeur": 640,
-                "hauteur": 256,
-                "resolution": "640x256",
-                "ratioImage": 2.5,
-                "codecVideo": "rv40",
-                "profilVideo": null,
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": null,
-                "framerate": 25,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 6785.146,
-                "bitrateGlobal": 874512,
-                "formatConteneur": "matroska,webm",
-                "audio": [
-                    {
-                        "codec": "vorbis",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": null,
-                        "frequence": 48000,
-                        "langue": "fre"
-                    },
-                    {
-                        "codec": "vorbis",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": null,
-                        "frequence": 48000,
-                        "langue": "eng"
-                    }
-                ],
-                "sousTitres": [
-                    {
-                        "codec": "subrip",
-                        "langue": "mul",
-                        "titre": "Présentation"
-                    },
-                    {
-                        "codec": "dvd_subtitle",
-                        "langue": "fre",
-                        "titre": "Français"
-                    },
-                    {
-                        "codec": "dvd_subtitle",
-                        "langue": "eng",
-                        "titre": "Anglais"
-                    }
-                ],
-                "zoneUtile": null
-            },
-            "titreOriginal": "Lethal Weapon 3",
-            "langueOriginale": "en",
-            "fichierNormalise": "1992_L'Arme fatale 3_TBD.mkv",
-            "languesSousTitres": [
-                "EN",
-                "FR"
-            ]
-        },
-        {
             "id": "l_arme_fatale_i_1987",
             "titre": "L'arme Fatale I",
             "annee": 1987,
@@ -22224,7 +22425,7 @@
                 "Action"
             ],
             "image": "https://image.tmdb.org/t/p/w342/uh1ImPGPySZ0bKEVgPDIXHLt22.jpg",
-            "fichier": "/Box_Films/Action/L'arme fatale/1987_L'Arme fatale_VO_VF_VOST_VOSTFR.mkv",
+            "fichier": "/Box_Films/Action/L'Arme fatale/1987_L'Arme fatale_VO_VF_VOST_VOSTFR.mkv",
             "nomFichier": "1987_L'Arme fatale_VO_VF_VOST_VOSTFR.mkv",
             "imdbId": null,
             "tmdbId": 941,
@@ -22334,7 +22535,7 @@
                 "Action"
             ],
             "image": "https://image.tmdb.org/t/p/w342/z4Vd5YgIztiLOkpcmAlj7yhhD6R.jpg",
-            "fichier": "/Box_Films/Action/L'arme fatale/1989_L'Arme fatale 2_VO_VF_VOST_VOSTFR.mkv",
+            "fichier": "/Box_Films/Action/L'Arme fatale/1989_L'Arme fatale 2_VO_VF_VOST_VOSTFR.mkv",
             "nomFichier": "1989_L'Arme fatale 2_VO_VF_VOST_VOSTFR.mkv",
             "imdbId": null,
             "tmdbId": 942,
@@ -22418,7 +22619,11 @@
                 "EN",
                 "FR"
             ],
-            "ignoreInCollection": false
+            "ignoreInCollection": false,
+            "languesAudio": [
+                "EN",
+                "FR"
+            ]
         },
         {
             "id": "l_arme_fatale_iv_tonyk_1998",
@@ -22426,15 +22631,17 @@
             "annee": 1998,
             "langue": [
                 "VO",
-                "VF"
+                "VF",
+                "VOSTFR",
+                "VOST"
             ],
             "taille": 3613950314,
             "genre": [
                 "Action"
             ],
             "image": "https://image.tmdb.org/t/p/w342/8wUNoQ0Q92dHSXqdq7mceGudasg.jpg",
-            "fichier": "/Box_Films/Action/L'arme fatale/1998_L'Arme fatale 4_VO_VF.mkv",
-            "nomFichier": "1998_L'Arme fatale 4_VO_VF.mkv",
+            "fichier": "/Box_Films/Action/L'Arme fatale/1998_L'Arme fatale 4_VO_VF_VOST_VOSTFR.mkv",
+            "nomFichier": "1998_L'Arme fatale 4_VO_VF_VOST_VOSTFR.mkv",
             "imdbId": null,
             "tmdbId": 944,
             "tmdbUrl": "https://www.themoviedb.org/movie/944",
@@ -22522,7 +22729,12 @@
             "langueOriginale": "en",
             "type": "Film",
             "studio": null,
-            "fichierNormalise": "1998_L'Arme fatale 4_VO_VF.mkv"
+            "fichierNormalise": "1998_L'Arme fatale 4_VO_VF.mkv",
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ],
+            "fichierOriginal": "1998_L'Arme fatale 4_VO_VF_VOST_VOSTFR.mkv"
         },
         {
             "id": "l_assaut",
@@ -24495,6 +24707,105 @@
             "fichierNormalise": "Les Tontons flingueurs_1963_VF.avi"
         },
         {
+            "id": "lethal_weapon_3_director_s_1992",
+            "titre": "Lethal Weapon 3 Director s",
+            "annee": 1992,
+            "langue": [
+                "VO",
+                "VF",
+                "VOSTFR"
+            ],
+            "taille": 11444566866,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/zsrpmK8H9LokswJYJaUKLL6yHEB.jpg",
+            "fichier": "/Box_Films/Action/L'Arme fatale/1992_L'Arme fatale 3_VO_VF_VOSTFR.mkv",
+            "nomFichier": "1992_L'Arme fatale 3_VO_VF_VOSTFR.mkv",
+            "fichierOriginal": "Lethal.Weapon.3.1992.Director.s.Cut.MULTI.VFF.1080p.BluRay.X264.mkv",
+            "imdbId": null,
+            "tmdbId": 943,
+            "tmdbUrl": "https://www.themoviedb.org/movie/943",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-01T07:09:19.563Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 796,
+                "resolution": "1920x796",
+                "ratioImage": 2.412,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 7259.136,
+                "bitrateGlobal": 12612593,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 384000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "dts",
+                        "profil": "DTS-HD MA",
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": null,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "Forcés"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "Complets"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 784,
+                    "x": 0,
+                    "y": 6
+                }
+            },
+            "fichierNormalise": "Lethal Weapon 3 Director s_1992_VO_VF.mkv",
+            "titreTmdb": "L'Arme fatale 3",
+            "titreOriginal": "Lethal Weapon 3",
+            "langueOriginale": "en",
+            "anneeTmdb": "1992",
+            "dureeTmdb": 118,
+            "descriptionTmdb": "Le sergent Murtaugh est à deux doigts de la retraite, mais une imprudence de son partenaire Riggs leur vaut d'être rétrogradés au rang de simple flic. Ils n'en décident pas moins de continuer à leur compte l'enquête commencée sur un trafic d'armes volées dans leur commissariat, en compagnie de Lorna Cole, énergique inspectrice de l'IGS.",
+            "collectionId": 945,
+            "collectionNom": "L'Arme Fatale - Saga",
+            "collectionDescription": "De leur première rencontre à leur dernière aventure 10 ans plus tard, Riggs et Murtaugh ont accumulé une somme incroyable de catastrophes, de coups de gueule, de balles perdues et de bons gros fous rires…",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/cIfobGg5oDbc1Tk5uRwBYW4L3BO.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/945",
+            "type": "Film",
+            "studio": null,
+            "languesSousTitres": [
+                "FR"
+            ]
+        },
+        {
             "id": "tmdb_1528550",
             "titre": "Lethal Weapon 5",
             "annee": 2100,
@@ -25939,15 +26250,18 @@
             "titre": "Maverick",
             "annee": 1994,
             "langue": [
-                "VF"
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
             ],
             "taille": 2105141085,
             "genre": [
                 "Action"
             ],
             "image": "https://image.tmdb.org/t/p/w342/bdEuPlEUNZGdacllONhq1jE2lY7.jpg",
-            "fichier": "/Box_Films/Action/Maverick_1994_VF.mkv",
-            "nomFichier": "Maverick_1994_VF.mkv",
+            "fichier": "/Box_Films/Action/Maverick_1994_VO_VF_VOST_VOSTFR.mkv",
+            "nomFichier": "Maverick_1994_VO_VF_VOST_VOSTFR.mkv",
             "imdbId": null,
             "tmdbId": 9359,
             "tmdbUrl": "https://www.themoviedb.org/movie/9359",
@@ -26027,7 +26341,12 @@
             },
             "titreOriginal": "Maverick",
             "langueOriginale": "en",
-            "fichierNormalise": "Maverick_1994_VF.mkv"
+            "fichierNormalise": "Maverick_1994_VF.mkv",
+            "languesAudio": [
+                "EN",
+                "FR"
+            ],
+            "fichierOriginal": "Maverick_1994_VO_VF_VOST_VOSTFR.mkv"
         },
         {
             "id": "max_la_menace",
@@ -28160,142 +28479,6 @@
             "titreOriginal": "Mr. & Mrs. Smith",
             "langueOriginale": "en",
             "fichierNormalise": "Mr. & Mrs. Smith_2005_VF.avi"
-        },
-        {
-            "id": "negociateur",
-            "titre": "Negociateur",
-            "annee": null,
-            "langue": [
-                "VF"
-            ],
-            "taille": 727799808,
-            "genre": [
-                "Policier"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/mbubXxle7cbICjrGo05FuEFm0cj.jpg",
-            "fichier": "/Box_Films/Policier/Negociateur.FRENCH.DvDRip.avi",
-            "nomFichier": "Negociateur.FRENCH.DvDRip.avi",
-            "imdbId": null,
-            "tmdbId": 9631,
-            "tmdbUrl": "https://www.themoviedb.org/movie/9631",
-            "doublonExact": false,
-            "doublonProbable": true,
-            "groupeDoublon": "negociateur",
-            "dateAjout": "2006-07-14T21:51:38.000Z",
-            "titreTmdb": "Négociateur",
-            "anneeTmdb": "1998",
-            "dureeTmdb": 138,
-            "descriptionTmdb": "Les hélicoptères de la police tournent sans relâche dans la nuit de Chicago. L'antigang, le FBI et les médias sont aux aguets. Au vingtième étage d'un immeuble, Danny Roman tient sous la menace d'une arme Niebaum, responsable de la police des polices, le commandant Forst, un indicateur et une secrétaire. Danny Roman est tout sauf un criminel. Policier aguerri, il est considéré comme le meilleur négociateur de Chicago. Seulement il est accusé d'un crime odieux. Bouc émissaire d'un terrifiant complot, Niebaum détient, apparemment, la clé du mystère mais refuse de la lui livrer.",
-            "collectionId": null,
-            "collectionNom": null,
-            "collectionDescription": null,
-            "collectionImage": null,
-            "collectionTmdbUrl": null,
-            "type": "Film",
-            "studio": null,
-            "technique": {
-                "largeur": 720,
-                "hauteur": 288,
-                "resolution": "720x288",
-                "ratioImage": 2.5,
-                "codecVideo": "mpeg4",
-                "profilVideo": null,
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 615817,
-                "framerate": 24.999,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 8033.960844,
-                "bitrateGlobal": 724723,
-                "formatConteneur": "avi",
-                "audio": [
-                    {
-                        "codec": "mp3",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": 95992,
-                        "frequence": 48000,
-                        "langue": null
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "The Negotiator",
-            "langueOriginale": "en",
-            "fichierNormalise": "Négociateur_1998_VF.avi"
-        },
-        {
-            "id": "negociateur",
-            "titre": "Negociateur",
-            "annee": null,
-            "langue": [
-                "VF"
-            ],
-            "taille": 727799808,
-            "genre": [
-                "Policier"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/mbubXxle7cbICjrGo05FuEFm0cj.jpg",
-            "fichier": "/Box_Films/Policier/Négociateur_1998_VF.avi",
-            "nomFichier": "Négociateur_1998_VF.avi",
-            "imdbId": null,
-            "tmdbId": 9631,
-            "tmdbUrl": "https://www.themoviedb.org/movie/9631",
-            "doublonExact": false,
-            "doublonProbable": true,
-            "groupeDoublon": "negociateur",
-            "dateAjout": "2006-07-14T21:51:38.000Z",
-            "titreTmdb": "Négociateur",
-            "anneeTmdb": "1998",
-            "dureeTmdb": 138,
-            "descriptionTmdb": "Les hélicoptères de la police tournent sans relâche dans la nuit de Chicago. L'antigang, le FBI et les médias sont aux aguets. Au vingtième étage d'un immeuble, Danny Roman tient sous la menace d'une arme Niebaum, responsable de la police des polices, le commandant Forst, un indicateur et une secrétaire. Danny Roman est tout sauf un criminel. Policier aguerri, il est considéré comme le meilleur négociateur de Chicago. Seulement il est accusé d'un crime odieux. Bouc émissaire d'un terrifiant complot, Niebaum détient, apparemment, la clé du mystère mais refuse de la lui livrer.",
-            "collectionId": null,
-            "collectionNom": null,
-            "collectionDescription": null,
-            "collectionImage": null,
-            "collectionTmdbUrl": null,
-            "type": "Film",
-            "studio": null,
-            "technique": {
-                "largeur": 720,
-                "hauteur": 288,
-                "resolution": "720x288",
-                "ratioImage": 2.5,
-                "codecVideo": "mpeg4",
-                "profilVideo": null,
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 615817,
-                "framerate": 24.999,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 8033.960844,
-                "bitrateGlobal": 724723,
-                "formatConteneur": "avi",
-                "audio": [
-                    {
-                        "codec": "mp3",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": 95992,
-                        "frequence": 48000,
-                        "langue": null
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "The Negotiator",
-            "langueOriginale": "en",
-            "fichierNormalise": "Négociateur_1998_VF.avi"
         },
         {
             "id": "next",
@@ -31739,7 +31922,10 @@
             "titre": "Retour vers le futur II",
             "annee": null,
             "langue": [
-                "VO"
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
             ],
             "taille": 2753620438,
             "genre": [
@@ -31836,14 +32022,21 @@
             "collectionDescription": "Retour vers le futur est une trilogie cinématographique écrite par Bob Gale et Robert Zemeckis, réalisée par ce dernier et dont les différents volets sont sortis respectivement en 1985, 1989 et 1990. Elle raconte les aventures d'un lycéen, Marty McFly (Michael J. Fox) et d'un scientifique, le Dr Emmett Brown (Christopher Lloyd) qui voyagent à travers le temps à l'aide d'une DeLorean DMC-12 modifiée à cet effet.",
             "collectionImage": "https://image.tmdb.org/t/p/w500/nykumUbCw1o43fHGkRqj9hO2c2h.jpg",
             "collectionTmdbUrl": "https://www.themoviedb.org/collection/264",
-            "ignoreInCollection": false
+            "ignoreInCollection": false,
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ]
         },
         {
             "id": "retour_vers_le_futur_iii",
             "titre": "Retour vers le futur III",
             "annee": null,
             "langue": [
-                "VO"
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
             ],
             "taille": 3016340272,
             "genre": [
@@ -31940,7 +32133,11 @@
             "collectionDescription": "Retour vers le futur est une trilogie cinématographique écrite par Bob Gale et Robert Zemeckis, réalisée par ce dernier et dont les différents volets sont sortis respectivement en 1985, 1989 et 1990. Elle raconte les aventures d'un lycéen, Marty McFly (Michael J. Fox) et d'un scientifique, le Dr Emmett Brown (Christopher Lloyd) qui voyagent à travers le temps à l'aide d'une DeLorean DMC-12 modifiée à cet effet.",
             "collectionImage": "https://image.tmdb.org/t/p/w500/nykumUbCw1o43fHGkRqj9hO2c2h.jpg",
             "collectionTmdbUrl": "https://www.themoviedb.org/collection/264",
-            "ignoreInCollection": false
+            "ignoreInCollection": false,
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ]
         },
         {
             "id": "tmdb_699",
@@ -33001,27 +33198,120 @@
             "fichierNormalise": "2010_Sexy Dance 3 The Battle_TBD.avi"
         },
         {
-            "id": "sherlock_holmes_cd1",
-            "titre": "Sherlock Holmes",
-            "annee": null,
+            "id": "sherlock_holmes_1_2009",
+            "titre": "Sherlock Holmes 1",
+            "annee": 2009,
             "langue": [
-                "VF"
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
             ],
-            "taille": 598369892,
+            "taille": 4350665442,
             "genre": [
                 "Policier"
             ],
             "image": "https://image.tmdb.org/t/p/w342/6Zy0qTt35xuBE4XnIoXOKtRm715.jpg",
-            "fichier": "/Box_Films/Policier/Sherlock Holmes/2009_Sherlock Holmes_VF.avi",
-            "nomFichier": "2009_Sherlock Holmes_VF.avi",
+            "fichier": "/Box_Films/Policier/Sherlock Holmes/2009_Sherlock Holmes_VO_VF_VOST_VOSTFR.mkv",
+            "nomFichier": "2009_Sherlock Holmes_VO_VF_VOST_VOSTFR.mkv",
+            "fichierOriginal": "Sherlock Holmes 1 2009 1080p VFF EN x264 AC3-mHDgz.mkv",
             "imdbId": null,
             "tmdbId": 10528,
             "tmdbUrl": "https://www.themoviedb.org/movie/10528",
             "doublonExact": false,
-            "doublonProbable": true,
-            "groupeDoublon": "sherlock_holmes",
-            "dateAjout": "2010-01-22T18:43:58.000Z",
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-01T04:41:52.294Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 1080,
+                "resolution": "1920x1080",
+                "ratioImage": 1.778,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 7701.966,
+                "bitrateGlobal": 4519018,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 384000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 384000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    },
+                    {
+                        "codec": "aac",
+                        "profil": "LC",
+                        "canaux": 2,
+                        "disposition": "stereo",
+                        "bitrate": null,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "fre",
+                        "titre": null
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "fre",
+                        "titre": null
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "eng",
+                        "titre": null
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "ger",
+                        "titre": null
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "ita",
+                        "titre": null
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "spa",
+                        "titre": null
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 1072,
+                    "x": 0,
+                    "y": 4
+                }
+            },
+            "fichierNormalise": "Sherlock Holmes 1_2009_TBD.mkv",
             "titreTmdb": "Sherlock Holmes",
+            "titreOriginal": "Sherlock Holmes",
+            "langueOriginale": "en",
             "anneeTmdb": "2009",
             "dureeTmdb": 129,
             "descriptionTmdb": "Aucune énigme ne résiste longtemps à Sherlock Holmes… Flanqué de son fidèle ami le Docteur John Watson, l’intrépide et légendaire détective traque sans relâche les criminels de tous poils. Ses armes : un sens aigu de l’observation et de la déduction, une érudition et une curiosité tous azimuts ; accessoirement, une droite redoutable… Mais une menace sans précédent plane aujourd’hui sur Londres – et c’est exactement le genre de défi dont notre homme a besoin pour ne pas sombrer dans l’ennui et la mélancolie. Après qu’une série de meurtres rituels a ensanglanté Londres, Holmes et Watson réussissent à intercepter le coupable : Lord Blackwood. À l’approche de son exécution, ce sinistre adepte de la magie noire annonce qu’il reviendra du royaume des morts pour exercer la plus terrible des vengeances.",
@@ -33030,135 +33320,97 @@
             "collectionDescription": "Robert Downey Jr. interprète le rôle principal du loufoque mais brillant détective, tandis que  Jude Law celui du Dr. Watson, dans ces nouvelles aventures de Sherlock Holmes.",
             "collectionImage": "https://image.tmdb.org/t/p/w500/8CrcjCU9y1pjNwFnyEY9iz23cNV.jpg",
             "collectionTmdbUrl": "https://www.themoviedb.org/collection/102322",
+            "languesAudio": [
+                "EN",
+                "FR"
+            ],
             "type": "Film",
-            "studio": null,
-            "ignoreInCollection": false,
-            "technique": {
-                "largeur": 624,
-                "hauteur": 336,
-                "resolution": "624x336",
-                "ratioImage": 1.857,
-                "codecVideo": "mpeg4",
-                "profilVideo": "Advanced Simple Profile",
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 1002370,
-                "framerate": 23.976,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 3976.935269,
-                "bitrateGlobal": 1203680,
-                "formatConteneur": "avi",
-                "audio": [
-                    {
-                        "codec": "ac3",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": 192000,
-                        "frequence": 48000,
-                        "langue": null
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "Sherlock Holmes",
-            "langueOriginale": "en",
-            "fichierNormalise": "2009_Sherlock Holmes_VF.avi"
+            "studio": null
         },
         {
-            "id": "sherlock_holmes_cd2",
-            "titre": "Sherlock Holmes",
-            "annee": null,
-            "langue": [
-                "VF"
-            ],
-            "taille": 596642702,
-            "genre": [
-                "Policier"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/6Zy0qTt35xuBE4XnIoXOKtRm715.jpg",
-            "fichier": "/Box_Films/Policier/Sherlock Holmes - VF - CD2.avi",
-            "nomFichier": "Sherlock Holmes - VF - CD2.avi",
-            "imdbId": null,
-            "tmdbId": 10528,
-            "tmdbUrl": "https://www.themoviedb.org/movie/10528",
-            "doublonExact": false,
-            "doublonProbable": true,
-            "groupeDoublon": "sherlock_holmes",
-            "dateAjout": "2010-01-22T18:44:00.000Z",
-            "titreTmdb": "Sherlock Holmes",
-            "anneeTmdb": "2009",
-            "dureeTmdb": 129,
-            "descriptionTmdb": "Aucune énigme ne résiste longtemps à Sherlock Holmes… Flanqué de son fidèle ami le Docteur John Watson, l’intrépide et légendaire détective traque sans relâche les criminels de tous poils. Ses armes : un sens aigu de l’observation et de la déduction, une érudition et une curiosité tous azimuts ; accessoirement, une droite redoutable… Mais une menace sans précédent plane aujourd’hui sur Londres – et c’est exactement le genre de défi dont notre homme a besoin pour ne pas sombrer dans l’ennui et la mélancolie. Après qu’une série de meurtres rituels a ensanglanté Londres, Holmes et Watson réussissent à intercepter le coupable : Lord Blackwood. À l’approche de son exécution, ce sinistre adepte de la magie noire annonce qu’il reviendra du royaume des morts pour exercer la plus terrible des vengeances.",
-            "collectionId": 102322,
-            "collectionNom": "Sherlock Holmes - Saga",
-            "collectionDescription": "Robert Downey Jr. interprète le rôle principal du loufoque mais brillant détective, tandis que  Jude Law celui du Dr. Watson, dans ces nouvelles aventures de Sherlock Holmes.",
-            "collectionImage": "https://image.tmdb.org/t/p/w500/8CrcjCU9y1pjNwFnyEY9iz23cNV.jpg",
-            "collectionTmdbUrl": "https://www.themoviedb.org/collection/102322",
-            "type": "Film",
-            "studio": null,
-            "technique": {
-                "largeur": 624,
-                "hauteur": 336,
-                "resolution": "624x336",
-                "ratioImage": 1.857,
-                "codecVideo": "mpeg4",
-                "profilVideo": "Advanced Simple Profile",
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 1095761,
-                "framerate": 23.976,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 3736.986987,
-                "bitrateGlobal": 1277270,
-                "formatConteneur": "avi",
-                "audio": [
-                    {
-                        "codec": "ac3",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": 192000,
-                        "frequence": 48000,
-                        "langue": null
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "Sherlock Holmes",
-            "langueOriginale": "en",
-            "fichierNormalise": "2009_Sherlock Holmes_VF.avi"
-        },
-        {
-            "id": "sherlock_holmes_2_a_game_shadows_2011",
-            "titre": "Sherlock Holmes 2 A Game of Shadows",
+            "id": "sherlock_holmes_2_game_of_shadows_2011",
+            "titre": "Sherlock Holmes 2 Game of Shadows",
             "annee": 2011,
             "langue": [
-                "TBD"
+                "VO",
+                "VF"
             ],
-            "taille": 1461208364,
+            "taille": 3305154620,
             "genre": [
                 "Policier"
             ],
             "image": "https://image.tmdb.org/t/p/w342/m1uHeZqaPNmOFhPF9TXqDFJ4yS4.jpg",
-            "fichier": "/Box_Films/Policier/Sherlock Holmes/2011_Sherlock Holmes Jeu d'ombres_TBD.avi",
-            "nomFichier": "2011_Sherlock Holmes Jeu d'ombres_TBD.avi",
+            "fichier": "/Box_Films/Policier/Sherlock Holmes/2011_Sherlock Holmes Jeu d'ombres_VO_VF.mkv",
+            "nomFichier": "2011_Sherlock Holmes Jeu d'ombres_VO_VF.mkv",
+            "fichierOriginal": "Sherlock Holmes 2 Game of Shadows 2011 Multi 1080p HDlight.x264~Tonyk.mkv",
             "imdbId": null,
             "tmdbId": 58574,
             "tmdbUrl": "https://www.themoviedb.org/movie/58574",
             "doublonExact": false,
             "doublonProbable": false,
             "groupeDoublon": null,
-            "dateAjout": "2012-04-22T18:25:00.526Z",
+            "dateAjout": "2026-12-01T05:23:22.575Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 1080,
+                "resolution": "1920x1080",
+                "ratioImage": 1.778,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": null,
+                "transfertCouleur": null,
+                "primairesCouleur": null,
+                "hdr": false,
+                "dureeFichier": 7724.805,
+                "bitrateGlobal": 3422900,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "fre",
+                        "titre": "complet"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "eng",
+                        "titre": "complet"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1792,
+                    "hauteurUtile": 800,
+                    "x": 2,
+                    "y": 140
+                }
+            },
+            "fichierNormalise": "Sherlock Holmes 2 Game of Shadows_2011_VO_VF.mkv",
             "titreTmdb": "Sherlock Holmes : Jeu d'ombres",
+            "titreOriginal": "Sherlock Holmes: A Game of Shadows",
+            "langueOriginale": "en",
             "anneeTmdb": "2011",
             "dureeTmdb": 129,
             "descriptionTmdb": "Sherlock Holmes a toujours été le plus brillant de sa classe… jusqu’à maintenant. Car un nouveau grand esprit criminel s’est fait remarquer en Europe : le professeur Moriarty. Non seulement il est l’égal intellectuel de Holmes, mais sa capacité pour le mal, couplée à une absence totale de conscience, pourrait effectivement lui donner l’avantage face au détective de renom. Lorsque le prince héritier d’Autriche est retrouvé mort, les preuves, telle qu’interprétées par l’inspecteur Lestrade, pointe le suicide. Sauf que Sherlock Holmes en a, lui, déduit un assassinat… qui ne pourrait être qu’une seule pièce d’un puzzle plus vaste et de beaucoup plus mauvais augure, conçu par le professeur Moriarty.",
@@ -33168,43 +33420,7 @@
             "collectionImage": "https://image.tmdb.org/t/p/w500/8CrcjCU9y1pjNwFnyEY9iz23cNV.jpg",
             "collectionTmdbUrl": "https://www.themoviedb.org/collection/102322",
             "type": "Film",
-            "studio": null,
-            "ignoreInCollection": false,
-            "technique": {
-                "largeur": 640,
-                "hauteur": 272,
-                "resolution": "640x272",
-                "ratioImage": 2.353,
-                "codecVideo": "mpeg4",
-                "profilVideo": "Simple Profile",
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 1055965,
-                "framerate": 23.976,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 7724.808141,
-                "bitrateGlobal": 1513263,
-                "formatConteneur": "avi",
-                "audio": [
-                    {
-                        "codec": "ac3",
-                        "profil": null,
-                        "canaux": 6,
-                        "disposition": "5.1(side)",
-                        "bitrate": 448000,
-                        "frequence": 48000,
-                        "langue": null
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "Sherlock Holmes: A Game of Shadows",
-            "langueOriginale": "en",
-            "fichierNormalise": "2011_Sherlock Holmes Jeu d'ombres_TBD.avi"
+            "studio": null
         },
         {
             "id": "tmdb_1804411",
@@ -34441,7 +34657,10 @@
             "titre": "Spider Man 2",
             "annee": null,
             "langue": [
-                "VO"
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
             ],
             "taille": 3992385978,
             "genre": [
@@ -34553,7 +34772,11 @@
             "collectionDescription": "Série de films réalisée par Sam Raimi et librement inspirée par les aventures du personnage de bande dessinée de Marvel, Spider-Man.",
             "collectionImage": "https://image.tmdb.org/t/p/w500/mW2jg5bQjfY4oTzmdUNpqrY9GGB.jpg",
             "collectionTmdbUrl": "https://www.themoviedb.org/collection/556",
-            "ignoreInCollection": false
+            "ignoreInCollection": false,
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ]
         },
         {
             "id": "spider_man_3_multi_truefrench_2007",
@@ -37123,65 +37346,65 @@
             "ignoreInCollection": false
         },
         {
-            "id": "the_avengers_destroy_2012",
-            "titre": "The Avengers DesTroY",
+            "id": "the_avengers_2012",
+            "titre": "The Avengers",
             "annee": 2012,
             "langue": [
-                "VOSTFR"
+                "VO"
             ],
-            "taille": 1471594496,
+            "taille": 2358359343,
             "genre": [
                 "Science-Fiction"
             ],
             "image": "https://image.tmdb.org/t/p/w342/ylsAO88v2tF0iXRFojPa0UaAJf1.jpg",
-            "fichier": "/Box_Films/Marvel/Avengers/2012_Avengers_VOSTFR.avi",
-            "nomFichier": "2012_Avengers_VOSTFR.avi",
-            "fichierOriginal": "The.Avengers.2012.PROPER.FASTSUB.VOSTFR.DVDRip.XviD-DesTroY.avi",
+            "fichier": "/Box_Films/Marvel/Avengers/2012_Avengers_VO.mp4",
+            "nomFichier": "2012_Avengers_VO.mp4",
+            "fichierOriginal": "The.Avengers.2012.1080p.BluRay.x264.YIFY.mp4",
             "imdbId": null,
             "tmdbId": 24428,
             "tmdbUrl": "https://www.themoviedb.org/movie/24428",
             "doublonExact": false,
             "doublonProbable": false,
             "groupeDoublon": null,
-            "dateAjout": "2026-11-29T20:04:30.935Z",
+            "dateAjout": "2026-12-01T01:51:19.410Z",
             "technique": {
-                "largeur": 624,
-                "hauteur": 336,
-                "resolution": "624x336",
-                "ratioImage": 1.857,
-                "codecVideo": "mpeg4",
-                "profilVideo": "Advanced Simple Profile",
+                "largeur": 1920,
+                "hauteur": 1080,
+                "resolution": "1920x1080",
+                "ratioImage": 1.778,
+                "codecVideo": "h264",
+                "profilVideo": "High",
                 "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 1293723,
-                "framerate": 25,
+                "bitsParComposante": 8,
+                "bitrateVideo": 2102870,
+                "framerate": 23.976,
                 "espaceCouleur": null,
                 "transfertCouleur": null,
                 "primairesCouleur": null,
                 "hdr": false,
-                "dureeFichier": 8224.76,
-                "bitrateGlobal": 1431379,
-                "formatConteneur": "avi",
+                "dureeFichier": 8574.897052,
+                "bitrateGlobal": 2200245,
+                "formatConteneur": "mov,mp4,m4a,3gp,3g2,mj2",
                 "audio": [
                     {
-                        "codec": "mp3",
-                        "profil": null,
+                        "codec": "aac",
+                        "profil": "LC",
                         "canaux": 2,
                         "disposition": "stereo",
-                        "bitrate": 128000,
-                        "frequence": 48000,
-                        "langue": null
+                        "bitrate": 93909,
+                        "frequence": 44100,
+                        "langue": "eng"
                     }
                 ],
                 "sousTitres": [],
                 "zoneUtile": {
-                    "largeurUtile": 624,
-                    "hauteurUtile": 336,
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 1072,
                     "x": 0,
-                    "y": 0
+                    "y": 4
                 }
             },
-            "fichierNormalise": "The Avengers DesTroY_2012_VOSTFR.avi",
+            "fichierNormalise": "The Avengers_2012_TBD.mp4",
             "titreTmdb": "Avengers",
             "titreOriginal": "The Avengers",
             "langueOriginale": "en",
@@ -37194,7 +37417,10 @@
             "collectionImage": "https://image.tmdb.org/t/p/w500/qvWDDPlo2MT7YCU4NSVxCgStxqu.jpg",
             "collectionTmdbUrl": "https://www.themoviedb.org/collection/86311",
             "type": "Film",
-            "studio": "Marvel"
+            "studio": "Marvel",
+            "languesAudio": [
+                "EN"
+            ]
         },
         {
             "id": "the_avengers_s_v_2012",
@@ -37359,7 +37585,7 @@
             "collectionImage": "https://image.tmdb.org/t/p/w500/OADNVTiVWT9lcuOSapQ9KlTX1D.jpg",
             "collectionTmdbUrl": "https://www.themoviedb.org/collection/1231053",
             "type": "Animation",
-            "studio": null,
+            "studio": "DreamWorks",
             "languesSousTitres": [
                 "FR"
             ],
@@ -38660,6 +38886,80 @@
             "ignoreInCollection": false
         },
         {
+            "id": "the_negotiator_1998",
+            "titre": "The Negotiator",
+            "annee": 1998,
+            "langue": [
+                "TBD"
+            ],
+            "taille": 2344363070,
+            "genre": [
+                "Policier"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/mbubXxle7cbICjrGo05FuEFm0cj.jpg",
+            "fichier": "/Box_Films/Policier/Négociateur_1998_TBD.mp4",
+            "nomFichier": "Négociateur_1998_TBD.mp4",
+            "fichierOriginal": "The.Negotiator.1998.1080p.BluRay.x264-.mp4",
+            "imdbId": null,
+            "tmdbId": 9631,
+            "tmdbUrl": "https://www.themoviedb.org/movie/9631",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-01T05:47:39.399Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 800,
+                "resolution": "1920x800",
+                "ratioImage": 2.4,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": 2099712,
+                "framerate": 23.976,
+                "espaceCouleur": null,
+                "transfertCouleur": null,
+                "primairesCouleur": null,
+                "hdr": false,
+                "dureeFichier": 8374.533,
+                "bitrateGlobal": 2239516,
+                "formatConteneur": "mov,mp4,m4a,3gp,3g2,mj2",
+                "audio": [
+                    {
+                        "codec": "aac",
+                        "profil": "LC",
+                        "canaux": 2,
+                        "disposition": "stereo",
+                        "bitrate": 134451,
+                        "frequence": 48000,
+                        "langue": "und"
+                    }
+                ],
+                "sousTitres": [],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 800,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "The Negotiator_1998_TBD.mp4",
+            "titreTmdb": "Négociateur",
+            "titreOriginal": "The Negotiator",
+            "langueOriginale": "en",
+            "anneeTmdb": "1998",
+            "dureeTmdb": 138,
+            "descriptionTmdb": "Les hélicoptères de la police tournent sans relâche dans la nuit de Chicago. L'antigang, le FBI et les médias sont aux aguets. Au vingtième étage d'un immeuble, Danny Roman tient sous la menace d'une arme Niebaum, responsable de la police des polices, le commandant Forst, un indicateur et une secrétaire. Danny Roman est tout sauf un criminel. Policier aguerri, il est considéré comme le meilleur négociateur de Chicago. Seulement il est accusé d'un crime odieux. Bouc émissaire d'un terrifiant complot, Niebaum détient, apparemment, la clé du mystère mais refuse de la lui livrer.",
+            "collectionId": null,
+            "collectionNom": null,
+            "collectionDescription": null,
+            "collectionImage": null,
+            "collectionTmdbUrl": null,
+            "type": "Film",
+            "studio": null
+        },
+        {
             "id": "november_man_s_v_2014",
             "titre": "The November Man S V",
             "annee": 2014,
@@ -38728,54 +39028,44 @@
             "fichierNormalise": "The November Man_2014_VOSTFR.avi"
         },
         {
-            "id": "peacemaker_1997",
+            "id": "the_peacemaker_1997",
             "titre": "The Peacemaker",
             "annee": 1997,
             "langue": [
                 "TBD"
             ],
-            "taille": 1111231602,
+            "taille": 2132301039,
             "genre": [
                 "Action"
             ],
-            "image": "https://image.tmdb.org/t/p/w342/wfvRmbRFFDjteMrlPu2mvGBFTBw.jpg",
+            "image": "https://image.tmdb.org/t/p/w342/95M8ljYt6cfrO8RuBBxKujWXDTt.jpg",
             "fichier": "/Box_Films/Action/Le Pacificateur_1997_TBD.mp4",
             "nomFichier": "Le Pacificateur_1997_TBD.mp4",
+            "fichierOriginal": "The.Peacemaker.1997.1080p.BluRay.x264-.mp4",
             "imdbId": null,
             "tmdbId": 6623,
             "tmdbUrl": "https://www.themoviedb.org/movie/6623",
             "doublonExact": false,
             "doublonProbable": false,
             "groupeDoublon": null,
-            "dateAjout": "2024-08-22T07:03:30.464Z",
-            "titreTmdb": "Le Pacificateur",
-            "anneeTmdb": "1997",
-            "dureeTmdb": 124,
-            "descriptionTmdb": "Un train transportant des ogives nucléaires explose en Union Soviétique. Le docteur Kelly, spécialiste nucléaire, découvre que l'accident fait en réalité partie d'un complot destiné à dissimuler le vol des armes.",
-            "collectionId": null,
-            "collectionNom": null,
-            "collectionDescription": null,
-            "collectionImage": null,
-            "collectionTmdbUrl": null,
-            "type": "Film",
-            "studio": null,
+            "dateAjout": "2026-12-01T07:48:28.562Z",
             "technique": {
-                "largeur": 1280,
-                "hauteur": 544,
-                "resolution": "1280x544",
+                "largeur": 1920,
+                "hauteur": 816,
+                "resolution": "1920x816",
                 "ratioImage": 2.353,
                 "codecVideo": "h264",
                 "profilVideo": "High",
                 "pixelFormat": "yuv420p",
                 "bitsParComposante": 8,
-                "bitrateVideo": 1049756,
+                "bitrateVideo": 2149143,
                 "framerate": 23.976,
                 "espaceCouleur": null,
                 "transfertCouleur": null,
                 "primairesCouleur": null,
                 "hdr": false,
                 "dureeFichier": 7430.464,
-                "bitrateGlobal": 1196406,
+                "bitrateGlobal": 2295739,
                 "formatConteneur": "mov,mp4,m4a,3gp,3g2,mj2",
                 "audio": [
                     {
@@ -38789,11 +39079,125 @@
                     }
                 ],
                 "sousTitres": [],
-                "zoneUtile": null
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 816,
+                    "x": 0,
+                    "y": 0
+                }
             },
+            "fichierNormalise": "The Peacemaker_1997_TBD.mp4",
+            "titreTmdb": "Le Pacificateur",
             "titreOriginal": "The Peacemaker",
             "langueOriginale": "en",
-            "fichierNormalise": "Le Pacificateur_1997_TBD.mp4"
+            "anneeTmdb": "1997",
+            "dureeTmdb": 124,
+            "descriptionTmdb": "Un train transportant des ogives nucléaires explose en Union Soviétique. Le docteur Kelly, spécialiste nucléaire, découvre que l'accident fait en réalité partie d'un complot destiné à dissimuler le vol des armes.",
+            "collectionId": null,
+            "collectionNom": null,
+            "collectionDescription": null,
+            "collectionImage": null,
+            "collectionTmdbUrl": null,
+            "type": "Film",
+            "studio": null
+        },
+        {
+            "id": "the_peacemaker_5_1_1997",
+            "titre": "The Peacemaker 5 1",
+            "annee": 1997,
+            "langue": [
+                "TBD"
+            ],
+            "taille": 2137755825,
+            "genre": [
+                "Thriller"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/95M8ljYt6cfrO8RuBBxKujWXDTt.jpg",
+            "fichier": "/Box_Films/- Nouveaux/The Peacemaker 1997 REMASTERED 1080p BluRay HEVC x265 5.1 BONE.mkv",
+            "nomFichier": "The Peacemaker 1997 REMASTERED 1080p BluRay HEVC x265 5.1 BONE.mkv",
+            "fichierOriginal": "The Peacemaker 1997 REMASTERED 1080p BluRay HEVC x265 5.1 BONE.mkv",
+            "imdbId": null,
+            "tmdbId": 6623,
+            "tmdbUrl": "https://www.themoviedb.org/movie/6623",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-01T08:52:58.549Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 816,
+                "resolution": "1920x816",
+                "ratioImage": 2.353,
+                "codecVideo": "hevc",
+                "profilVideo": "Main",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": null,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 7433.258,
+                "bitrateGlobal": 2300747,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "aac",
+                        "profil": "LC",
+                        "canaux": 2,
+                        "disposition": "stereo",
+                        "bitrate": null,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    },
+                    {
+                        "codec": "aac",
+                        "profil": "LC",
+                        "canaux": 2,
+                        "disposition": "stereo",
+                        "bitrate": null,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    },
+                    {
+                        "codec": "aac",
+                        "profil": "LC",
+                        "canaux": 2,
+                        "disposition": "stereo",
+                        "bitrate": null,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "eng",
+                        "titre": "Full Subs"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 816,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "The Peacemaker 5 1_1997_TBD.mkv",
+            "type": "Film",
+            "studio": null,
+            "titreTmdb": "Le Pacificateur",
+            "titreOriginal": "The Peacemaker",
+            "langueOriginale": "en",
+            "anneeTmdb": "1997",
+            "dureeTmdb": 124,
+            "descriptionTmdb": "Un train transportant des ogives nucléaires explose en Union Soviétique. Le docteur Kelly, spécialiste nucléaire, découvre que l'accident fait en réalité partie d'un complot destiné à dissimuler le vol des armes.",
+            "collectionId": null,
+            "collectionNom": null,
+            "collectionDescription": null,
+            "collectionImage": null,
+            "collectionTmdbUrl": null
         },
         {
             "id": "the_pickup_rmteam_2025",
@@ -40772,7 +41176,7 @@
             ],
             "taille": 932875189,
             "genre": [
-                "Comédie"
+                "Action"
             ],
             "image": "https://image.tmdb.org/t/p/w342/wmcbGp8IbEkYWQmCJWSRfzeCdP9.jpg",
             "fichier": "/Box_Films/Animation/Alerte rouge_2022_VF.mkv",
@@ -42154,37 +42558,6 @@
             "fichierNormalise": "White House Down_2013_TBD.mp4"
         },
         {
-            "id": "tmdb_573699",
-            "titre": "White Snake",
-            "annee": 2019,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 0,
-            "genre": [
-                "Aventure"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/5c3bdubkmO9qi1BpudstbIccpXv.jpg",
-            "fichier": null,
-            "nomFichier": null,
-            "tmdbId": 573699,
-            "tmdbUrl": "https://www.themoviedb.org/movie/573699",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": null,
-            "titreTmdb": "White Snake",
-            "titreOriginal": "白蛇：缘起",
-            "anneeTmdb": 2019,
-            "descriptionTmdb": "Une jeune femme nommée Blanca a été sauvée par un chasseur de serpents, Xuan. Mais elle a perdu la mémoire et elle est loin d'être hors de danger. Ensemble, ils partent à la recherche d'indices sur son identité. Tout au long du chemin, ils font face à de dangereux obstacles et développent progressivement des sentiments l'un pour l'autre. Alors qu'ils sont tout près de découvrir qui elle est vraiment, une catastrophe se profile.",
-            "collectionId": 836546,
-            "collectionNom": "White Snake - Saga",
-            "type": "Anime",
-            "studio": null,
-            "ignoreInCollection": false,
-            "langueOriginale": "zh"
-        },
-        {
             "id": "tmdb_1207123",
             "titre": "White Snake - Afloat",
             "annee": 2024,
@@ -42214,6 +42587,80 @@
             "studio": null,
             "ignoreInCollection": false,
             "langueOriginale": "zh"
+        },
+        {
+            "id": "white_snake_1_2019",
+            "titre": "White Snake 1",
+            "annee": 2019,
+            "langue": [
+                "TBD"
+            ],
+            "taille": 1892596882,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/5c3bdubkmO9qi1BpudstbIccpXv.jpg",
+            "fichier": "/Box_Films/Anime/White Snake/2019_White Snake_TBD.mp4",
+            "nomFichier": "2019_White Snake_TBD.mp4",
+            "fichierOriginal": "White.Snake.2019.1080p.BluRay.x264.AAC5.1-.mp4",
+            "imdbId": null,
+            "tmdbId": 573699,
+            "tmdbUrl": "https://www.themoviedb.org/movie/573699",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-01T04:00:09.542Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 800,
+                "resolution": "1920x800",
+                "ratioImage": 2.4,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": 2250791,
+                "framerate": 24,
+                "espaceCouleur": null,
+                "transfertCouleur": null,
+                "primairesCouleur": null,
+                "hdr": false,
+                "dureeFichier": 5953.375,
+                "bitrateGlobal": 2543225,
+                "formatConteneur": "mov,mp4,m4a,3gp,3g2,mj2",
+                "audio": [
+                    {
+                        "codec": "aac",
+                        "profil": "LC",
+                        "canaux": 6,
+                        "disposition": "5.1",
+                        "bitrate": 287057,
+                        "frequence": 48000,
+                        "langue": "und"
+                    }
+                ],
+                "sousTitres": [],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 800,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "White Snake 1_2019_TBD.mp4",
+            "titreTmdb": "White Snake",
+            "titreOriginal": "白蛇：缘起",
+            "langueOriginale": "zh",
+            "anneeTmdb": "2019",
+            "dureeTmdb": 99,
+            "descriptionTmdb": "Une jeune femme nommée Blanca a été sauvée par un chasseur de serpents, Xuan. Mais elle a perdu la mémoire et elle est loin d'être hors de danger. Ensemble, ils partent à la recherche d'indices sur son identité. Tout au long du chemin, ils font face à de dangereux obstacles et développent progressivement des sentiments l'un pour l'autre. Alors qu'ils sont tout près de découvrir qui elle est vraiment, une catastrophe se profile.",
+            "collectionId": 836546,
+            "collectionNom": "White Snake - Saga",
+            "collectionDescription": "À la fin de la dynastie Tang, le maître d'État a lancé une chasse massive aux serpents. Un jeune homme du village de l'attrapeur de serpent sauve le serpent blanc qui a accidentellement perdu la mémoire et va le tuer. Pour aider la jeune fille à retrouver la mémoire, ils se lancent dans l'aventure. Mais l'identité de la jeune fille, un démon serpent, est peu à peu révélée. D'autre part, l'inévitable bataille entre le maître et la tribu des serpents est sur le point d'avoir lieu, et leur amour sera mis à rude épreuve.",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/xFkrdui47i95gSXjkbDaKWI2ChN.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/836546",
+            "type": "Anime",
+            "studio": "Autres"
         },
         {
             "id": "wild_wild_west",
@@ -43331,6 +43778,96 @@
             "titreOriginal": "X-Men Origins: Wolverine",
             "langueOriginale": "en",
             "fichierNormalise": "2009_X-Men Origins Wolverine_VF.Avi"
+        },
+        {
+            "id": "x_men_origins_wolverine_5_1_2009",
+            "titre": "X Men Origins Wolverine 5 1",
+            "annee": 2009,
+            "langue": [
+                "VO",
+                "VF"
+            ],
+            "taille": 3138021736,
+            "genre": [
+                "Science-Fiction"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/ucJroLJ6RCqXY6hjYeLCW6jbWwE.jpg",
+            "fichier": "/Box_Films/- Nouveaux/X-Men.Origins.Wolverine.2009.MULTi.VFF.1080p.HDLight.AC3.5.1.H264-LiHDL.mkv",
+            "nomFichier": "X-Men.Origins.Wolverine.2009.MULTi.VFF.1080p.HDLight.AC3.5.1.H264-LiHDL.mkv",
+            "fichierOriginal": "X-Men.Origins.Wolverine.2009.MULTi.VFF.1080p.HDLight.AC3.5.1.H264-LiHDL.mkv",
+            "imdbId": null,
+            "tmdbId": 2080,
+            "tmdbUrl": "https://www.themoviedb.org/movie/2080",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-01T09:43:59.547Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 818,
+                "resolution": "1920x818",
+                "ratioImage": 2.347,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 6441.394,
+                "bitrateGlobal": 3897320,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Full : SRT"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 816,
+                    "x": 0,
+                    "y": 2
+                }
+            },
+            "fichierNormalise": "X Men Origins Wolverine 5 1_2009_VO_VF.mkv",
+            "type": "Film",
+            "studio": null,
+            "titreTmdb": "X-Men Origins : Wolverine",
+            "titreOriginal": "X-Men Origins: Wolverine",
+            "langueOriginale": "en",
+            "anneeTmdb": "2009",
+            "dureeTmdb": 105,
+            "descriptionTmdb": "Ce film nous fait découvrir les origines du plus rebelle des héros Marvel et son histoire avant les événements de la trilogie X-Men. Hugh Jackman reprend son rôle fétiche de héros au pouvoir de régénération convoité par l'armée, et impitoyable jusqu'au bout des griffes. Après avoir intégré le programme militaire \"Weapon X\" qui transforme les mutants en armes vivantes, Wolverine n'a de cesse de retrouver ceux qui ont tué son père et la femme qu'il a aimée.",
+            "collectionId": 453993,
+            "collectionNom": "Wolverine - Saga",
+            "collectionDescription": "La saga basée sur l'histoire de Wolverine, le super-héros Marvel.",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/oyKAIOQAK65LlEBKZaX4UkvU5wA.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/453993"
         },
         {
             "id": "xxx_2_next_level",
@@ -64059,24 +64596,27 @@
         9882,
         9738,
         9654,
-        608,
         9359,
         2085,
         24428,
         610892,
-        299534,
         1646,
-        9502
+        9502,
+        10528,
+        9631,
+        6623,
+        8487,
+        359724
     ],
     "stockage": [
         {
             "lecteur": "Y",
-            "espaceLibre": 202819727360,
+            "espaceLibre": 170271354880,
             "capaciteTotale": 2000396742656
         },
         {
             "lecteur": "Z",
-            "espaceLibre": 164154990592,
+            "espaceLibre": 164154957824,
             "capaciteTotale": 1000169533440
         }
     ]

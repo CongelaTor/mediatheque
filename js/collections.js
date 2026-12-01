@@ -266,20 +266,24 @@ function renderCollections() {
     groupedFilms.add(key);
   }
   setText("sideFilms", groupedFilms.size);
+
   const uniqueFilms = new Set();
   for (const collection of collectionList) {
     for (const film of collection.films) {
+      if (!film.fichier) {
+        continue;
+      }
       const key = film.tmdbId
         ? `tmdb:${film.tmdbId}`
         : `title:${film.titre}|${film.annee || ""}`;
-
       uniqueFilms.add(key);
     }
   }
   setText(
     "collectionsCount",
-    `${collectionList.length} collection${collectionList.length > 1 ? "s" : ""}`,
+    `${collectionList.length} collection${collectionList.length > 1 ? "s" : ""}${currentAjouts === "À compléter" ? " à compléter" : ""}`,
   );
+
   const filmsCountLabel = `${uniqueFilms.size} film${uniqueFilms.size > 1 ? "s" : ""}`;
   const studioLabel =
     currentStudio === "Autres" ? "Autres studios" : `Studio ${currentStudio}`;

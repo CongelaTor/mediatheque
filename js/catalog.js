@@ -28,7 +28,7 @@ async function reloadCatalog(type = "all") {
     type === "films"
       ? "Scan des films en cours..."
       : type === "nouveaux"
-        ? "Scan rapide des nouveaux en cours..."
+        ? "Scan rapide en cours..."
         : type === "series"
           ? "Scan des séries en cours..."
           : "Scan des disques en cours...";
@@ -69,7 +69,7 @@ async function reloadCatalog(type = "all") {
     type === "films"
       ? "Scan des films terminé"
       : type === "nouveaux"
-        ? "Scan rapide des nouveaux terminé"
+        ? "Scan rapide terminé"
         : type === "series"
           ? "Scan des séries terminé"
           : "Scan des disques terminé";
@@ -135,10 +135,14 @@ function bindStatFilterRow(elementId, count, options = {}) {
   }
   if (count !== null && count !== undefined) {
     setText(elementId, count);
-    if (options.singularLabel && element.nextSibling) {
+    if (options.singularLabel) {
       const pluralLabel = options.pluralLabel || options.singularLabel;
-      element.nextSibling.textContent =
-        count > 1 ? ` ${pluralLabel}` : ` ${options.singularLabel}`;
+      const label = count > 1 ? ` ${pluralLabel}` : ` ${options.singularLabel}`;
+      if (element.nextSibling) {
+        element.nextSibling.textContent = label;
+      } else {
+        element.after(document.createTextNode(label));
+      }
     }
   }
   const statRow = element.closest(".sidebar-stat");
@@ -355,24 +359,52 @@ function updateStats() {
     typeof getMetadataErrorCount === "function" ? getMetadataErrorCount() : 0;
 
   const actionCountsMap = {
-    Nouveautés: nouveautesCount,
-    "À télécharger": telechargementsCount,
-    "À compléter": aCompleterCount,
-    Manquants: manquantsCount,
-    "À déplacer": aDeplacerCount,
-    Doublons: doublonsCount,
-    Erreurs: erreursCount,
+    Nouveautés: {
+      count: nouveautesCount,
+      singular: "Nouveauté",
+      plural: "Nouveautés",
+    },
+    "À télécharger": {
+      count: telechargementsCount,
+      singular: "À télécharger",
+      plural: "À télécharger",
+    },
+    "À compléter": {
+      count: aCompleterCount,
+      singular: "À compléter",
+      plural: "À compléter",
+    },
+    Manquants: {
+      count: manquantsCount,
+      singular: "Manquant",
+      plural: "Manquants",
+    },
+    "À déplacer": {
+      count: aDeplacerCount,
+      singular: "À déplacer",
+      plural: "À déplacer",
+    },
+    Doublons: { count: doublonsCount, singular: "Doublon", plural: "Doublons" },
+    Erreurs: { count: erreursCount, singular: "Erreur", plural: "Erreurs" },
   };
+
   document
     .querySelectorAll("#actionsFilters .sidebar-link[data-actions]")
     .forEach((button) => {
       const actionName = button.dataset.actions;
+      const action = actionCountsMap[actionName];
       const countSpan = button.querySelector("span");
-      if (countSpan && actionName in actionCountsMap) {
-        countSpan.textContent = actionCountsMap[actionName];
+      if (countSpan && action) {
+        countSpan.textContent = action.count;
+        const label = action.count <= 1 ? action.singular : action.plural;
+        const textNode = [...button.childNodes].find(
+          (node) => node.nodeType === Node.TEXT_NODE,
+        );
+        if (textNode) {
+          textNode.textContent = ` ${label}`;
+        }
       }
     });
-
   const seriesCount = catalog.series.length;
   const episodesCount = countEpisodes();
 
@@ -404,49 +436,48 @@ function updateStats() {
   }
   setText("statSeries", seriesCount);
   setText("statEpisodes", episodesCount);
-  bindStatFilterRow("sideCollections", collectionsCount, {
-    ajouts: "all",
-    singularLabel: "Collection",
-    pluralLabel: "Collections",
-    title: "Afficher toutes les collections",
-    onClick: () => {
-      sessionStorage.setItem("allStatTarget", "collections");
-      if (
-        currentPage === "film-detail" ||
-        (currentPage === "films" &&
-          typeof isCollectionContextActive === "function" &&
-          isCollectionContextActive())
-      ) {
-        if (typeof setActiveCollectionContext === "function") {
-          setActiveCollectionContext();
-        }
-        if (typeof saveSidebarFiltersState === "function") {
-          saveSidebarFiltersState({ ajouts: "all" });
-        }
-        window.location.href = "collections.html";
-        return;
-      }
-      if (typeof selectAjouts === "function") {
-        selectAjouts("all");
-      }
-    },
-  });
 
   const isExpandedScope =
     (typeof currentStudio !== "undefined" && currentStudio !== "all") ||
     (typeof currentAjouts !== "undefined" && currentAjouts !== "all");
 
-const sideCollectionsElt = document.getElementById("sideCollections");
+  const sideCollectionsElt = document.getElementById("sideCollections");
   const sideCollectionsRow = sideCollectionsElt?.closest(".sidebar-stat");
   if (sideCollectionsElt && sideCollectionsRow) {
     if (isExpandedScope) {
+      bindStatFilterRow("sideCollections", collectionsCount, {
+        ajouts: "all",
+        singularLabel:
+          currentPage === "collections" ? "Collection" : "Collection au total",
+        pluralLabel:
+          currentPage === "collections"
+            ? "Collections"
+            : "Collections au total",
+        title: "Afficher toutes les collections",
+        onClick: () => {
+          sessionStorage.setItem("allStatTarget", "collections");
+          if (typeof selectAjouts === "function") {
+            selectAjouts("all");
+          }
+        },
+      });
+    } else if (
+      currentPage === "films" &&
+      (typeof isCollectionContextActive !== "function" ||
+        !isCollectionContextActive())
+    ) {
       sideCollectionsRow.style.display = "";
-      sideCollectionsRow.style.cursor = "default";
-      sideCollectionsRow.title = "";
-      sideCollectionsRow.onclick = null;
-      const collectionsLabel =
-        collectionsCount > 1 ? "Collections au total" : "Collection au total";
-      sideCollectionsRow.innerHTML = `<span id="sideCollections">${collectionsCount}</span> ${collectionsLabel}`;
+      sideCollectionsRow.style.cursor = "pointer";
+      sideCollectionsRow.title = "Afficher tous les films";
+      sideCollectionsRow.innerHTML =
+        '<span id="sideCollections" style="display: none;"></span>Hors collection';
+
+      sideCollectionsRow.onclick = () => {
+        sessionStorage.setItem("allStatTarget", "films");
+        if (typeof selectAjouts === "function") {
+          selectAjouts("all");
+        }
+      };
     } else {
       bindStatFilterRow("sideCollections", collectionsCount, {
         ajouts: "all",
@@ -481,33 +512,35 @@ const sideCollectionsElt = document.getElementById("sideCollections");
   const sideFilmsElt = document.getElementById("sideFilms");
   const sideFilmsRow = sideFilmsElt?.closest(".sidebar-stat");
   if (sideFilmsElt && sideFilmsRow) {
-    if (isExpandedScope) {
-      sideFilmsRow.style.display = "";
-      sideFilmsRow.style.cursor = "default";
-      sideFilmsRow.title = "";
-      sideFilmsRow.onclick = null;
-      const filmsLabel =
-        allFilmsCount > 1 ? "Films au total" : "Film au total";
-      sideFilmsRow.innerHTML = `<span id="sideFilms">${allFilmsCount}</span> ${filmsLabel}`;
-    } else {
-      bindStatFilterRow("sideFilms", filmsCount, {
-        ajouts: "all",
-        singularLabel: "Film",
-        pluralLabel: "Films",
-        title:
-          currentPage === "collections"
-            ? "Afficher toutes les collections"
-            : "Afficher tous les films",
-        onClick: () => {
-          sessionStorage.setItem("allStatTarget", "films");
-          if (typeof selectAjouts === "function") {
-            selectAjouts("all");
-          }
-        },
-      });
-    }
+    const sideFilmsCount =
+      currentPage === "collections"
+        ? collectionFilmsCount
+        : isExpandedScope
+          ? allFilmsCount
+          : filmsCount;
+    bindStatFilterRow("sideFilms", sideFilmsCount, {
+      ajouts: "all",
+      singularLabel:
+        isExpandedScope && currentPage !== "collections"
+          ? "Film au total"
+          : "Film",
+      pluralLabel:
+        isExpandedScope && currentPage !== "collections"
+          ? "Films au total"
+          : "Films",
+      title:
+        currentPage === "collections"
+          ? "Afficher toutes les collections"
+          : "Afficher tous les films",
+      onClick: () => {
+        sessionStorage.setItem("allStatTarget", "films");
+        if (typeof selectAjouts === "function") {
+          selectAjouts("all");
+        }
+      },
+    });
   }
-  
+
   bindStatFilterRow("sideSeries", seriesCount, {
     ajouts: "all",
     singularLabel: "Série",

@@ -185,7 +185,21 @@ function updateSidebarTitle(elementId, label, value) {
   if (!element) {
     return;
   }
-  element.textContent = value === "all" ? label : `${label} (${value})`;
+  let displayValue = value;
+  if (elementId === "actionsTitle" && value !== "all") {
+    const button = document.querySelector(
+      `.sidebar-link[data-actions="${value}"]`,
+    );
+    const count = Number(button?.querySelector("span")?.textContent || 0);
+    const singularLabels = {
+      Nouveautés: "Nouveauté",
+      Manquants: "Manquant",
+      Doublons: "Doublon",
+      Erreurs: "Erreur",
+    };
+    displayValue = `${count} ${count <= 1 && singularLabels[value] ? singularLabels[value] : value}`;
+  }
+  element.textContent = value === "all" ? label : `${label} (${displayValue})`;
   element.classList.toggle(
     "sidebar-title-filtered",
     value !== "all" && elementId !== "qualityTitle",
@@ -634,13 +648,14 @@ function selectAjouts(ajouts) {
   document.getElementById("actionsFilters")?.classList.add("hidden");
   state.actionsExpanded = false;
   saveSidebarState(state);
-  updateSidebarTitle("actionsTitle", "ACTIONS", currentAjouts);
 
   if (typeof updateStatsHighlight === "function") {
     updateStatsHighlight();
   }
+  updateSidebarTitle("actionsTitle", "ACTIONS", currentAjouts);
 
   renderCurrentScreen();
+
 }
 
 function selectGenre(genre) {

@@ -64,36 +64,6 @@ async function initFilmsPage() {
       ?.classList.add("active");
   }
 
-  const sideCollectionsEl = document.getElementById("sideCollections");
-  const sideCollectionsRow = sideCollectionsEl?.closest(".sidebar-stat");
-  const isExpandedScope =
-    (typeof currentStudio !== "undefined" && currentStudio !== "all") ||
-    (typeof currentAjouts !== "undefined" && currentAjouts !== "all");
-
-  const collectionsMap = new Map();
-  for (const film of catalog.films) {
-    if (!film.collectionId || !film.collectionNom) {
-      continue;
-    }
-    if (!collectionsMap.has(film.collectionId)) {
-      collectionsMap.set(film.collectionId, []);
-    }
-    collectionsMap.get(film.collectionId).push(film);
-  }
-  const collectionsCount = collectionsMap.size;
-
-  if (sideCollectionsEl && sideCollectionsRow && isExpandedScope) {
-    sideCollectionsRow.style.display = "";
-    const collectionsLabel = isExpandedScope
-      ? collectionsCount > 1
-        ? "Collections au total"
-        : "Collection au total"
-      : collectionsCount > 1
-        ? "Collections"
-        : "Collection";
-    sideCollectionsRow.innerHTML = `<span id="sideCollections">${collectionsCount}
-      </span> ${collectionsLabel}`;
-  }
   updateSidebarTitle("ajoutsTitle", "SELECTION", currentAjouts);
   updateSidebarTitle("actionsTitle", "ACTIONS", currentAjouts);
   updateSidebarTitle("genreTitle", "GENRE", currentGenre);
@@ -325,7 +295,23 @@ function renderFilms() {
         "collectionInfoDescription",
         collection.collectionDescription || "",
       );
-      const canDeleteCollection = films.every((film) => film.fileCount === 0);
+      posterColumn.querySelector(".collection-delete-button")?.remove();
+      const hasActiveFilters =
+        currentAjouts !== "all" ||
+        currentGenre !== "all" ||
+        currentType !== "all" ||
+        currentStudio !== "all" ||
+        currentLanguage !== "all" ||
+        currentQuality !== "all" ||
+        currentSearch.trim() !== "";
+      const collectionFilms = [...groupedFilms.values()]
+        .map((group) => group.film)
+        .filter(
+          (film) => String(film.collectionId) === window.selectedCollectionId,
+        );
+      const canDeleteCollection =
+        !hasActiveFilters &&
+        collectionFilms.every((film) => film.fileCount === 0);
       if (canDeleteCollection) {
         const deleteButton = document.createElement("button");
         deleteButton.type = "button";
@@ -381,7 +367,10 @@ function renderFilms() {
           : `Studio ${currentStudio}`
         : currentAjouts === "Nouveautés" ||
             currentAjouts === "À télécharger" ||
-            currentAjouts === "Manquants"
+            currentAjouts === "Manquants" ||
+            currentAjouts === "À déplacer" ||
+            currentAjouts === "Doublons" ||
+            currentAjouts === "Erreurs"
           ? currentAjouts
           : "Hors collections";
     setText("filmsSubtitle", subtitleLabel);

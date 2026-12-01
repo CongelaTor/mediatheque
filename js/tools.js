@@ -497,7 +497,8 @@ function renderTools() {
   if (typeof updateStats === "function") {
     updateStats();
   }
-  
+  updateSidebarTitle("actionsTitle", "ACTIONS", currentAjouts);
+
   setText("filmsSubtitle", "Correction rapide");
 
   const titleCounts = {};
@@ -639,6 +640,7 @@ function renderTools() {
         } else {
           await saveFilmMetadata([fichier]);
         }
+        updateStats();
         renderTools();
       };
     });
