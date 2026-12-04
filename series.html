@@ -123,12 +123,12 @@
 
     <!-- Charger top bar -->
     <script>
-      fetch("common/topbar.html")
-        .then((response) => response.text())
-        .then((html) => {
-          document.getElementById("topbarContainer").innerHTML = html;
-          updateUserGreeting();
-        });
+        fetch("common/topbar.html")
+            .then(response => response.text())
+            .then(html => {
+                document.getElementById("topbarContainer").innerHTML = html;
+                updateUserGreeting();
+            });
     </script>
 
     <script src="config/constants.js"></script>
