@@ -76,9 +76,16 @@ async function initToolsPage() {
   window.selectedCollectionId = isCollectionContextActive()
     ? sessionStorage.getItem("selectedCollectionId")
     : null;
-
-  // Déplacement des fichiers de la liste au clic sur le bouton "Déplacer"
-  const moveFilesButton = document.getElementById("moveFilesButton");
+  const tasteDiveButton = document.getElementById("tasteDiveButton");
+  const tasteDiveSeparator = document.getElementById("tasteDiveSeparator");
+  if (isWebContainer && tasteDiveButton) {
+    tasteDiveButton.classList.remove("hidden");
+    tasteDiveSeparator?.classList.remove("hidden");
+    tasteDiveButton.onclick = () => {
+      window.location.href = "https://tastedive.com";
+    };
+  }
+  // Déplacement des fichiers de la liste au clic sur le bouton "Déplacer"  const moveFilesButton = document.getElementById("moveFilesButton");
   if (moveFilesButton) {
     moveFilesButton.onclick = async () => {
       await moveDisplayedFilmFiles(moveFilesButton);
