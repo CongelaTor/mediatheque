@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "dateDernierScan": "2026-12-01T15:54:59.400Z",
+    "dateDernierScan": "2026-12-02T21:27:54.958Z",
     "collections": [
         {
             "collectionId": 645,
@@ -13744,27 +13744,121 @@
             "fichierNormalise": "Florence Foresti Mother Fucker_2010_VF.avi"
         },
         {
-            "id": "ford_v_ferrari_2019",
-            "titre": "Ford v Ferrari",
+            "id": "ford_v_ferrari_hybrid_dv_hdr10plus_ddp_7_1_2019",
+            "titre": "Ford v Ferrari ( ) Hybrid DV HDR10Plus DDP 7 1",
             "annee": 2019,
             "langue": [
-                "VF"
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
             ],
-            "taille": 1466618520,
+            "taille": 6286234668,
             "genre": [
                 "Sport"
             ],
             "image": "https://image.tmdb.org/t/p/w342/2KQI0x6AEdbiN6z4LWjKZHukMzZ.jpg",
-            "fichier": "/Box_Films/Sport/Le Mans 66_2019_VF.avi",
-            "nomFichier": "Le Mans 66_2019_VF.avi",
+            "fichier": "/Box_Films/Sport/Le Mans 66_2019_VO_VF_VOST_VOSTFR.mkv",
+            "nomFichier": "Le Mans 66_2019_VO_VF_VOST_VOSTFR.mkv",
+            "fichierOriginal": "Ford v Ferrari (2019) Hybrid MULTi VFF 2160p 10bit 4KLight DV HDR10Plus BluRay DDP 7.1 x265-QTZ.mkv",
             "imdbId": null,
             "tmdbId": 359724,
             "tmdbUrl": "https://www.themoviedb.org/movie/359724",
             "doublonExact": false,
             "doublonProbable": false,
             "groupeDoublon": null,
-            "dateAjout": "2026-11-01T13:59:56.644Z",
+            "dateAjout": "2026-12-01T22:58:21.014Z",
+            "technique": {
+                "largeur": 3840,
+                "hauteur": 1608,
+                "resolution": "3840x1608",
+                "ratioImage": 2.388,
+                "codecVideo": "hevc",
+                "profilVideo": "Main 10",
+                "pixelFormat": "yuv420p10le",
+                "bitsParComposante": null,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt2020nc",
+                "transfertCouleur": "smpte2084",
+                "primairesCouleur": "bt2020",
+                "hdr": true,
+                "dureeFichier": 9155.456,
+                "bitrateGlobal": 5492886,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "eac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 576000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "eac3",
+                        "profil": null,
+                        "canaux": 8,
+                        "disposition": "7.1",
+                        "bitrate": 768000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Forced : SRT"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Full : SRT"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "ENG Forced : SRT"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "ENG Full : SRT"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "fre",
+                        "titre": "FR Forced : PGS"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "fre",
+                        "titre": "FR Full : PGS"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "eng",
+                        "titre": "ENG Forced : PGS"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "eng",
+                        "titre": "ENG Full SDH : PGS"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 3840,
+                    "hauteurUtile": 1600,
+                    "x": 0,
+                    "y": 4
+                }
+            },
+            "fichierNormalise": "Ford v Ferrari ( ) Hybrid DV HDR10Plus DDP 7 1_2019_VO_VF.mkv",
             "titreTmdb": "Le Mans 66",
+            "titreOriginal": "Ford v Ferrari",
+            "langueOriginale": "en",
             "anneeTmdb": "2019",
             "dureeTmdb": 153,
             "descriptionTmdb": "Relate l’histoire vraie qui a conduit l’ingénieur automobile visionnaire américain Caroll Shelby à faire équipe avec le pilote de course britannique surdoué Ken Miles. Bravant l’ordre établi, défiant les lois de la physique et luttant contre leurs propres démons, les deux hommes n’avaient qu’un seul but : construire pour le compte de Ford Motor Company un bolide révolutionnaire capable de renverser la suprématie de l’écurie d’Enzo Ferrari sur le mythique circuit des 24 heures du Mans en 1966…",
@@ -13773,44 +13867,12 @@
             "collectionDescription": null,
             "collectionImage": null,
             "collectionTmdbUrl": null,
-            "technique": {
-                "largeur": 720,
-                "hauteur": 304,
-                "resolution": "720x304",
-                "ratioImage": 2.368,
-                "codecVideo": "mpeg4",
-                "profilVideo": "Advanced Simple Profile",
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 1144842,
-                "framerate": 23.976,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 9155.430641,
-                "bitrateGlobal": 1281528,
-                "formatConteneur": "avi",
-                "audio": [
-                    {
-                        "codec": "mp3",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": 128000,
-                        "frequence": 48000,
-                        "langue": null
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "Ford v Ferrari",
-            "langueOriginale": "en",
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ],
             "type": "Film",
-            "studio": null,
-            "fichierNormalise": "Le Mans 66_2019_VF.avi",
-            "fichierOriginal": "Le Mans 66_2019_VF.avi"
+            "studio": null
         },
         {
             "id": "forrest",
@@ -15844,8 +15906,8 @@
             "collectionTmdbUrl": null,
             "langueOriginale": "en",
             "languesAudio": [
-                "FR",
-                "EN"
+                "EN",
+                "FR"
             ],
             "type": "Film",
             "studio": null,
@@ -26791,10 +26853,10 @@
             ],
             "taille": 735452718,
             "genre": [
-                "Comédie musicale"
+                "Biopic"
             ],
             "image": "https://image.tmdb.org/t/p/w342/3UQ1c1g6go3Bu6Kcq1RNqUM3Vis.jpg",
-            "fichier": "/Box_Films/Comédie musicale/This Is It_2009_TBD.avi",
+            "fichier": "/Box_Films/Biopic/This Is It_2009_TBD.avi",
             "nomFichier": "This Is It_2009_TBD.avi",
             "imdbId": null,
             "tmdbId": 13576,
@@ -26845,7 +26907,8 @@
             },
             "titreOriginal": "Michael Jackson's This Is It",
             "langueOriginale": "en",
-            "fichierNormalise": "This Is It_2009_TBD.avi"
+            "fichierNormalise": "This Is It_2009_TBD.avi",
+            "fichierOriginal": "This Is It_2009_TBD.avi"
         },
         {
             "id": "mike_and_nick_and_nick_and_alice_2026",
@@ -32855,6 +32918,143 @@
             "fichierOriginal": "Safe.House.1080p.BluRay.x264.YIFY.mp4"
         },
         {
+            "id": "sakasama_no_patema_dual_bd1080p_x265",
+            "titre": "Sakasama no Patema (Dual BD1080p x265)",
+            "annee": null,
+            "langue": [
+                "VO",
+                "VOST"
+            ],
+            "taille": 2131284129,
+            "genre": [
+                "Science-Fiction"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/epFummaQl7GZM4mGrnk2Gi3Z597.jpg",
+            "fichier": "/Box_Films/Anime/Patéma et le monde inversé_2013_VO_VOST.mkv",
+            "nomFichier": "Patéma et le monde inversé_2013_VO_VOST.mkv",
+            "fichierOriginal": "Sakasama no Patema_-_(Dual Audio_10bit_BD1080p_x265).mkv",
+            "imdbId": null,
+            "tmdbId": 212167,
+            "tmdbUrl": "https://www.themoviedb.org/movie/212167",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-02T08:51:29.996Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 1080,
+                "resolution": "1920x1080",
+                "ratioImage": 1.778,
+                "codecVideo": "hevc",
+                "profilVideo": "Main 10",
+                "pixelFormat": "yuv420p10le",
+                "bitsParComposante": null,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": null,
+                "transfertCouleur": null,
+                "primairesCouleur": null,
+                "hdr": false,
+                "dureeFichier": 5941.29,
+                "bitrateGlobal": 2869793,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "aac",
+                        "profil": "LC",
+                        "canaux": 6,
+                        "disposition": "5.1",
+                        "bitrate": null,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    },
+                    {
+                        "codec": "aac",
+                        "profil": "LC",
+                        "canaux": 6,
+                        "disposition": "5.1",
+                        "bitrate": null,
+                        "frequence": 48000,
+                        "langue": "jpn"
+                    },
+                    {
+                        "codec": "aac",
+                        "profil": "LC",
+                        "canaux": 2,
+                        "disposition": "stereo",
+                        "bitrate": null,
+                        "frequence": 48000,
+                        "langue": "jpn"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "eng",
+                        "titre": "Signs and Songs(Official Subs)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "eng",
+                        "titre": "Full Subs (Official Subs)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "eng",
+                        "titre": "Japanese Commentary Subs(Official Subs)"
+                    },
+                    {
+                        "codec": "ass",
+                        "langue": "eng",
+                        "titre": "Signs & Songs (Underwater/Watashi)"
+                    },
+                    {
+                        "codec": "ass",
+                        "langue": "eng",
+                        "titre": "Full Subs(Underwater [deanzel edit])"
+                    },
+                    {
+                        "codec": "ass",
+                        "langue": "eng",
+                        "titre": "Signs & Songs (Watashi)"
+                    },
+                    {
+                        "codec": "ass",
+                        "langue": "eng",
+                        "titre": "Full Subs(Watashi)"
+                    },
+                    {
+                        "codec": "ass",
+                        "langue": "eng",
+                        "titre": "Japanese Commentary Subs (Shirσ)"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 1072,
+                    "x": 0,
+                    "y": 4
+                }
+            },
+            "fichierNormalise": "Sakasama no Patema (Dual BD1080p x265)_TBD.mkv",
+            "titreTmdb": "Patéma et le monde inversé",
+            "titreOriginal": "サカサマのパテマ",
+            "langueOriginale": "ja",
+            "anneeTmdb": "2013",
+            "dureeTmdb": 98,
+            "descriptionTmdb": "Après une catastrophe écologique, la terre se trouve séparée en 2 mondes inversés ignorant tout l'un de l'autre. Dans le monde souterrain, Patéma, 14 ans, adolescente espiègle et aventurière rêve d'ailleurs.  Sur la terre ferme, Age, lycéen mélancolique, a du mal à s'adapter à son monde totalitaire.  Le hasard va provoquer la rencontre des 2 adolescents en défiant les lois de la gravité.",
+            "collectionId": null,
+            "collectionNom": null,
+            "collectionDescription": null,
+            "collectionImage": null,
+            "collectionTmdbUrl": null,
+            "type": "Anime",
+            "studio": null,
+            "languesAudio": [
+                "EN"
+            ]
+        },
+        {
             "id": "salt",
             "titre": "Salt",
             "annee": null,
@@ -38715,6 +38915,332 @@
             "fichierNormalise": "The Losers_2010_VF.avi"
         },
         {
+            "id": "the_martian_2015",
+            "titre": "The Martian ( )",
+            "annee": 2015,
+            "langue": [
+                "VO",
+                "VOSTFR",
+                "VOST"
+            ],
+            "taille": 2587029257,
+            "genre": [
+                "Science-Fiction"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/51CqiKVStZ2YPx64iPs3LDDiQnt.jpg",
+            "fichier": "/Box_Films/Science-Fiction/Seul sur Mars_2015_VO_VOST_VOSTFR.mkv",
+            "nomFichier": "Seul sur Mars_2015_VO_VOST_VOSTFR.mkv",
+            "fichierOriginal": "The Martian (2015) .mkv",
+            "imdbId": null,
+            "tmdbId": 286217,
+            "tmdbUrl": "https://www.themoviedb.org/movie/286217",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-02T20:53:30.562Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 800,
+                "resolution": "1920x800",
+                "ratioImage": 2.4,
+                "codecVideo": "av1",
+                "profilVideo": "Main",
+                "pixelFormat": "yuv420p10le",
+                "bitsParComposante": null,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": null,
+                "transfertCouleur": null,
+                "primairesCouleur": null,
+                "hdr": false,
+                "dureeFichier": 8497.585,
+                "bitrateGlobal": 2435543,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "opus",
+                        "profil": null,
+                        "canaux": 8,
+                        "disposition": "7.1",
+                        "bitrate": null,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "eng",
+                        "titre": "English Forced"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "ger",
+                        "titre": "German Forced"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "rus",
+                        "titre": "Russian Forced"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "tha",
+                        "titre": "Thai Forced"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "ukr",
+                        "titre": "Ukrainian Forced"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "eng",
+                        "titre": "English"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "dan",
+                        "titre": "Danish"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "fin",
+                        "titre": "Finnish"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "ger",
+                        "titre": "German"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "nor",
+                        "titre": "Norwegian"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "rus",
+                        "titre": "Russian"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "swe",
+                        "titre": "Swedish"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "chi",
+                        "titre": "Chinese"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "est",
+                        "titre": "Estonian"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "ind",
+                        "titre": "Indonesian"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "kor",
+                        "titre": "Korean"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "lav",
+                        "titre": "Latvian"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "lit",
+                        "titre": "Lithuanian"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "may",
+                        "titre": "Malay"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "chi",
+                        "titre": "Chinese"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "tha",
+                        "titre": "Thai"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "ukr",
+                        "titre": "Ukrainian"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "vie",
+                        "titre": "Vietnamese"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "cze",
+                        "titre": "Czech Forced (HDSource)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "hun",
+                        "titre": "Hungarian Forced (HDSource)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "jpn",
+                        "titre": "Japanese Forced (HDSource)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "tur",
+                        "titre": "Turkish Forced (HDSource)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "ara",
+                        "titre": "Arabic (HDSource)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "bul",
+                        "titre": "Bulgarian (HDSource)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "hrv",
+                        "titre": "Croatian (HDSource)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "cze",
+                        "titre": "Czech (HDSource)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "gre",
+                        "titre": "Greek (HDSource)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "heb",
+                        "titre": "Hebrew (HDSource)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "hin",
+                        "titre": "Hindi (HDSource)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "hun",
+                        "titre": "Hungarian (HDSource)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "ice",
+                        "titre": "Icelandic (HDSource)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "jpn",
+                        "titre": "Japanese  (HDSource)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "pol",
+                        "titre": "Polish (HDSource)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "por",
+                        "titre": "Portuguese (HDSource)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "rum",
+                        "titre": "Romanian (HDSource)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "srp",
+                        "titre": "Serbian (HDSource)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "slo",
+                        "titre": "Slovak (HDSource)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "slv",
+                        "titre": "Slovenian (HDSource)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "tur",
+                        "titre": "Turkish (HDSource)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "eng",
+                        "titre": "English SDH (Zeus)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "spa",
+                        "titre": "Spanish (Zeus)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "fre",
+                        "titre": "French (Zeus)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "por",
+                        "titre": "Portuguese (Zeus)"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "chi",
+                        "titre": "Chinese (Zeus)"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 800,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "The Martian ( )_2015_TBD.mkv",
+            "titreTmdb": "Seul sur Mars",
+            "titreOriginal": "The Martian",
+            "langueOriginale": "en",
+            "anneeTmdb": "2015",
+            "dureeTmdb": 144,
+            "descriptionTmdb": "Au cours d’une mission spatiale habitée sur Mars, et à la suite d’un violent orage, l’astronaute Mark Watney est laissé pour mort et abandonné sur place par son équipage. Mais Watney a survécu et se retrouve seul sur cette planète hostile. Avec de maigres provisions, il ne doit compter que sur son ingéniosité, son bon sens et son intelligence pour survivre et trouver un moyen d’alerter la Terre qu’il est encore vivant. À des millions de kilomètres de là, la NASA et une équipe de scientifiques internationaux travaillent sans relâche pour ramener « le Martien » sur terre, pendant que, en parallèle, ses coéquipiers tentent secrètement d’organiser une audacieuse voire impossible mission de sauvetage.",
+            "collectionId": null,
+            "collectionNom": null,
+            "collectionDescription": null,
+            "collectionImage": null,
+            "collectionTmdbUrl": null,
+            "type": "Film",
+            "studio": null,
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ]
+        },
+        {
             "id": "the_marvels_1_2023",
             "titre": "The Marvels 1",
             "annee": 2023,
@@ -42492,6 +43018,103 @@
             "fichierNormalise": "White House Down_2013_TBD.mp4"
         },
         {
+            "id": "white_snake_2019",
+            "titre": "White Snake",
+            "annee": 2019,
+            "langue": [
+                "VF"
+            ],
+            "taille": 8808928542,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/5c3bdubkmO9qi1BpudstbIccpXv.jpg",
+            "fichier": "/Box_Films/Anime/White Snake/2019_White Snake_VF.mkv",
+            "nomFichier": "2019_White Snake_VF.mkv",
+            "fichierOriginal": "White.Snake.2019.MULTi.1080p.BluRay.x264.AC3-EXTREME.mkv",
+            "imdbId": null,
+            "tmdbId": 573699,
+            "tmdbUrl": "https://www.themoviedb.org/movie/573699",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-01T17:36:45.014Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 804,
+                "resolution": "1920x804",
+                "ratioImage": 2.388,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 24,
+                "espaceCouleur": null,
+                "transfertCouleur": null,
+                "primairesCouleur": null,
+                "hdr": false,
+                "dureeFichier": 5953.344,
+                "bitrateGlobal": 11837284,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 384000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 640000,
+                        "frequence": 48000,
+                        "langue": "chi"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "Forced"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "French"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 800,
+                    "x": 0,
+                    "y": 2
+                }
+            },
+            "fichierNormalise": "White Snake_2019_VO_VF.mkv",
+            "titreTmdb": "White Snake",
+            "titreOriginal": "白蛇：缘起",
+            "langueOriginale": "zh",
+            "anneeTmdb": "2019",
+            "dureeTmdb": 99,
+            "descriptionTmdb": "Une jeune femme nommée Blanca a été sauvée par un chasseur de serpents, Xuan. Mais elle a perdu la mémoire et elle est loin d'être hors de danger. Ensemble, ils partent à la recherche d'indices sur son identité. Tout au long du chemin, ils font face à de dangereux obstacles et développent progressivement des sentiments l'un pour l'autre. Alors qu'ils sont tout près de découvrir qui elle est vraiment, une catastrophe se profile.",
+            "collectionId": 836546,
+            "collectionNom": "White Snake - Saga",
+            "collectionDescription": "À la fin de la dynastie Tang, le maître d'État a lancé une chasse massive aux serpents. Un jeune homme du village de l'attrapeur de serpent sauve le serpent blanc qui a accidentellement perdu la mémoire et va le tuer. Pour aider la jeune fille à retrouver la mémoire, ils se lancent dans l'aventure. Mais l'identité de la jeune fille, un démon serpent, est peu à peu révélée. D'autre part, l'inévitable bataille entre le maître et la tribu des serpents est sur le point d'avoir lieu, et leur amour sera mis à rude épreuve.",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/xFkrdui47i95gSXjkbDaKWI2ChN.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/836546",
+            "type": "Anime",
+            "studio": "Autres",
+            "languesSousTitres": [
+                "FR"
+            ]
+        },
+        {
             "id": "tmdb_1207123",
             "titre": "White Snake - Afloat",
             "annee": 2024,
@@ -42527,7 +43150,7 @@
             "titre": "White Snake 1",
             "annee": 2019,
             "langue": [
-                "TBD"
+                "VO"
             ],
             "taille": 1892596882,
             "genre": [
@@ -42594,7 +43217,10 @@
             "collectionImage": "https://image.tmdb.org/t/p/w500/xFkrdui47i95gSXjkbDaKWI2ChN.jpg",
             "collectionTmdbUrl": "https://www.themoviedb.org/collection/836546",
             "type": "Anime",
-            "studio": "Autres"
+            "studio": "Autres",
+            "languesAudio": [
+                "EN"
+            ]
         },
         {
             "id": "wild_wild_west",
@@ -43658,7 +44284,7 @@
                 "Science-Fiction"
             ],
             "image": "https://image.tmdb.org/t/p/w342/ucJroLJ6RCqXY6hjYeLCW6jbWwE.jpg",
-            "fichier": "/Box_Films/Science-Fiction/Wolverine/2009_X-Men Origins Wolverine_VO_VF_VOSTFR.mkv",
+            "fichier": "/Box_Films/Marvel/Wolverine/2009_X-Men Origins Wolverine_VO_VF_VOSTFR.mkv",
             "nomFichier": "2009_X-Men Origins Wolverine_VO_VF_VOSTFR.mkv",
             "fichierOriginal": "X-Men.Origins.Wolverine.2009.MULTi.VFF.1080p.HDLight.AC3.5.1.H264-LiHDL.mkv",
             "imdbId": null,
@@ -62915,7 +63541,7 @@
             "titreTmdb": "Timeless",
             "anneeTmdb": "2016",
             "descriptionTmdb": "Un criminel mystérieux vole une machine à voyager dans le temps top-secrète. Il veut détruire les États-Unis en modifiant le passé. Le seul espoir est dans une petite équipe formée d’un scientifique, d’un soldat, et d’une historienne. Ils doivent utiliser un prototype de la machine pour poursuivre le fugitif, mais faire attention à ne pas changer l’histoire à leur tour.",
-            "hasMissingEpisodes": true,
+            "hasMissingEpisodes": false,
             "saisons": [
                 {
                     "numero": 1,
@@ -63112,7 +63738,8 @@
                             "doublonProbable": false,
                             "dateAjout": "2026-11-10T11:00:52.533Z"
                         }
-                    ]
+                    ],
+                    "hasMissingEpisodes": false
                 },
                 {
                     "numero": 2,
@@ -63261,7 +63888,8 @@
                             "doublonProbable": false,
                             "dateAjout": "2026-11-10T11:00:52.574Z"
                         }
-                    ]
+                    ],
+                    "hasMissingEpisodes": false
                 }
             ]
         },
@@ -64469,12 +65097,12 @@
         24428,
         610892,
         1646,
-        9502,
-        10528,
         9631,
         6623,
         8487,
-        359724
+        388399,
+        339964,
+        286217
     ],
     "stockage": [
         {

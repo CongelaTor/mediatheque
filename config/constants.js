@@ -5,7 +5,7 @@ const FILTER_DOUBLONS_NB_FICHIERS = 3;
 
 const ALL_AJOUTS = [
   "Nouveautés",
-  "À télécharger",
+  "À trouver",
   "À compléter",
   "Manquants",
   "À déplacer",
@@ -30,7 +30,7 @@ const FILTER_AJOUTS = Object.fromEntries(
 
 const FILTER_ACTIONS = [
   "Nouveautés",
-  "À télécharger",
+  "À trouver",
   "À compléter",
   "Manquants",
   "À déplacer",
@@ -655,7 +655,6 @@ function selectAjouts(ajouts) {
   updateSidebarTitle("actionsTitle", "ACTIONS", currentAjouts);
 
   renderCurrentScreen();
-
 }
 
 function selectGenre(genre) {

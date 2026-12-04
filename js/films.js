@@ -158,7 +158,7 @@ function renderFilms() {
         }
         return (
           (currentAjouts === "Nouveautés" ||
-            currentAjouts === "À télécharger" ||
+            currentAjouts === "À trouver" ||
             currentAjouts === "À déplacer" ||
             currentAjouts === "Doublons" ||
             currentStudio !== "all" ||
@@ -366,7 +366,7 @@ function renderFilms() {
           ? "Autres studios"
           : `Studio ${currentStudio}`
         : currentAjouts === "Nouveautés" ||
-            currentAjouts === "À télécharger" ||
+            currentAjouts === "À trouver" ||
             currentAjouts === "Manquants" ||
             currentAjouts === "À déplacer" ||
             currentAjouts === "Doublons" ||
@@ -405,12 +405,12 @@ function matchesAjouts(film) {
     return film.groupFiles.some((file) => {
       const normalizedPath = filmNormalization.getNormalizedFilmPath(file);
       return (
-        file.fichier.replaceAll("\\", "/") !==
-        normalizedPath?.replaceAll("\\", "/")
+        file.fichier.replaceAll("\\", "/").toLowerCase() !==
+        normalizedPath?.replaceAll("\\", "/").toLowerCase()
       );
     });
   }
-  if (currentAjouts === "À télécharger") {
+  if (currentAjouts === "À trouver") {
     const downloadIds = Array.isArray(catalog?.telechargements)
       ? catalog.telechargements
       : [];

@@ -1,118 +1,134 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Séries - Médiathèque</title>
-    <link rel="icon"
-        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E%F0%9F%8E%AC%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="css/style.css">
-</head>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E%F0%9F%8E%AC%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
 
-<body data-active-menu="series">
+  <body data-active-menu="series">
     <div class="app">
-        <!-- Topbar mutualisée -->
-        <div id="topbarContainer"></div>
-        <main>
-            <section id="page-series" class="page active">
-                <div class="layout">
-                    <aside class="sidebar">
-                        <div class="sidebar-title">Sélection</div>
-                        <div class="sidebar-stat">
-                            <span id="sideSeries">0</span> Séries</div>
-                        <div class="sidebar-stat">
-                            <span id="sideEpisodes">0</span> Épisodes</div>
-                        <div class="sidebar-stat" style="display: none;">
-                            <span id="sideNouveautes">0</span> Nouveautés</div>
-                        <div class="sidebar-stat" style="cursor: pointer;">
-                            <span id="sideTelechargements">0</span> À télécharger</div>
-                        <div class="sidebar-stat">
-                            <span id="sideACompleter">0</span> À compléter</div>
-                        <div class="sidebar-stat" style="cursor: pointer;">
-                            <span id="sideManquants">0</span> Manquants</div>
-                        <div class="sidebar-section"></div>
-                    
-                        <div class="sidebar-title" id="storageTitle">Espace disponible</div>
-                        <div id="storageActions">
-                            <div id="sidebarStorageStats"></div>
-                            <div class="sidebar-stat" style="cursor: pointer;" onclick="reloadCatalog('series')">Scan des séries</div>                
-                        </div>
-                        <div class="sidebar-section"></div>
+      <!-- Topbar mutualisée -->
+      <div id="topbarContainer"></div>
+      <main>
+        <section id="page-series" class="page active">
+          <div class="layout">
+            <aside class="sidebar">
+              <div class="sidebar-title">Sélection</div>
+              <div class="sidebar-stat">
+                <span id="sideSeries">0</span> Séries
+              </div>
+              <div class="sidebar-stat">
+                <span id="sideEpisodes">0</span> Épisodes
+              </div>
+              <div class="sidebar-stat" style="display: none">
+                <span id="sideNouveautes">0</span> Nouveautés
+              </div>
+              <div class="sidebar-stat" style="cursor: pointer">
+                <span id="sideTelechargements">0</span> À trouver
+              </div>
+              <div class="sidebar-stat">
+                <span id="sideACompleter">0</span> À compléter
+              </div>
+              <div class="sidebar-stat" style="cursor: pointer">
+                <span id="sideManquants">0</span> Manquants
+              </div>
+              <div class="sidebar-section"></div>
 
-                        <div class="sidebar-title" id="genreTitle">Genre</div>
-                        <div id="genreFilters"></div>
-                        <div class="sidebar-section"></div>
-
-                        <div class="sidebar-title" id="typeTitle">Type</div>
-                        <div id="typeFilters"></div>
-                        <div class="sidebar-section"></div>
-
-                        <div class="sidebar-title" id="languageTitle">Langue</div>
-                        <div id="languageFilters"></div>
-                        <div class="sidebar-section"></div>
-
-                        <div class="sidebar-title" id="studioTitle">Studio</div>
-                        <div id="studioFilters"></div>
-                    </aside>
-
-                    <section class="content">
-                        
-                        <div class="content-header">
-                            <div>
-                                <h1 id="seriesTitle">Séries</h1>
-                                <p id="seriesCount">0 série</p>
-                            </div>
-
-                            <input id="searchInput"
-                                class="search-input"
-                                type="search"
-                                autocomplete="off"
-                                placeholder="Filtrer..."
-                                oninput="handleSearch()">
-                        </div>
-
-                        <div id="seriesGrid" class="cards-grid"></div>
-                    </section>
+              <div class="sidebar-title" id="storageTitle">
+                Espace disponible
+              </div>
+              <div id="storageActions">
+                <div id="sidebarStorageStats"></div>
+                <div
+                  class="sidebar-stat"
+                  style="cursor: pointer"
+                  onclick="reloadCatalog('series')"
+                >
+                  Scan des séries
                 </div>
+              </div>
+              <div class="sidebar-section"></div>
+
+              <div class="sidebar-title" id="genreTitle">Genre</div>
+              <div id="genreFilters"></div>
+              <div class="sidebar-section"></div>
+
+              <div class="sidebar-title" id="typeTitle">Type</div>
+              <div id="typeFilters"></div>
+              <div class="sidebar-section"></div>
+
+              <div class="sidebar-title" id="languageTitle">Langue</div>
+              <div id="languageFilters"></div>
+              <div class="sidebar-section"></div>
+
+              <div class="sidebar-title" id="studioTitle">Studio</div>
+              <div id="studioFilters"></div>
+            </aside>
+
+            <section class="content">
+              <div class="content-header">
+                <div>
+                  <h1 id="seriesTitle">Séries</h1>
+                  <p id="seriesCount">0 série</p>
+                </div>
+
+                <input
+                  id="searchInput"
+                  class="search-input"
+                  type="search"
+                  autocomplete="off"
+                  placeholder="Filtrer..."
+                  oninput="handleSearch()"
+                />
+              </div>
+
+              <div id="seriesGrid" class="cards-grid"></div>
             </section>
-        </main>
+          </div>
+        </section>
+      </main>
     </div>
-    
+
     <div id="tmdbModal" class="tmdb-modal hidden">
-        <div class="tmdb-modal-panel">
-            <div class="tmdb-modal-header">
-                <h2 id="tmdbModalTitle">Résultats TMDB</h2>
-                <button class="tmdb-modal-close" onclick="closeTmdbModal()">×</button>
-            </div>
-            <div id="tmdbResults" class="tmdb-results"></div>
+      <div class="tmdb-modal-panel">
+        <div class="tmdb-modal-header">
+          <h2 id="tmdbModalTitle">Résultats TMDB</h2>
+          <button class="tmdb-modal-close" onclick="closeTmdbModal()">×</button>
         </div>
+        <div id="tmdbResults" class="tmdb-results"></div>
+      </div>
     </div>
 
     <div id="scanModal" class="tmdb-modal hidden linux-hidden">
-        <div class="tmdb-modal-panel">
-            <div class="tmdb-modal-header">
-                <h2 id="scanTitle">Scan des séries</h2>
-            </div>
-
-            <div id="scanLog" class="tmdb-results"></div>
-
-            <div style="padding:16px;text-align:right">
-                <button class="secondary-button" onclick="closeScanModal()">
-                    Fermer
-                </button>
-            </div>
+      <div class="tmdb-modal-panel">
+        <div class="tmdb-modal-header">
+          <h2 id="scanTitle">Scan des séries</h2>
         </div>
+
+        <div id="scanLog" class="tmdb-results"></div>
+
+        <div style="padding: 16px; text-align: right">
+          <button class="secondary-button" onclick="closeScanModal()">
+            Fermer
+          </button>
+        </div>
+      </div>
     </div>
 
     <!-- Charger top bar -->
     <script>
-        fetch("common/topbar.html")
-            .then(response => response.text())
-            .then(html => {
-                document.getElementById("topbarContainer").innerHTML = html;
-                updateUserGreeting();
-            });
+      fetch("common/topbar.html")
+        .then((response) => response.text())
+        .then((html) => {
+          document.getElementById("topbarContainer").innerHTML = html;
+          updateUserGreeting();
+        });
     </script>
 
     <script src="config/constants.js"></script>
@@ -126,8 +142,7 @@
     <script src="js/collections.js"></script>
     <script src="js/app-init.js"></script>
     <script>
-        document.addEventListener("DOMContentLoaded", initSeriesPage);
+      document.addEventListener("DOMContentLoaded", initSeriesPage);
     </script>
-</body>
-
+  </body>
 </html>

@@ -468,9 +468,16 @@ async function associateTmdbFilm(film, result) {
     }
   }
 
-  const genres = details.genres
+  const tmdbGenres = details.genres
     ? details.genres.map((genre) => genre.name)
     : [];
+  const isAnimation = tmdbGenres.includes("Animation");
+  const type = isAnimation
+    ? ["ja", "zh"].includes(details.original_language)
+      ? "Anime"
+      : "Animation"
+    : "Film";
+  const genres = tmdbGenres.filter((genre) => genre !== "Animation");
 
   const collectionId = details.belongs_to_collection
     ? details.belongs_to_collection.id

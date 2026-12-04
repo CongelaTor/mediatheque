@@ -332,9 +332,8 @@ function updateStats() {
       files.some((file) => {
         const normalizedPath = filmNormalization.getNormalizedFilmPath(file);
         return (
-          file.fichier &&
-          file.fichier.replaceAll("\\", "/") !==
-            normalizedPath?.replaceAll("\\", "/")
+          file.fichier.replaceAll("\\", "/").toLowerCase() !==
+          normalizedPath?.replaceAll("\\", "/").toLowerCase()
         );
       }),
     ).length;
@@ -364,10 +363,10 @@ function updateStats() {
       singular: "Nouveauté",
       plural: "Nouveautés",
     },
-    "À télécharger": {
+    "À trouver": {
       count: telechargementsCount,
-      singular: "À télécharger",
-      plural: "À télécharger",
+      singular: "À trouver",
+      plural: "À trouver",
     },
     "À compléter": {
       count: aCompleterCount,
@@ -555,9 +554,9 @@ function updateStats() {
     title: "Filtrer par Nouveautés",
   });
   bindStatFilterRow("sideTelechargements", telechargementsCount, {
-    ajouts: "À télécharger",
-    singularLabel: "À télécharger",
-    title: "Afficher les films à télécharger",
+    ajouts: "À trouver",
+    singularLabel: "À trouver",
+    title: "Afficher les films À trouver",
   });
   bindStatFilterRow("sideACompleter", aCompleterCount, {
     ajouts: "À compléter",
@@ -623,7 +622,7 @@ function updateStatsHighlight() {
       active: currentPage === "series" && currentAjouts === "all",
     },
     { id: "sideNouveautes", active: currentAjouts === "Nouveautés" },
-    { id: "sideTelechargements", active: currentAjouts === "À télécharger" },
+    { id: "sideTelechargements", active: currentAjouts === "À trouver" },
     { id: "sideACompleter", active: currentAjouts === "À compléter" },
     { id: "sideManquants", active: currentAjouts === "Manquants" },
     { id: "sideADeplacer", active: currentAjouts === "À déplacer" },

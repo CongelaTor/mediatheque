@@ -195,7 +195,7 @@ function updateFilmDownloadFlagButton(button, isActive) {
     return;
   }
   button.classList.toggle("active", isActive);
-  button.textContent = isActive ? "📌 À télécharger" : "À télécharger";
+  button.textContent = isActive ? "📌 À trouver" : "À trouver";
 }
 
 function initFilmDownloadFlag(tmdbId) {
@@ -1078,10 +1078,11 @@ function createFilmFileCard(film) {
   const hasGenreError = Array.isArray(film.genre)
     ? film.genre.length !== 1 || !FILTER_GENRES.includes(film.genre[0])
     : !film.genre || !FILTER_GENRES.includes(film.genre);
-  const hasStudioError = Array.isArray(film.studio)
-    ? film.studio.length !== 1 || !FILTER_STUDIOS.includes(film.studio[0])
-    : !film.studio || !FILTER_STUDIOS.includes(film.studio);
-
+  const hasStudioError =
+    film.type === "Animation" &&
+    (Array.isArray(film.studio)
+      ? film.studio.length !== 1 || !FILTER_STUDIOS.includes(film.studio[0])
+      : !film.studio || !FILTER_STUDIOS.includes(film.studio));
   const hasMetadataError = hasTypeError || hasGenreError || hasStudioError;
   fileTypeButton.classList.toggle("metadata-error", hasTypeError);
   fileGenreButton.classList.toggle("metadata-error", hasGenreError);
