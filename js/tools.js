@@ -82,7 +82,7 @@ async function initToolsPage() {
     tasteDiveButton.classList.remove("hidden");
     tasteDiveSeparator?.classList.remove("hidden");
     tasteDiveButton.onclick = () => {
-      window.location.href = "https://tastedive.com";
+      window.location.href = "https://tastedive.com/user/team-congelator/a-trouver-cf1867cdc6fb";
     };
   }
   // Déplacement des fichiers de la liste au clic sur le bouton "Déplacer"  
