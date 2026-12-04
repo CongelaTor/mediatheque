@@ -820,7 +820,7 @@ function removeEmptySeries(catalog) {
     serie.saisons = serie.saisons.filter(
       (saison) => saison.episodes.length > 0,
     );
-    return serie.saisons.length > 0;
+    return serie.saisons.length > 0 || serie.suggestion === true;
   });
 }
 function recomputeDuplicates(catalog) {

@@ -85,7 +85,8 @@ async function initToolsPage() {
       window.location.href = "https://tastedive.com";
     };
   }
-  // Déplacement des fichiers de la liste au clic sur le bouton "Déplacer"  const moveFilesButton = document.getElementById("moveFilesButton");
+  // Déplacement des fichiers de la liste au clic sur le bouton "Déplacer"  
+  const moveFilesButton = document.getElementById("moveFilesButton");
   if (moveFilesButton) {
     moveFilesButton.onclick = async () => {
       await moveDisplayedFilmFiles(moveFilesButton);
