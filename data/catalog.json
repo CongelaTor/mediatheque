@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "dateDernierScan": "2026-12-02T21:27:54.958Z",
+    "dateDernierScan": "2026-12-05T15:18:05.282Z",
     "collections": [
         {
             "collectionId": 645,
@@ -2624,6 +2624,75 @@
             "titreOriginal": "Vantage Point",
             "langueOriginale": "en",
             "fichierNormalise": "Angles d'attaque_2008_VF.avi"
+        },
+        {
+            "id": "anpanman_and_his",
+            "titre": "Anpanman and his",
+            "annee": null,
+            "langue": [
+                "TBD"
+            ],
+            "taille": 599882174,
+            "genre": [
+                "Science-Fiction"
+            ],
+            "image": null,
+            "fichier": "/Box_Films/Anime/Anpanman/1990_Anpanman and his Friends_TBD.mkv",
+            "nomFichier": "1990_Anpanman and his Friends_TBD.mkv",
+            "fichierOriginal": "1990_Anpanman and his Friends_TBD.mkv",
+            "imdbId": null,
+            "tmdbId": null,
+            "tmdbUrl": null,
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-04T19:53:50.730Z",
+            "technique": {
+                "largeur": 704,
+                "hauteur": 480,
+                "resolution": "704x480",
+                "ratioImage": 1.467,
+                "codecVideo": "h264",
+                "profilVideo": "High 10",
+                "pixelFormat": "yuv420p10le",
+                "bitsParComposante": 10,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": null,
+                "transfertCouleur": null,
+                "primairesCouleur": null,
+                "hdr": false,
+                "dureeFichier": 1915.414,
+                "bitrateGlobal": 2505493,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 2,
+                        "disposition": "stereo",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "jpn"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "ass",
+                        "langue": "eng",
+                        "titre": null
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 704,
+                    "hauteurUtile": 480,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "Anpanman and his_TBD.mkv",
+            "type": "Anime",
+            "studio": "Autres"
         },
         {
             "id": "ant_man_and_the_2018",
@@ -7541,6 +7610,105 @@
             "type": "Film",
             "studio": "Marvel",
             "fichierNormalise": "Catwoman_2004_VF.mkv"
+        },
+        {
+            "id": "cellular",
+            "titre": "Cellular",
+            "annee": null,
+            "langue": [
+                "VO",
+                "VF",
+                "VOSTFR"
+            ],
+            "taille": 3107550223,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/A7PU9yztCeZRwEwojS7TPa7sWBg.jpg",
+            "fichier": "/Box_Films/Action/Cellular_2004_VO_VF_VOSTFR.mkv",
+            "nomFichier": "Cellular_2004_VO_VF_VOSTFR.mkv",
+            "fichierOriginal": "Cellular_2004_VO_VF_VOSTFR.mkv",
+            "imdbId": null,
+            "tmdbId": 9759,
+            "tmdbUrl": "https://www.themoviedb.org/movie/9759",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-05T03:10:50.603Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 816,
+                "resolution": "1920x816",
+                "ratioImage": 2.353,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 5641.683,
+                "bitrateGlobal": 4406557,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "fre",
+                        "titre": "Français_Forced"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "fre",
+                        "titre": "Français_Complet"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 816,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "Cellular_VO.mkv",
+            "type": "Film",
+            "studio": null,
+            "titreTmdb": "Cellular",
+            "titreOriginal": "Cellular",
+            "langueOriginale": "en",
+            "anneeTmdb": "2004",
+            "dureeTmdb": 95,
+            "descriptionTmdb": "Kidnappée, menacée et séquestrée, Jessica n'aura miraculeusement réussi à passer qu'un unique coup de fil. A l'autre bout : Ryan, un jeune homme qui menait une vie plutôt cool jusqu'à cet étrange appel sur son portable. Il ne connaît pas Jessica mais une chose est sûre : s’il raccroche, elle est perdue. Lui qui n'a rien d'un super-héros va se lancer dans une incroyable course contre la montre pour sauver celle qui n'est qu'une voix. Il n’a aucune idée des épreuves qui l’attendent. Plus que jamais, cet appel est vraiment une question de vie ou de mort...",
+            "collectionId": null,
+            "collectionNom": null,
+            "collectionDescription": null,
+            "collectionImage": null,
+            "collectionTmdbUrl": null,
+            "languesSousTitres": [
+                "FR"
+            ]
         },
         {
             "id": "cendrillon_1_disney_n_16",
@@ -23087,6 +23255,131 @@
             "langueOriginale": "ru"
         },
         {
+            "id": "la_rancon",
+            "titre": "La Rançon",
+            "annee": null,
+            "langue": [
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
+            ],
+            "taille": 3356756190,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/37qtiOEs4peMFFHKvEuU5KJ2W4C.jpg",
+            "fichier": "/Box_Films/Action/La Rançon_1996_VO_VF_VOST_VOSTFR.mkv",
+            "nomFichier": "La Rançon_1996_VO_VF_VOST_VOSTFR.mkv",
+            "fichierOriginal": "La Rançon_1996_VO_VF_VOST_VOSTFR.mkv",
+            "imdbId": null,
+            "tmdbId": 3595,
+            "tmdbUrl": "https://www.themoviedb.org/movie/3595",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-05T06:07:30.325Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 1080,
+                "resolution": "1920x1080",
+                "ratioImage": 1.778,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": null,
+                "transfertCouleur": null,
+                "primairesCouleur": null,
+                "hdr": false,
+                "dureeFichier": 7288.055,
+                "bitrateGlobal": 3684666,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 384000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 384000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 384000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "fre",
+                        "titre": "forcé"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "fre",
+                        "titre": "complet"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "complet"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "eng",
+                        "titre": "complet"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "spa",
+                        "titre": "complet"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 1024,
+                    "x": 0,
+                    "y": 28
+                }
+            },
+            "fichierNormalise": "La Rançon_VO.mkv",
+            "type": "Film",
+            "studio": null,
+            "titreTmdb": "La Rançon",
+            "titreOriginal": "Ransom",
+            "langueOriginale": "en",
+            "anneeTmdb": "1996",
+            "dureeTmdb": 116,
+            "descriptionTmdb": "Tom Mullen est un puissant homme d'affaires dont chacune des opérations fait la Une des médias. Célèbre, riche, il est l'exemple parfait d'une vie réussie. Kate, sa séduisante femme et Sean, leur unique fils, complètent son bonheur. Mais ce tableau idyllique vole en éclats lorsque Sean est kidnappé. Après une tentative manquée du FBI pour récupérer l'enfant, Tom annonce publiquement, à la stupeur de tous, qu'il refuse de payer la rançon. Il décide alors de sauver son fils à SA manière...",
+            "collectionId": null,
+            "collectionNom": null,
+            "collectionDescription": null,
+            "collectionImage": null,
+            "collectionTmdbUrl": null,
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ]
+        },
+        {
             "id": "tmdb_330457",
             "titre": "La Reine des neiges II",
             "annee": 2019,
@@ -23287,6 +23580,114 @@
             "titreOriginal": "21",
             "langueOriginale": "en",
             "fichierNormalise": "Las Vegas 21_2008_TBD.avi"
+        },
+        {
+            "id": "le_flingueur",
+            "titre": "Le Flingueur",
+            "annee": null,
+            "langue": [
+                "VO",
+                "VF",
+                "VOSTFR"
+            ],
+            "taille": 3016934072,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/29vO9DWOOGo5V6bo6ZQEbnXPnDo.jpg",
+            "fichier": "/Box_Films/Action/Le Flingueur/2011_Le Flingueur_VO_VF_VOSTFR.mkv",
+            "nomFichier": "2011_Le Flingueur_VO_VF_VOSTFR.mkv",
+            "fichierOriginal": "2011_Le Flingueur_VO_VF_VOSTFR.mkv",
+            "imdbId": null,
+            "tmdbId": 27582,
+            "tmdbUrl": "https://www.themoviedb.org/movie/27582",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-05T02:37:38.754Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 800,
+                "resolution": "1920x800",
+                "ratioImage": 2.4,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 5553.799,
+                "bitrateGlobal": 4345759,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Forced : SRT"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Full : SRT"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 800,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "Le Flingueur_VO.mkv",
+            "type": "Film",
+            "studio": null,
+            "titreTmdb": "Le Flingueur",
+            "titreOriginal": "The Mechanic",
+            "langueOriginale": "en",
+            "anneeTmdb": "2011",
+            "dureeTmdb": 92,
+            "descriptionTmdb": "Un tueur à gages sur le déclin se lie d'amitié avec un jeune homme voulant devenir tueur professionnel. Il se pourrait bien qu'il ait trouvé son successeur…",
+            "collectionId": 280504,
+            "collectionNom": "Le Flingueur - Saga",
+            "collectionDescription": "Une série de films centrée sur le personnage d'Arthur Bishop, le 'Flingueur', un assassin d'élite doté du talent unique d'éliminer ses cibles proprement, faisant passer ses actes pour des accidents, des suicides ou des crimes insignifiants. Ce travail requiert du perfectionnisme, et Bishop est sans conteste le meilleur dans sa partie...",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/gMVrr6XqXspziMPwlY8LoMvnmaZ.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/280504",
+            "languesSousTitres": [
+                "FR"
+            ]
         },
         {
             "id": "tmdb_127380",
@@ -33191,75 +33592,6 @@
             "fichierNormalise": "Secret défense_1998_VF.avi"
         },
         {
-            "id": "seul_sur_mars",
-            "titre": "Seul sur Mars",
-            "annee": null,
-            "langue": [
-                "VF"
-            ],
-            "taille": 2012040323,
-            "genre": [
-                "Science-Fiction"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/51CqiKVStZ2YPx64iPs3LDDiQnt.jpg",
-            "fichier": "/Box_Films/Science-Fiction/Seul sur Mars_2015_VF.mkv",
-            "nomFichier": "Seul sur Mars_2015_VF.mkv",
-            "imdbId": null,
-            "tmdbId": 286217,
-            "tmdbUrl": "https://www.themoviedb.org/movie/286217",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": "2015-12-25T21:02:11.258Z",
-            "titreTmdb": "Seul sur Mars",
-            "anneeTmdb": "2015",
-            "dureeTmdb": 144,
-            "descriptionTmdb": "Au cours d’une mission spatiale habitée sur Mars, et à la suite d’un violent orage, l’astronaute Mark Watney est laissé pour mort et abandonné sur place par son équipage. Mais Watney a survécu et se retrouve seul sur cette planète hostile. Avec de maigres provisions, il ne doit compter que sur son ingéniosité, son bon sens et son intelligence pour survivre et trouver un moyen d’alerter la Terre qu’il est encore vivant. À des millions de kilomètres de là, la NASA et une équipe de scientifiques internationaux travaillent sans relâche pour ramener « le Martien » sur terre, pendant que, en parallèle, ses coéquipiers tentent secrètement d’organiser une audacieuse voire impossible mission de sauvetage.",
-            "collectionId": null,
-            "collectionNom": null,
-            "collectionDescription": null,
-            "collectionImage": null,
-            "collectionTmdbUrl": null,
-            "type": "Film",
-            "studio": null,
-            "technique": {
-                "largeur": 720,
-                "hauteur": 360,
-                "resolution": "720x360",
-                "ratioImage": 2,
-                "codecVideo": "h264",
-                "profilVideo": "Main",
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": 8,
-                "bitrateVideo": null,
-                "framerate": 23.976,
-                "espaceCouleur": "smpte170m",
-                "transfertCouleur": "bt709",
-                "primairesCouleur": "smpte170m",
-                "hdr": false,
-                "dureeFichier": 8493.765,
-                "bitrateGlobal": 1895075,
-                "formatConteneur": "matroska,webm",
-                "audio": [
-                    {
-                        "codec": "ac3",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": 192000,
-                        "frequence": 48000,
-                        "langue": "fre"
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "The Martian",
-            "langueOriginale": "en",
-            "fichierNormalise": "Seul sur Mars_2015_VF.mkv",
-            "fichierOriginal": "Seul sur Mars_2015_VF.mkv"
-        },
-        {
             "id": "sexy_dance_2",
             "titre": "Sexy Dance 2",
             "annee": null,
@@ -36745,6 +37077,107 @@
                 "EN"
             ],
             "fichierNormalise": "2014_Taken 3_VO.mkv"
+        },
+        {
+            "id": "takers",
+            "titre": "Takers",
+            "annee": null,
+            "langue": [
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
+            ],
+            "taille": 1979315063,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/3a69Ezv9yFtuTJkuIbzkCFiWps.jpg",
+            "fichier": "/Box_Films/Action/Takers_2010_VO_VF_VOST_VOSTFR.mkv",
+            "nomFichier": "Takers_2010_VO_VF_VOST_VOSTFR.mkv",
+            "fichierOriginal": "Takers_2010_VO_VF_VOST_VOSTFR.mkv",
+            "imdbId": null,
+            "tmdbId": 22907,
+            "tmdbUrl": "https://www.themoviedb.org/movie/22907",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-05T02:05:45.719Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 800,
+                "resolution": "1920x800",
+                "ratioImage": 2.4,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 6425.419,
+                "bitrateGlobal": 2464356,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "aac",
+                        "profil": "LC",
+                        "canaux": 6,
+                        "disposition": "5.1",
+                        "bitrate": null,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "aac",
+                        "profil": "LC",
+                        "canaux": 6,
+                        "disposition": "5.1",
+                        "bitrate": null,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": null
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": null
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 800,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "Takers_VO.mkv",
+            "type": "Film",
+            "studio": null,
+            "titreTmdb": "Takers",
+            "titreOriginal": "Takers",
+            "langueOriginale": "en",
+            "anneeTmdb": "2010",
+            "dureeTmdb": 105,
+            "descriptionTmdb": "Amis de longue date, Gordon Jennings, John Rahway, A.J. et les frères Attica vivent dans le luxe. Voitures de sport, costumes chic et femmes superbes : l’argent coule à flots. Leur secret ? Des braquages de banque ultra sophistiqués. Un seul par an, d’une extraordinaire audace et réglé dans les moindres détails. Mais leur dernier exploit a précipité l’inspecteur Jack Welles à leurs trousses. Flic de la vieille école, il a tout sacrifié à son job – femme, enfant et vie privée – et il s’est juré de les coincer avant leur prochain coup.",
+            "collectionId": null,
+            "collectionNom": null,
+            "collectionDescription": null,
+            "collectionImage": null,
+            "collectionTmdbUrl": null,
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ]
         },
         {
             "id": "taxi_1_by_naceraz",
@@ -41707,6 +42140,116 @@
             "fichierNormalise": "Alerte rouge_2022_VF.mkv"
         },
         {
+            "id": "u_s_marshals",
+            "titre": "U S Marshals",
+            "annee": null,
+            "langue": [
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
+            ],
+            "taille": 4033439824,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/iEueu9LkwgIzchGPrCjtkrZcYws.jpg",
+            "fichier": "/Box_Films/Action/U.S. Marshals/1998_U.S. Marshals_VO_VF_VOST_VOSTFR.mkv",
+            "nomFichier": "1998_U.S. Marshals_VO_VF_VOST_VOSTFR.mkv",
+            "fichierOriginal": "1998_U.S. Marshals_VO_VF_VOST_VOSTFR.mkv",
+            "imdbId": null,
+            "tmdbId": 11808,
+            "tmdbUrl": "https://www.themoviedb.org/movie/11808",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-05T09:36:35.302Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 1080,
+                "resolution": "1920x1080",
+                "ratioImage": 1.778,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 7867.904,
+                "bitrateGlobal": 4101158,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 2,
+                        "disposition": "stereo",
+                        "bitrate": 192000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Full : SRT"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "eng",
+                        "titre": "ENG Full : PGS"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 1072,
+                    "x": 0,
+                    "y": 4
+                }
+            },
+            "fichierNormalise": "U S Marshals_VO.mkv",
+            "type": "Film",
+            "studio": null,
+            "titreTmdb": "U.S. Marshals",
+            "titreOriginal": "U.S. Marshals",
+            "langueOriginale": "en",
+            "anneeTmdb": "1998",
+            "dureeTmdb": 131,
+            "descriptionTmdb": "C'est par hasard, à la suite d'un banal accident de la circulation, que la police de Chicago retrouve la piste de Mark Roberts, recherché pour un double meurtre. Le prévenu est placé sous la garde de l'US Marshal Samuel Gerard pour être extradé par avion sur New York avec une vingtaine de prisonniers. Au cours du vol, un détenu s'empare d'une arme et tire sur Robert. Il rate son objectif et pulvérise un hublot. C'est le crash. L'appareil termine sa course dans l'Ohio. Une fois l'épave évacuée, le marshal découvre que Roberts a disparu...",
+            "collectionId": 721111,
+            "collectionNom": "U.S. Marshals - Saga",
+            "collectionDescription": "Tommy Lee Jones est l' U.S. Marshal Samuel Gerard",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/i5ishhwH7gBmF0XZmiSC04tH84p.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/721111",
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ]
+        },
+        {
             "id": "un_monstre_a_paris_2011",
             "titre": "Un monstre a Paris",
             "annee": 2011,
@@ -43150,15 +43693,16 @@
             "titre": "White Snake 1",
             "annee": 2019,
             "langue": [
-                "VO"
+                "VO",
+                "VOST"
             ],
             "taille": 1892596882,
             "genre": [
                 "Action"
             ],
             "image": "https://image.tmdb.org/t/p/w342/5c3bdubkmO9qi1BpudstbIccpXv.jpg",
-            "fichier": "/Box_Films/Anime/White Snake/2019_White Snake_TBD.mp4",
-            "nomFichier": "2019_White Snake_TBD.mp4",
+            "fichier": "/Box_Films/Anime/White Snake/2019_White Snake_VO_VOST.mp4",
+            "nomFichier": "2019_White Snake_VO_VOST.mp4",
             "fichierOriginal": "White.Snake.2019.1080p.BluRay.x264.AAC5.1-.mp4",
             "imdbId": null,
             "tmdbId": 573699,
@@ -43219,6 +43763,9 @@
             "type": "Anime",
             "studio": "Autres",
             "languesAudio": [
+                "EN"
+            ],
+            "languesSousTitres": [
                 "EN"
             ]
         },
@@ -65107,12 +65654,12 @@
     "stockage": [
         {
             "lecteur": "Y",
-            "espaceLibre": 170271354880,
+            "espaceLibre": 134964940800,
             "capaciteTotale": 2000396742656
         },
         {
             "lecteur": "Z",
-            "espaceLibre": 164154937344,
+            "espaceLibre": 164154605568,
             "capaciteTotale": 1000169533440
         }
     ]
