@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "dateDernierScan": "2026-12-05T15:18:05.282Z",
+    "dateDernierScan": "2026-12-08T13:22:44.842Z",
     "collections": [
         {
             "collectionId": 645,
@@ -78,6 +78,13 @@
             "collectionImage": "/z0NsZNauyNM1ZKj3FCfJvZoSwSA.jpg",
             "collectionDescription": "Collection de films sur le capitaine Harlock",
             "collectionFilmCount": 2
+        },
+        {
+            "collectionId": 115776,
+            "collectionNom": "Robert Langdon - Saga",
+            "collectionImage": "/mwN4Tedm18d0KbTdzQwl29B7lfE.jpg",
+            "collectionDescription": "La saga Robert Langdon est une série de films à suspense américains réalisés par Ron Howard. Les films se concentrent sur le professeur éponyme, personnage fictif apparaissant dans une série de romans de l'auteur Dan Brown.  Le premier film de la série a été The Da Vinci Code (2006), suivi par Angels & Demons (2009) et Inferno (2016). La série a rapporté près de 1,5 milliard de dollars à l'échelle mondiale.",
+            "collectionFilmCount": 3
         },
         {
             "collectionId": 422834,
@@ -458,6 +465,20 @@
             "collectionFilmCount": 2
         },
         {
+            "collectionId": 280504,
+            "collectionNom": "Le Flingueur - Saga",
+            "collectionImage": "/gMVrr6XqXspziMPwlY8LoMvnmaZ.jpg",
+            "collectionDescription": "Une série de films centrée sur le personnage d'Arthur Bishop, le 'Flingueur', un assassin d'élite doté du talent unique d'éliminer ses cibles proprement, faisant passer ses actes pour des accidents, des suicides ou des crimes insignifiants. Ce travail requiert du perfectionnisme, et Bishop est sans conteste le meilleur dans sa partie...",
+            "collectionFilmCount": 2
+        },
+        {
+            "collectionId": 721111,
+            "collectionNom": "U.S. Marshals - Saga",
+            "collectionImage": "/i5ishhwH7gBmF0XZmiSC04tH84p.jpg",
+            "collectionDescription": "Tommy Lee Jones est l' U.S. Marshal Samuel Gerard",
+            "collectionFilmCount": 2
+        },
+        {
             "collectionId": 137697,
             "collectionNom": "Le Monde de Nemo - Saga",
             "collectionImage": "/qyYi7IWDiBP4HCogDEZiL24JlTs.jpg",
@@ -477,13 +498,6 @@
             "collectionImage": "/8hRJlzbK0KYPCEmIPvQoKctIAwc.jpg",
             "collectionDescription": "Suivez les exploits de Frank Martin, un coursier freelance professionnel qui livre des colis sans poser de questions.",
             "collectionFilmCount": 3
-        },
-        {
-            "collectionId": 1231053,
-            "collectionNom": "Les Bad Guys - Saga",
-            "collectionImage": "/OADNVTiVWT9lcuOSapQ9KlTX1D.jpg",
-            "collectionDescription": "Collection de films d'animation des Bad Guys",
-            "collectionFilmCount": 2
         },
         {
             "collectionId": 107471,
@@ -565,7 +579,7 @@
         {
             "collectionId": 87359,
             "collectionNom": "Mission : Impossible - Saga",
-            "collectionImage": "/5nUgyjBem5QctwzQoDyJ3kuE7xh.jpg",
+            "collectionImage": "/x4zXy0pDYHAyVqEwoGYuikfthpg.jpg",
             "collectionDescription": "Les aventures de l'agent secret Ethan Hunt pour le compte de l'unité IMF (Impossible Missions Force).",
             "collectionFilmCount": 8
         },
@@ -600,7 +614,7 @@
         {
             "collectionId": 1268789,
             "collectionNom": "Raiponce - Saga",
-            "collectionImage": "/wzeJHAFlJHmHWiYm4zQBtQcgA02.jpg",
+            "collectionImage": "/Akob4bO6ddWD01PGhcSkgfO4lGz.jpg",
             "collectionDescription": "\"Raiponce\" est une collection de films Disney captivante, remplie de personnages charmants, d'une animation magnifique et de chansons mémorables. Elle suit le voyage aventureux de Raiponce, une princesse pleine de vie aux cheveux magiques, et de son improbable compagnon, Flynn Rider.",
             "collectionFilmCount": 2
         },
@@ -693,6 +707,20 @@
             "collectionNom": "The Amazing Spider-Man - Saga",
             "collectionImage": "/60aoW1EVSXLACkHn0lqeKlW6LhS.jpg",
             "collectionDescription": "Série de films de super-héros basée sur le personnage de Marvel Comics Spider-Man. Il s'agit d'un redémarrage de la franchise de films Spider-Man. La première trilogie a eu lieu de 2002 à 2007.",
+            "collectionFilmCount": 2
+        },
+        {
+            "collectionId": 1231053,
+            "collectionNom": "Les Bad Guys - Saga",
+            "collectionImage": "/OADNVTiVWT9lcuOSapQ9KlTX1D.jpg",
+            "collectionDescription": "Collection de films d'animation des Bad Guys",
+            "collectionFilmCount": 2
+        },
+        {
+            "collectionId": 332357,
+            "collectionNom": "Shérif, fais-moi peur - Saga",
+            "collectionImage": "/gDCbgmFIncy94oeS1ucUStLhmDy.jpg",
+            "collectionDescription": "",
             "collectionFilmCount": 2
         },
         {
@@ -2558,6 +2586,36 @@
             "fichierNormalise": "Angel Eyes_2001_VO.avi"
         },
         {
+            "id": "tmdb_13448",
+            "titre": "Anges et Démons",
+            "annee": 2009,
+            "langue": [
+                "TBD"
+            ],
+            "taille": 0,
+            "genre": [
+                "Policier"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/yNrMIGy1eG0cjd2WSrHz2OcUWEy.jpg",
+            "fichier": null,
+            "nomFichier": null,
+            "tmdbId": 13448,
+            "tmdbUrl": "https://www.themoviedb.org/movie/13448",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": null,
+            "titreTmdb": "Anges et Démons",
+            "titreOriginal": "Angels & Demons",
+            "anneeTmdb": 2009,
+            "descriptionTmdb": "Une antique confrérie secrète parmi les plus puissantes de l'Histoire, les \"Illuminati\", qui s'était jurée autrefois d'anéantir l'Église catholique, est de retour. Cette fois, elle est sur le point de parvenir à son but : Robert Langdon, expert en religions d'Harvard, en a la certitude. Langdon a peu de temps pour comprendre ce qui se trame contre le Vatican et déjouer ces nouveaux crimes. Une course contre la montre et contre les tueurs qui démarre tel un jeu de piste : des églises romaines aux cryptes enfouies, des catacombes les plus profondes aux majestueuses cathédrales... Pour l'aider à comprendre toutes ces énigmes, Langdon va rencontrer Vittoria Vetra, une scientifique aussi belle que mystérieuse. Cette fois, il sait à qui il se confronte. Cette enquête diabolique est un piège, chaque secret est une clé, chaque révélation un danger...",
+            "collectionId": 115776,
+            "collectionNom": "Robert Langdon - Saga",
+            "type": "Film",
+            "studio": null,
+            "ignoreInCollection": false
+        },
+        {
             "id": "angles_d_attaque",
             "titre": "Angles d'attaque",
             "annee": null,
@@ -2901,7 +2959,8 @@
             "languesAudio": [
                 "EN",
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "antitrust",
@@ -3218,6 +3277,121 @@
                 "FR"
             ],
             "fichierNormalise": "Arsène Lupin_2004_VF.avi"
+        },
+        {
+            "id": "assault_on_precinct_13_5_1_2005",
+            "titre": "Assault on Precinct 13 5 1",
+            "annee": 2005,
+            "langue": [
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
+            ],
+            "taille": 3579600972,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/dAtNtaUuIsK21jQODaE4aQQZBfe.jpg",
+            "fichier": "/Box_Films/Action/Assaut sur le Central 13_2005_VO_VF_VOST_VOSTFR.mkv",
+            "nomFichier": "Assaut sur le Central 13_2005_VO_VF_VOST_VOSTFR.mkv",
+            "fichierOriginal": "Assault.on.Precinct.13.2005.REPACK.MULTi.VF2.1080p.HDLight.AC3.5.1.H264-LiHDL.mkv",
+            "imdbId": null,
+            "tmdbId": 8978,
+            "tmdbUrl": "https://www.themoviedb.org/movie/8978",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-07T01:01:26.824Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 800,
+                "resolution": "1920x800",
+                "ratioImage": 2.4,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 6529.523,
+                "bitrateGlobal": 4385742,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Forced : SRT"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Full : SRT"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "eng",
+                        "titre": "ENG SDH : PGS"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 800,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "Assault on Precinct 13 5 1_2005_VO_VF.mkv",
+            "titreTmdb": "Assaut sur le Central 13",
+            "titreOriginal": "Assault on Precinct 13",
+            "langueOriginale": "en",
+            "anneeTmdb": "2005",
+            "dureeTmdb": 110,
+            "descriptionTmdb": "Une nuit de réveillon, l'un des membres les plus dangereux de la mafia, Marion Bishop, est temporairement incarcéré dans un bâtiment gardé par une équipe de police placée sous le commandement du sergent Jake Roenick. Alors que le monde entier fait la fête, flics et malfrats vont devoir s'unir pour avoir une chance de survivre à l'assaut mortel venu du dehors. Face aux moyens démesurés des attaquants, un seul objectif : tenir jusqu'à l'aube…",
+            "collectionId": null,
+            "collectionNom": null,
+            "collectionDescription": null,
+            "collectionImage": null,
+            "collectionTmdbUrl": null,
+            "type": "Film",
+            "studio": null,
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ]
         },
         {
             "id": "asterix_aux_jeux_olympiques",
@@ -4012,7 +4186,8 @@
             "languesSousTitres": [
                 "EN",
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "avatar_the_way_of_water_2022",
@@ -4092,7 +4267,8 @@
             "collectionImage": "https://image.tmdb.org/t/p/w500/uO2yU3QiGHvVp0L5e5IatTVRkYk.jpg",
             "collectionTmdbUrl": "https://www.themoviedb.org/collection/87096",
             "type": "Film",
-            "studio": null
+            "studio": null,
+            "ignoreInCollection": false
         },
         {
             "id": "tmdb_1003596",
@@ -4105,7 +4281,7 @@
             "genre": [
                 "Science-Fiction"
             ],
-            "image": "https://image.tmdb.org/t/p/w342/cCUxE6EJ9zi1YfdsxU8rWLgqQnN.jpg",
+            "image": "https://image.tmdb.org/t/p/w342/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg",
             "fichier": null,
             "nomFichier": null,
             "tmdbId": 1003596,
@@ -4400,7 +4576,8 @@
                 "FR"
             ],
             "type": "Film",
-            "studio": "Marvel"
+            "studio": "Marvel",
+            "ignoreInCollection": false
         },
         {
             "id": "tmdb_1003598",
@@ -7178,7 +7355,8 @@
             "languesSousTitres": [
                 "EN",
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "cars",
@@ -10090,6 +10268,90 @@
             "fichierNormalise": "Déjà vu_2006_VO_VF.mp4"
         },
         {
+            "id": "despicable_me_2_7_1_h_265_edge2020_2013",
+            "titre": "Despicable Me 2 7 1 H 265 EDGE2020",
+            "annee": 2013,
+            "langue": [
+                "VO",
+                "VOST"
+            ],
+            "taille": 2714227624,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/PCd21fTyaJN9ge1MpYUfF5Zcmb.jpg",
+            "fichier": "/Box_Films/Animation/Moi, moche et méchant/2013_Moi, moche et méchant 2_VO_VOST.mkv",
+            "nomFichier": "2013_Moi, moche et méchant 2_VO_VOST.mkv",
+            "fichierOriginal": "Despicable.Me.2.2013.1080p.BluRay.DDP.7.1.H.265-EDGE2020.mkv",
+            "imdbId": null,
+            "tmdbId": 93456,
+            "tmdbUrl": "https://www.themoviedb.org/movie/93456",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-08T04:44:54.082Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 1032,
+                "resolution": "1920x1032",
+                "ratioImage": 1.86,
+                "codecVideo": "hevc",
+                "profilVideo": "Main 10",
+                "pixelFormat": "yuv420p10le",
+                "bitsParComposante": null,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": null,
+                "transfertCouleur": null,
+                "primairesCouleur": null,
+                "hdr": false,
+                "dureeFichier": 5878.752,
+                "bitrateGlobal": 3693610,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "eac3",
+                        "profil": null,
+                        "canaux": 8,
+                        "disposition": "7.1",
+                        "bitrate": 1024000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "eng",
+                        "titre": "SHD"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 1024,
+                    "x": 0,
+                    "y": 4
+                }
+            },
+            "fichierNormalise": "Despicable Me 2 7 1 H 265 EDGE2020_2013_TBD.mkv",
+            "titreTmdb": "Moi, moche et méchant 2",
+            "titreOriginal": "Despicable Me 2",
+            "langueOriginale": "en",
+            "anneeTmdb": "2013",
+            "dureeTmdb": 98,
+            "descriptionTmdb": "Ayant abandonné la super‐criminalité et mis de côté ses activités funestes pour se consacrer à la paternité et élever Margo, Édith et Agnès, Gru, et avec lui, le Professeur Néfario et les Minions, doivent se trouver de nouvelles occupations. Alors qu’il commence à peine à s’adapter à sa nouvelle vie tranquille de père de famille, une organisation ultrasecrète, menant une lutte acharnée contre le Mal à l’échelle planétaire, vient frapper à sa porte. Soudain, c’est à Gru, et à sa nouvelle coéquipière Lucy, que revient la responsabilité de résoudre une série de méfaits spectaculaires. Après tout, qui mieux que l’ex plus méchant de tous les temps, pourrait attraper celui qui rivalise pour lui voler la place qu’il occupait encore récemment…",
+            "collectionId": 86066,
+            "collectionNom": "Moi, moche et méchant - Saga",
+            "collectionDescription": "Les aventures de Gru et des mignons.",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/wOBgRb2Fa0axJVsW7tQC3oNRLrf.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/86066",
+            "type": "Animation",
+            "studio": null,
+            "languesSousTitres": [
+                "EN"
+            ]
+        },
+        {
             "id": "despicable_me_3_2017",
             "titre": "Despicable Me 3",
             "annee": 2017,
@@ -10262,7 +10524,8 @@
             "languesSousTitres": [
                 "EN",
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "despicable_me_5_1_2010",
@@ -10377,7 +10640,8 @@
             "languesSousTitres": [
                 "EN",
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "detention_secrete",
@@ -11422,7 +11686,7 @@
             "genre": [
                 "Science-Fiction"
             ],
-            "image": "https://image.tmdb.org/t/p/w342/jry5ldPQuhomSzjP0XsZChq93ma.jpg",
+            "image": "https://image.tmdb.org/t/p/w342/kyuNh1Lw22GTZ9YG8q5ZeKzXKse.jpg",
             "fichier": null,
             "nomFichier": null,
             "tmdbId": 1170608,
@@ -13650,6 +13914,220 @@
                 "EN"
             ],
             "fichierNormalise": "2023_Fast & Furious X_VO_VOST_VOSTFR.mkv"
+        },
+        {
+            "id": "faster_2010",
+            "titre": "Faster",
+            "annee": 2010,
+            "langue": [
+                "VF"
+            ],
+            "taille": 972247345,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/q7WRFnSes7IzAQZpSDNgVzeINF7.jpg",
+            "fichier": "/Box_Films/Action/Faster_2010_VF.mkv",
+            "nomFichier": "Faster_2010_VF.mkv",
+            "fichierOriginal": "Faster 2010 VFF DVDRIP.mkv",
+            "imdbId": null,
+            "tmdbId": 41283,
+            "tmdbUrl": "https://www.themoviedb.org/movie/41283",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-05T19:40:22.276Z",
+            "technique": {
+                "largeur": 720,
+                "hauteur": 300,
+                "resolution": "720x300",
+                "ratioImage": 2.4,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": null,
+                "transfertCouleur": null,
+                "primairesCouleur": null,
+                "hdr": false,
+                "dureeFichier": 5877.897,
+                "bitrateGlobal": 1323258,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "aac",
+                        "profil": "LC",
+                        "canaux": 2,
+                        "disposition": "stereo",
+                        "bitrate": null,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "English"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "Francais"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 720,
+                    "hauteurUtile": 288,
+                    "x": 0,
+                    "y": 6
+                }
+            },
+            "fichierNormalise": "Faster_2010_TBD.mkv",
+            "titreTmdb": "Faster",
+            "titreOriginal": "Faster",
+            "langueOriginale": "en",
+            "anneeTmdb": "2010",
+            "dureeTmdb": 98,
+            "descriptionTmdb": "A sa sortie de prison, le Conducteur n’a qu’une idée en tête : venger le meurtre de son frère, tué au cours du braquage qui a mal tourné et l’a lui-même envoyé derrière les barreaux pour dix ans. Redevenu un homme libre, il peut enfin se consacrer aux missions dont il a fait la liste précise…Mais le chasseur est aussi une proie et deux hommes sont sur ses talons : un flic vétéran à quelques jours de la retraite, et un jeune tueur à gages égocentrique qui voit en lui un adversaire à sa mesure. Alors que le Conducteur risque sa vie à chaque seconde, le mystère entourant le meurtre de son frère s’épaissit encore suite à la découverte de nouveaux indices qui sèment le trouble. Tout porte à croire que la liste du Conducteur n’est pas complète…",
+            "collectionId": null,
+            "collectionNom": null,
+            "collectionDescription": null,
+            "collectionImage": null,
+            "collectionTmdbUrl": null,
+            "type": "Film",
+            "studio": null,
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ]
+        },
+        {
+            "id": "firewall_2006",
+            "titre": "Firewall",
+            "annee": 2006,
+            "langue": [
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
+            ],
+            "taille": 4073820453,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/qIMsVvDyByAwbFGKDnqFrS1ntpG.jpg",
+            "fichier": "/Box_Films/Action/Firewall_2006_VO_VF_VOST_VOSTFR.mkv",
+            "nomFichier": "Firewall_2006_VO_VF_VOST_VOSTFR.mkv",
+            "fichierOriginal": "Firewall 2006 MULTi VF2 BluRay x264-PopHD.mkv",
+            "imdbId": null,
+            "tmdbId": 9754,
+            "tmdbUrl": "https://www.themoviedb.org/movie/9754",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-08T01:14:47.109Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 800,
+                "resolution": "1920x800",
+                "ratioImage": 2.4,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 6292.096,
+                "bitrateGlobal": 5179603,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "French (Forced)"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "French (Forced) (Colored)"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "French"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "English"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "English (SDH)"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 784,
+                    "x": 0,
+                    "y": 8
+                }
+            },
+            "fichierNormalise": "Firewall_2006_VO_VF.mkv",
+            "titreTmdb": "Firewall",
+            "titreOriginal": "Firewall",
+            "langueOriginale": "en",
+            "anneeTmdb": "2006",
+            "dureeTmdb": 105,
+            "descriptionTmdb": "Jack Stanfield est l'un des meilleurs experts en sécurité informatique des États-Unis. Cadre supérieur d'une grande banque de Seattle, il a mis au point un pare-feu ultra sophistiqué, qu'aucun hacker n'a jamais réussi à pénétrer. Depuis plusieurs mois, sa famille est espionnée à son insu par un chef de bande aussi ingénieux que déterminé. L'homme qui se fait appeler Bill Cox connaît tout de Jack, sa femme Beth et leurs deux enfants. Et il est maintenant prêt à récolter le fruit de son labeur.A la tête de six hommes armés, le gangster force la porte des Stanfield et prend en otages Beth et les enfants. Pour sauver sa famille d'une mort certaine, Jack va devoir neutraliser son propre firewall, détourner 100 millions de dollars et les virer avant 24 heures sur le compte off-shore de Cox...",
+            "collectionId": null,
+            "collectionNom": null,
+            "collectionDescription": null,
+            "collectionImage": null,
+            "collectionTmdbUrl": null,
+            "type": "Film",
+            "studio": null,
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ]
         },
         {
             "id": "flash_danse",
@@ -18461,6 +18939,36 @@
             "fichierNormalise": "2004_Les Indestructibles_TBD.avi"
         },
         {
+            "id": "tmdb_207932",
+            "titre": "Inferno",
+            "annee": 2016,
+            "langue": [
+                "TBD"
+            ],
+            "taille": 0,
+            "genre": [
+                "Policier"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/bCqD2c1nJJY6q65VGBfMItgVvGx.jpg",
+            "fichier": null,
+            "nomFichier": null,
+            "tmdbId": 207932,
+            "tmdbUrl": "https://www.themoviedb.org/movie/207932",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": null,
+            "titreTmdb": "Inferno",
+            "titreOriginal": "Inferno",
+            "anneeTmdb": 2016,
+            "descriptionTmdb": "Robert Langdon se réveille dans un hôpital italien, frappé d’amnésie, et va devoir collaborer avec le docteur Sienna Brooks pour retrouver la mémoire. Tous deux vont sillonner l’Europe dans une course contre la montre pour déjouer un complot à l’échelle mondiale et empêcher le déchaînement de l’Enfer…",
+            "collectionId": 115776,
+            "collectionNom": "Robert Langdon - Saga",
+            "type": "Film",
+            "studio": null,
+            "ignoreInCollection": false
+        },
+        {
             "id": "insaisissables",
             "titre": "Insaisissables",
             "annee": null,
@@ -21578,7 +22086,8 @@
             "languesSousTitres": [
                 "EN",
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "kung_fu_panda_2_2011",
@@ -21688,7 +22197,8 @@
             "languesSousTitres": [
                 "EN",
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "kung_fu_panda_3_rav1ne_2016",
@@ -21809,7 +22319,8 @@
             "languesAudio": [
                 "EN",
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "kung_fu_panda_4_2024",
@@ -21910,7 +22421,8 @@
             "languesSousTitres": [
                 "EN",
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "kung_fu_panda_les_secrets_des_cinq_cyclones",
@@ -22100,7 +22612,7 @@
             "genre": [
                 "Aventure"
             ],
-            "image": "https://image.tmdb.org/t/p/w342/h7Td6puRt0hMmsoaGbXuyKURV2n.jpg",
+            "image": "https://image.tmdb.org/t/p/w342/dGnt1FWXiTQLP7slc70e153Wr8M.jpg",
             "fichier": null,
             "nomFichier": null,
             "tmdbId": 1384758,
@@ -23687,7 +24199,38 @@
             "collectionTmdbUrl": "https://www.themoviedb.org/collection/280504",
             "languesSousTitres": [
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
+        },
+        {
+            "id": "tmdb_5503",
+            "titre": "Le Fugitif",
+            "annee": 1993,
+            "langue": [
+                "TBD"
+            ],
+            "taille": 0,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/uVGTJKNIHi08Eclu96OvpiOGuQf.jpg",
+            "fichier": null,
+            "nomFichier": null,
+            "tmdbId": 5503,
+            "tmdbUrl": "https://www.themoviedb.org/movie/5503",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": null,
+            "titreTmdb": "Le Fugitif",
+            "titreOriginal": "The Fugitive",
+            "anneeTmdb": 1993,
+            "descriptionTmdb": "Mars 1992, Chicago. Richard Kimble est un chirurgien vasculaire renommé. Au sortir d'une intervention chirurgicale, le praticien rentre chez lui et découvre avec stupeur le cadavre de son épouse, Helen, qui vient d'être assassinée à leur domicile. Accusé du meurtre par la police de Chicago. Les policiers, doutant de la véracité de son témoignage, l'inculpent pour homicide, avec pour mobile le fait que Kimble est le seul héritier de la fortune de sa femme. Le tribunal le condamne à la peine capitale. Lors de son transfert vers le lieu de son incarcération, le bus pénitentiaire est la cible d'une tentative d'évasion de la part de certains prisonniers. Réussissant à s'échapper du bus, Kimble en profite pour disparaître dans la nature. Les fugitifs sont pris en chasse par l'ensemble des forces de police de l'État et plus spécialement par l'équipe d'enquêteurs de l'unité des marshals des États-Unis de Chicago, dirigée par le marshal Samuel Gerard.",
+            "collectionId": 721111,
+            "collectionNom": "U.S. Marshals - Saga",
+            "type": "Film",
+            "studio": null,
+            "ignoreInCollection": false
         },
         {
             "id": "tmdb_127380",
@@ -23878,7 +24421,8 @@
             "studio": null,
             "languesSousTitres": [
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "tmdb_13387",
@@ -25266,7 +25810,8 @@
             "studio": null,
             "languesSousTitres": [
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "tmdb_1528550",
@@ -26596,7 +27141,8 @@
             "languesSousTitres": [
                 "EN",
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "matrix_revolutions_2003",
@@ -26878,6 +27424,132 @@
             "titreOriginal": "Get Smart",
             "langueOriginale": "en",
             "fichierNormalise": "Max la Menace_2008_VF.avi"
+        },
+        {
+            "id": "mechanic_resurrection_2016",
+            "titre": "Mechanic Resurrection ( )",
+            "annee": 2016,
+            "langue": [
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
+            ],
+            "taille": 2956395869,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/k3cQlOg4d6k389wdPFEEbsQPSBa.jpg",
+            "fichier": "/Box_Films/Action/Le Flingueur/2016_Mechanic Résurrection_VO_VF_VOST_VOSTFR.mkv",
+            "nomFichier": "2016_Mechanic Résurrection_VO_VF_VOST_VOSTFR.mkv",
+            "fichierOriginal": "Mechanic Resurrection (2016).MULTI(TrueFrench).AC3 BluRay 1080p x264-T911.mkv",
+            "imdbId": null,
+            "tmdbId": 278924,
+            "tmdbUrl": "https://www.themoviedb.org/movie/278924",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-07T03:13:33.713Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 804,
+                "resolution": "1920x804",
+                "ratioImage": 2.388,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 5946.72,
+                "bitrateGlobal": 3977178,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Forced Colored"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Forced"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Full"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "ENG Full"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "ENG SDH"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 800,
+                    "x": 0,
+                    "y": 2
+                }
+            },
+            "fichierNormalise": "Mechanic Resurrection ( )_2016_VF.mkv",
+            "titreTmdb": "Mechanic : Résurrection",
+            "titreOriginal": "Mechanic: Resurrection",
+            "langueOriginale": "en",
+            "anneeTmdb": "2016",
+            "dureeTmdb": 99,
+            "descriptionTmdb": "Arthur Bishop pensait qu’il avait mis son passé de tueur à gages derrière lui. Il coule maintenant des jours heureux avec sa compagne dans l’anonymat. Mais quand son plus redoutable ennemi enlève sa femme, il est obligé de parcourir le monde pour remplir 3 assassinats impossibles. Et comme toujours, il doit faire en sorte que ses exécutions ressemblent à des accidents. Une course contre la montre sans relâche s’engage.",
+            "collectionId": 280504,
+            "collectionNom": "Le Flingueur - Saga",
+            "collectionDescription": "Une série de films centrée sur le personnage d'Arthur Bishop, le 'Flingueur', un assassin d'élite doté du talent unique d'éliminer ses cibles proprement, faisant passer ses actes pour des accidents, des suicides ou des crimes insignifiants. Ce travail requiert du perfectionnisme, et Bishop est sans conteste le meilleur dans sa partie...",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/gMVrr6XqXspziMPwlY8LoMvnmaZ.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/280504",
+            "type": "Film",
+            "studio": null,
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "men_in_black_7_1_1997",
@@ -28548,37 +29220,6 @@
             "descriptionTmdb": "",
             "collectionId": 1241984,
             "collectionNom": "Vaiana - Saga",
-            "type": "Animation",
-            "studio": null,
-            "ignoreInCollection": false,
-            "langueOriginale": "en"
-        },
-        {
-            "id": "tmdb_93456",
-            "titre": "Moi, moche et méchant 2",
-            "annee": 2013,
-            "langue": [
-                "TBD"
-            ],
-            "taille": 0,
-            "genre": [
-                "Comédie"
-            ],
-            "image": "https://image.tmdb.org/t/p/w342/PCd21fTyaJN9ge1MpYUfF5Zcmb.jpg",
-            "fichier": null,
-            "nomFichier": null,
-            "tmdbId": 93456,
-            "tmdbUrl": "https://www.themoviedb.org/movie/93456",
-            "doublonExact": false,
-            "doublonProbable": false,
-            "groupeDoublon": null,
-            "dateAjout": null,
-            "titreTmdb": "Moi, moche et méchant 2",
-            "titreOriginal": "Despicable Me 2",
-            "anneeTmdb": 2013,
-            "descriptionTmdb": "Ayant abandonné la super‐criminalité et mis de côté ses activités funestes pour se consacrer à la paternité et élever Margo, Édith et Agnès, Gru, et avec lui, le Professeur Néfario et les Minions, doivent se trouver de nouvelles occupations. Alors qu’il commence à peine à s’adapter à sa nouvelle vie tranquille de père de famille, une organisation ultrasecrète, menant une lutte acharnée contre le Mal à l’échelle planétaire, vient frapper à sa porte. Soudain, c’est à Gru, et à sa nouvelle coéquipière Lucy, que revient la responsabilité de résoudre une série de méfaits spectaculaires. Après tout, qui mieux que l’ex plus méchant de tous les temps, pourrait attraper celui qui rivalise pour lui voler la place qu’il occupait encore récemment…",
-            "collectionId": 86066,
-            "collectionNom": "Moi, moche et méchant - Saga",
             "type": "Animation",
             "studio": null,
             "ignoreInCollection": false,
@@ -31334,6 +31975,126 @@
             "fichierNormalise": "Prête-moi ta main_2006_VF.avi"
         },
         {
+            "id": "prince_of_persia_the_sands_of_time_2010",
+            "titre": "Prince of Persia The Sands of Time ( )",
+            "annee": 2010,
+            "langue": [
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
+            ],
+            "taille": 3429388282,
+            "genre": [
+                "Aventure"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/b0ziG10atX7pJKUpj6XY7C1xSHg.jpg",
+            "fichier": "/Box_Films/Aventure/Prince of Persia Les Sables du temps_2010_VO_VF_VOST_VOSTFR.mkv",
+            "nomFichier": "Prince of Persia Les Sables du temps_2010_VO_VF_VOST_VOSTFR.mkv",
+            "fichierOriginal": "Prince of Persia The Sands of Time (2010) MULTi VF2 BluRay AC3 x264-PopHD.mkv",
+            "imdbId": null,
+            "tmdbId": 9543,
+            "tmdbUrl": "https://www.themoviedb.org/movie/9543",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-06T19:56:03.804Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 800,
+                "resolution": "1920x800",
+                "ratioImage": 2.4,
+                "codecVideo": "h264",
+                "profilVideo": "Main",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 6953.504,
+                "bitrateGlobal": 3945508,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "forced"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "full"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "full"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "SDH"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 800,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "Prince of Persia The Sands of Time ( )_2010_VO_VF.mkv",
+            "titreTmdb": "Prince of Persia : Les Sables du temps",
+            "titreOriginal": "Prince of Persia: The Sands of Time",
+            "langueOriginale": "en",
+            "anneeTmdb": "2010",
+            "dureeTmdb": 116,
+            "descriptionTmdb": "Un prince rebelle est contraint d'unir ses forces avec une mystérieuse princesse pour affronter ensemble les forces du mal et protéger une dague antique capable de libérer les Sables du temps, un don de dieu qui peut inverser le cours du temps et permettre à son possesseur de régner en maître absolu sur le monde.",
+            "collectionId": null,
+            "collectionNom": null,
+            "collectionDescription": null,
+            "collectionImage": null,
+            "collectionTmdbUrl": null,
+            "type": "Film",
+            "studio": "Disney",
+            "languesAudio": [
+                "EN",
+                "FR"
+            ]
+        },
+        {
             "id": "la_proie",
             "titre": "Proie",
             "annee": null,
@@ -33857,7 +34618,8 @@
                 "FR"
             ],
             "type": "Film",
-            "studio": null
+            "studio": null,
+            "ignoreInCollection": false
         },
         {
             "id": "sherlock_holmes_2_game_of_shadows_2011",
@@ -33952,7 +34714,8 @@
             "collectionImage": "https://image.tmdb.org/t/p/w500/8CrcjCU9y1pjNwFnyEY9iz23cNV.jpg",
             "collectionTmdbUrl": "https://www.themoviedb.org/collection/102322",
             "type": "Film",
-            "studio": null
+            "studio": null,
+            "ignoreInCollection": false
         },
         {
             "id": "tmdb_1804411",
@@ -34051,6 +34814,121 @@
             "titreOriginal": "Red Shoes and The Seven Dwarfs",
             "langueOriginale": "ko",
             "fichierNormalise": "Blanche Neige, les souliers rouges et les sept nains_2019_VF.avi"
+        },
+        {
+            "id": "shoot_em_up_5_1_2007",
+            "titre": "Shoot Em Up 5 1",
+            "annee": 2007,
+            "langue": [
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
+            ],
+            "taille": 2820299731,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/5FJpltCwnC3Zu2AXJPoqCsnILvW.jpg",
+            "fichier": "/Box_Films/Action/Shoot 'Em Up Que la partie commence_2007_VO_VF_VOST_VOSTFR.mkv",
+            "nomFichier": "Shoot 'Em Up Que la partie commence_2007_VO_VF_VOST_VOSTFR.mkv",
+            "fichierOriginal": "Shoot.Em.Up.2007.MULTi.VF2.1080p.HDLight.AC3.5.1.H264-LiHDL.mkv",
+            "imdbId": null,
+            "tmdbId": 4141,
+            "tmdbUrl": "https://www.themoviedb.org/movie/4141",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-07T13:10:29.549Z",
+            "technique": {
+                "largeur": 1918,
+                "hauteur": 818,
+                "resolution": "1918x818",
+                "ratioImage": 2.345,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 5192.224,
+                "bitrateGlobal": 4345420,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Forced : SRT"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Full : SRT"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "ENG Full : SRT"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1904,
+                    "hauteurUtile": 816,
+                    "x": 8,
+                    "y": 2
+                }
+            },
+            "fichierNormalise": "Shoot Em Up 5 1_2007_VO_VF.mkv",
+            "titreTmdb": "Shoot 'Em Up : Que la partie commence",
+            "titreOriginal": "Shoot 'Em Up",
+            "langueOriginale": "en",
+            "anneeTmdb": "2007",
+            "dureeTmdb": 90,
+            "descriptionTmdb": "Smith n'aurait jamais dû se trouver là et pourtant, en pleine fusillade, il aide un enfant à naître et le sauve d'une bande de tueurs. Lui, sombre et violent, se retrouve à protéger l'être le plus innocent qui soit. Le nouveau-né est la cible d'une puissance mystérieuse décidée à effacer toute trace de son existence grâce au redoutable Hertz et à son armée d'assassins. Alors que les affrontements sont de plus en plus meurtriers, Smith ne peut compter que sur lui-même et sur DQ, une prostituée, pour sauver le petit. Le couple doit tenter de percer le secret de l'enfant en restant du bon côté des balles...",
+            "collectionId": null,
+            "collectionNom": null,
+            "collectionDescription": null,
+            "collectionImage": null,
+            "collectionTmdbUrl": null,
+            "type": "Film",
+            "studio": null,
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ]
         },
         {
             "id": "showtime",
@@ -35428,7 +36306,8 @@
             "languesSousTitres": [
                 "EN",
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "spider_man_brand_new_day_5_1_2026",
@@ -35750,8 +36629,8 @@
         },
         {
             "id": "tmdb_911916",
-            "titre": "Spider-Man: Beyond the Spider-Verse",
-            "annee": 2027,
+            "titre": "Spider-Man : Beyond the Spider-Verse",
+            "annee": 2026,
             "langue": [
                 "TBD"
             ],
@@ -35759,7 +36638,7 @@
             "genre": [
                 "Science-Fiction"
             ],
-            "image": "https://image.tmdb.org/t/p/w342/9KAe39xqyZnv9J4W3DRGdQqX82h.jpg",
+            "image": "https://image.tmdb.org/t/p/w342/vhmHrWUrUKoctCwXhYTJzLGy0t9.jpg",
             "fichier": null,
             "nomFichier": null,
             "tmdbId": 911916,
@@ -35768,9 +36647,9 @@
             "doublonProbable": false,
             "groupeDoublon": null,
             "dateAjout": null,
-            "titreTmdb": "Spider-Man: Beyond the Spider-Verse",
+            "titreTmdb": "Spider-Man : Beyond the Spider-Verse",
             "titreOriginal": "Spider-Man: Beyond the Spider-Verse",
-            "anneeTmdb": 2027,
+            "anneeTmdb": 2026,
             "descriptionTmdb": "",
             "collectionId": 573436,
             "collectionNom": "Spider-Man : New Generation - Saga",
@@ -37180,6 +38059,112 @@
             ]
         },
         {
+            "id": "target_2012",
+            "titre": "Target ( )",
+            "annee": 2012,
+            "langue": [
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
+            ],
+            "taille": 3261278288,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/s72T2S3jj2wtoBbz5kODa76UkFr.jpg",
+            "fichier": "/Box_Films/Action/Target_2012_VO_VF_VOST_VOSTFR.mkv",
+            "nomFichier": "Target_2012_VO_VF_VOST_VOSTFR.mkv",
+            "fichierOriginal": "Target (2012).mkv",
+            "imdbId": null,
+            "tmdbId": 59962,
+            "tmdbUrl": "https://www.themoviedb.org/movie/59962",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-08T02:34:02.089Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 800,
+                "resolution": "1920x800",
+                "ratioImage": 2.4,
+                "codecVideo": "hevc",
+                "profilVideo": "Main",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": null,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 6240.255,
+                "bitrateGlobal": 4180955,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "aac",
+                        "profil": "LC",
+                        "canaux": 6,
+                        "disposition": "5.1",
+                        "bitrate": null,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "aac",
+                        "profil": "LC",
+                        "canaux": 6,
+                        "disposition": "5.1",
+                        "bitrate": null,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "Forced"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "Full"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "Full"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 800,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "Target ( )_2012_TBD.mkv",
+            "titreTmdb": "Target",
+            "titreOriginal": "This Means War",
+            "langueOriginale": "en",
+            "anneeTmdb": "2012",
+            "dureeTmdb": 100,
+            "descriptionTmdb": "Deux des meilleurs agents secrets au monde sont aussi les deux meilleurs amis dans la vie. Rien ne pouvait les séparer, jusqu'au jour où ils découvrent qu'ils fréquentent depuis peu la même jeune femme, Lauren. Ce qui était au début un jeu de séduction sans conséquence et un simple défi amical se transforme vite en une guerre sans merci. Déploiement de technologies de pointe, moyens de surveillance high-tech, c'est tout un arsenal capable de faire sauter un pays que les deux espions utilisent pour séduire leur « target » et mettre l'autre hors-jeu. Plutôt malheureuse en amour jusqu'ici, Lauren a désormais un choix impossible à faire entre deux hommes incroyablement sexy...",
+            "collectionId": null,
+            "collectionNom": null,
+            "collectionDescription": null,
+            "collectionImage": null,
+            "collectionTmdbUrl": null,
+            "type": "Film",
+            "studio": null,
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ]
+        },
+        {
             "id": "taxi_1_by_naceraz",
             "titre": "Taxi 1",
             "annee": null,
@@ -38057,7 +39042,8 @@
             "studio": "Marvel",
             "languesAudio": [
                 "EN"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "the_avengers_s_v_2012",
@@ -38229,7 +39215,8 @@
             "languesAudio": [
                 "EN",
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "the_bad_guys_2_supply_2025",
@@ -38399,6 +39386,115 @@
             "titreOriginal": "The Bang Bang Club",
             "langueOriginale": "en",
             "fichierNormalise": "Shots of War_2011_VF.avi"
+        },
+        {
+            "id": "the_da_vinci_code_5_1_2006",
+            "titre": "The Da Vinci Code 5 1",
+            "annee": 2006,
+            "langue": [
+                "VO",
+                "VF",
+                "VOSTFR"
+            ],
+            "taille": 5692199836,
+            "genre": [
+                "Policier"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/q6wt3HwGwRnzKbpgwNTeIZgHKkH.jpg",
+            "fichier": "/Box_Films/Policier/Robert Langdon/2006_Da Vinci Code_VO_VF_VOSTFR.mkv",
+            "nomFichier": "2006_Da Vinci Code_VO_VF_VOSTFR.mkv",
+            "fichierOriginal": "The.Da.Vinci.Code.2006.EXTENDED.MULTi.VF2.1080p.HDLight.AC3.5.1.H264-LiHDL.mkv",
+            "imdbId": null,
+            "tmdbId": 591,
+            "tmdbUrl": "https://www.themoviedb.org/movie/591",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-06T17:12:33.782Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 800,
+                "resolution": "1920x800",
+                "ratioImage": 2.4,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 10477.55,
+                "bitrateGlobal": 4346206,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Forced : SRT"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Full : SRT"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 800,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "The Da Vinci Code 5 1_2006_VO_VF.mkv",
+            "titreTmdb": "Da Vinci Code",
+            "titreOriginal": "The Da Vinci Code",
+            "langueOriginale": "en",
+            "anneeTmdb": "2006",
+            "dureeTmdb": 149,
+            "descriptionTmdb": "Une nuit, le professeur Robert Langdon, éminent spécialiste de l'étude des symboles, est appelé d'urgence au Louvre : le conservateur du musée a été assassiné, mais avant de mourir, il a laissé de mystérieux symboles... Avec l'aide de la cryptologue Sophie Neveu, Langdon va mener l'enquête et découvrir des signes dissimulés dans les œuvres de Léonard de Vinci. Tous les indices convergent vers une organisation religieuse aussi mystérieuse que puissante, prête à tout pour protéger un secret capable de détruire un dogme deux fois millénaire... De Paris à Londres, puis en Écosse, Langdon et Sophie vont tout tenter pour déchiffrer le code et approcher les secrets qui remettent en cause les fondements mêmes de l'humanité...",
+            "collectionId": 115776,
+            "collectionNom": "Robert Langdon - Saga",
+            "collectionDescription": "La saga Robert Langdon est une série de films à suspense américains réalisés par Ron Howard. Les films se concentrent sur le professeur éponyme, personnage fictif apparaissant dans une série de romans de l'auteur Dan Brown.  Le premier film de la série a été The Da Vinci Code (2006), suivi par Angels & Demons (2009) et Inferno (2016). La série a rapporté près de 1,5 milliard de dollars à l'échelle mondiale.",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/mwN4Tedm18d0KbTdzQwl29B7lfE.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/115776",
+            "type": "Film",
+            "studio": null,
+            "languesSousTitres": [
+                "FR"
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "the_dark_knight_2008",
@@ -38620,6 +39716,216 @@
                 "FR"
             ],
             "fichierOriginal": "[ Torrent911.biz ] The Dark Knight Rises (2012) [1080p] MULTi(TrueFrench) HDLight x264.mkv",
+            "ignoreInCollection": false
+        },
+        {
+            "id": "the_dukes_of_hazzard_the_beginning_worldmkv_2007",
+            "titre": "The Dukes of Hazzard The Beginning worldmkv",
+            "annee": 2007,
+            "langue": [
+                "VO",
+                "VOST"
+            ],
+            "taille": 1821858512,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/lKzrTvOu2HvZdhPYWJEuZxv86cB.jpg",
+            "fichier": "/Box_Films/Action/Shérif, fais-moi peur/2007_Shérif Fais-Moi Peur (Le Commencement)_VO_VOST.mkv",
+            "nomFichier": "2007_Shérif Fais-Moi Peur (Le Commencement)_VO_VOST.mkv",
+            "fichierOriginal": "The.Dukes.of.Hazzard.The.Beginning.2007.1080p.WEB-DL.x264-worldmkv.mkv",
+            "imdbId": null,
+            "tmdbId": 19580,
+            "tmdbUrl": "https://www.themoviedb.org/movie/19580",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-08T03:56:14.084Z",
+            "technique": {
+                "largeur": 1916,
+                "hauteur": 1076,
+                "resolution": "1916x1076",
+                "ratioImage": 1.781,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 25,
+                "espaceCouleur": null,
+                "transfertCouleur": null,
+                "primairesCouleur": null,
+                "hdr": false,
+                "dureeFichier": 5731.022,
+                "bitrateGlobal": 2543153,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "aac",
+                        "profil": "LC",
+                        "canaux": 1,
+                        "disposition": "mono",
+                        "bitrate": null,
+                        "frequence": 44100,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "ass",
+                        "langue": "eng",
+                        "titre": null
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1904,
+                    "hauteurUtile": 1072,
+                    "x": 6,
+                    "y": 2
+                }
+            },
+            "fichierNormalise": "The Dukes of Hazzard The Beginning worldmkv_2007_TBD.mkv",
+            "titreTmdb": "Shérif Fais-Moi Peur (Le Commencement)",
+            "titreOriginal": "The Dukes of Hazzard: The Beginning",
+            "langueOriginale": "en",
+            "anneeTmdb": "2007",
+            "dureeTmdb": 95,
+            "descriptionTmdb": "Adoslescents, les cousins Bo et Luke Duke passent leurs premières vacances dans le comté de Hazzard dans la ferme de leur Oncle Jesse...",
+            "collectionId": 332357,
+            "collectionNom": "Shérif, fais-moi peur - Saga",
+            "collectionDescription": "Dukes of Hazzard Film Collection",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/gDCbgmFIncy94oeS1ucUStLhmDy.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/332357",
+            "type": "Film",
+            "studio": null,
+            "languesSousTitres": [
+                "EN"
+            ]
+        },
+        {
+            "id": "the_dukes_of_hazzard_unrated_5_1_2005",
+            "titre": "The Dukes of Hazzard UNRATED 5 1",
+            "annee": 2005,
+            "langue": [
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
+            ],
+            "taille": 3486040530,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/iDejIJc3MuP4bbh3Ohqq4QHUiN2.jpg",
+            "fichier": "/Box_Films/Action/Shérif, fais-moi peur/2005_Shérif, fais-moi peur_VO_VF_VOST_VOSTFR.mkv",
+            "nomFichier": "2005_Shérif, fais-moi peur_VO_VF_VOST_VOSTFR.mkv",
+            "fichierOriginal": "The.Dukes.of.Hazzard.2005.UNRATED.MULTi.VF2.1080p.HDLight.AC3.5.1.H264-LiHDL.mkv",
+            "imdbId": null,
+            "tmdbId": 6519,
+            "tmdbUrl": "https://www.themoviedb.org/movie/6519",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-07T21:50:49.854Z",
+            "technique": {
+                "largeur": 1914,
+                "hauteur": 794,
+                "resolution": "1914x794",
+                "ratioImage": 2.411,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 6417.303,
+                "bitrateGlobal": 4345801,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR VFF Forced : SRT"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR VFQ Forced : SRT"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Full : SRT"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "ENG Full : SRT"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "ENG SDH : SRT"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1904,
+                    "hauteurUtile": 784,
+                    "x": 6,
+                    "y": 6
+                }
+            },
+            "fichierNormalise": "The Dukes of Hazzard UNRATED 5 1_2005_VO_VF.mkv",
+            "titreTmdb": "Shérif, fais-moi peur",
+            "titreOriginal": "The Dukes of Hazzard",
+            "langueOriginale": "en",
+            "anneeTmdb": "2005",
+            "dureeTmdb": 107,
+            "descriptionTmdb": "Bo Duke et son cousin Luke ont trois passions dans la vie : leur puissante Dodge, le whisky de contrebande, dont ils font un trafic et une consommation déraisonnables, et les filles de ferme prêtes à tout si affinités. Ainsi va la vie... jusqu'au jour où un politicien véreux, \"Boss\" Hogg, décide de faire main basse sur la ferme des Duke et les terres du Comté...",
+            "collectionId": 332357,
+            "collectionNom": "Shérif, fais-moi peur - Saga",
+            "collectionDescription": "Dukes of Hazzard Film Collection",
+            "collectionImage": "https://image.tmdb.org/t/p/w500/gDCbgmFIncy94oeS1ucUStLhmDy.jpg",
+            "collectionTmdbUrl": "https://www.themoviedb.org/collection/332357",
+            "type": "Film",
+            "studio": null,
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ],
             "ignoreInCollection": false
         },
         {
@@ -39278,6 +40584,110 @@
             "titreOriginal": "The Karate Kid",
             "langueOriginale": "en",
             "fichierNormalise": "2010_The Karate Kid_TBD.mp4"
+        },
+        {
+            "id": "the_kingdom_5_1_2007",
+            "titre": "The Kingdom 5 1",
+            "annee": 2007,
+            "langue": [
+                "VO",
+                "VF",
+                "VOSTFR"
+            ],
+            "taille": 4178285854,
+            "genre": [
+                "Action"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/jqJ3e56aanp1KybI97PCqPf7uwS.jpg",
+            "fichier": "/Box_Films/Action/Le Royaume_2007_VO_VF_VOSTFR.mkv",
+            "nomFichier": "Le Royaume_2007_VO_VF_VOSTFR.mkv",
+            "fichierOriginal": "The.Kingdom.2007.MULTI.VFF.1080p.BluRay.mHD.x264.AC3.5.1-SEL.mkv",
+            "imdbId": null,
+            "tmdbId": 4349,
+            "tmdbUrl": "https://www.themoviedb.org/movie/4349",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-07T08:01:15.539Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 1080,
+                "resolution": "1920x1080",
+                "ratioImage": 1.778,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 6585.584,
+                "bitrateGlobal": 5075675,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 640000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 640000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "Fr Forced SRT"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "fre",
+                        "titre": "Fr Forced PGS"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "fre",
+                        "titre": "Full Fr PGS"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 816,
+                    "x": 0,
+                    "y": 128
+                }
+            },
+            "fichierNormalise": "The Kingdom 5 1_2007_VO_VF.mkv",
+            "titreTmdb": "Le Royaume",
+            "titreOriginal": "The Kingdom",
+            "langueOriginale": "en",
+            "anneeTmdb": "2007",
+            "dureeTmdb": 110,
+            "descriptionTmdb": "Riyad (Arabie Saoudite). Un attentat des plus sanglants jamais perpétrés contre des Occidentaux fait plus 100 morts et 200 blessés parmi les employés de la société pétrolière Gulf Oasis et leurs familles. Tandis que les bureaucrates de Washington discutent \"droit d'ingérence\" et \"territorialité\", l'agent du FBI Ronald Fleury et les membres de sa section d'intervention négocient un discret voyage de cinq jours en Arabie Saoudite pour identifier le cerveau de l'attentat. Dès leur arrivée au Royaume, Fleury et les siens sont confrontés à l'hostilité des Saoudiens, qui prétendent mener seuls l'enquête. Entravés par un protocole tatillon et pressés par le temps, les quatre agents comprennent qu'ils doivent gagner au plus tôt la confiance de leurs homologues saoudiens, aussi décidés qu'eux à retrouver les terroristes...",
+            "collectionId": null,
+            "collectionNom": null,
+            "collectionDescription": null,
+            "collectionImage": null,
+            "collectionTmdbUrl": null,
+            "type": "Film",
+            "studio": null,
+            "languesSousTitres": [
+                "FR"
+            ]
         },
         {
             "id": "losers",
@@ -42247,7 +43657,8 @@
             "languesSousTitres": [
                 "EN",
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "un_monstre_a_paris_2011",
@@ -42515,7 +43926,7 @@
             "genre": [
                 "Action"
             ],
-            "image": "https://image.tmdb.org/t/p/w342/2SAMEbColDS2nqxcmRQ00yvhnov.jpg",
+            "image": "https://image.tmdb.org/t/p/w342/8OMvscwPobsdsfcqrl6pQ3SuaBz.jpg",
             "fichier": null,
             "nomFichier": null,
             "tmdbId": 1184696,
@@ -42950,7 +44361,8 @@
             "collectionImage": "https://image.tmdb.org/t/p/w500/i1GeUWI9CfBVnpl3avGI4lfTCpS.jpg",
             "collectionTmdbUrl": "https://www.themoviedb.org/collection/1431054",
             "type": "Anime",
-            "studio": null
+            "studio": null,
+            "ignoreInCollection": false
         },
         {
             "id": "tmdb_1052946",
@@ -43192,7 +44604,8 @@
             "languesAudio": [
                 "EN",
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "tmdb_253",
@@ -43493,6 +44906,112 @@
             "fichierOriginal": "WarGames-The.Dead.CodeDvDrip-aXXo.avi"
         },
         {
+            "id": "watchmen_ultimate_5_1_2009",
+            "titre": "Watchmen ULTIMATE 5 1",
+            "annee": 2009,
+            "langue": [
+                "VO",
+                "VF",
+                "VOSTFR",
+                "VOST"
+            ],
+            "taille": 6296786021,
+            "genre": [
+                "Science-Fiction"
+            ],
+            "image": "https://image.tmdb.org/t/p/w342/rkTlmmIwwNQtC789SrhGsZ2i1cd.jpg",
+            "fichier": "/Box_Films/Marvel/Watchmen Les Gardiens_2009_VO_VF_VOST_VOSTFR.mkv",
+            "nomFichier": "Watchmen Les Gardiens_2009_VO_VF_VOST_VOSTFR.mkv",
+            "fichierOriginal": "Watchmen.2009.ULTIMATE.CUT.MULTi.VFF.1080p.HDLight.AC3.5.1.H264-LiHDL.mkv",
+            "imdbId": null,
+            "tmdbId": 13183,
+            "tmdbUrl": "https://www.themoviedb.org/movie/13183",
+            "doublonExact": false,
+            "doublonProbable": false,
+            "groupeDoublon": null,
+            "dateAjout": "2026-12-06T18:55:58.792Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 800,
+                "resolution": "1920x800",
+                "ratioImage": 2.4,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 12924.256,
+                "bitrateGlobal": 3897654,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 448000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Forced : SRT"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "fre",
+                        "titre": "FR Full : SRT"
+                    },
+                    {
+                        "codec": "subrip",
+                        "langue": "eng",
+                        "titre": "ENG Full : SRT"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 784,
+                    "x": 0,
+                    "y": 10
+                }
+            },
+            "fichierNormalise": "Watchmen ULTIMATE 5 1_2009_VO_VF.mkv",
+            "titreTmdb": "Watchmen : Les Gardiens",
+            "titreOriginal": "Watchmen",
+            "langueOriginale": "en",
+            "anneeTmdb": "2009",
+            "dureeTmdb": 162,
+            "descriptionTmdb": "Aventure à la fois complexe et mystérieuse sur plusieurs niveaux, \"Watchmen: Les Gardiens\" se passe dans une Amérique alternative de 1985 où les super-héros font partie du quotidien et où l'Horloge de l'Apocalypse - symbole de la tension entre les États-Unis et l'Union Soviétique - indique en permanence minuit moins cinq. Lorsque l'un de ses anciens collègues est assassiné, Rorschach, un justicier masqué un peu à plat mais non moins déterminé, va découvrir un complot qui menace de tuer et de discréditer tous les super-héros du passé et du présent. Alors qu'il reprend contact avec son ancienne légion de justiciers - un groupe hétéroclite de super-héros retraités, seul l'un d'entre-eux possède de véritables pouvoirs - Rorschach entrevoit un complot inquiétant et de grande envergure lié à leur passé commun et qui aura des conséquences catastrophiques pour le futur. Leur mission est de protéger l'humanité... Mais qui veille sur ces gardiens ?",
+            "collectionId": null,
+            "collectionNom": null,
+            "collectionDescription": null,
+            "collectionImage": null,
+            "collectionTmdbUrl": null,
+            "type": "Film",
+            "studio": "Marvel",
+            "languesSousTitres": [
+                "EN",
+                "FR"
+            ]
+        },
+        {
             "id": "white_house_down_2013",
             "titre": "White House Down",
             "annee": 2013,
@@ -43655,7 +45174,8 @@
             "studio": "Autres",
             "languesSousTitres": [
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "tmdb_1207123",
@@ -44909,30 +46429,94 @@
             "collectionTmdbUrl": "https://www.themoviedb.org/collection/453993",
             "languesSousTitres": [
                 "FR"
-            ]
+            ],
+            "ignoreInCollection": false
         },
         {
-            "id": "xxx_2_next_level",
-            "titre": "XXX 2 the next level",
-            "annee": null,
+            "id": "xxx_2_the_next_level_2005",
+            "titre": "xXx 2 The Next Level",
+            "annee": 2005,
             "langue": [
-                "TBD"
+                "VO",
+                "VF",
+                "VOSTFR"
             ],
-            "taille": 738317108,
+            "taille": 3826669105,
             "genre": [
                 "Action"
             ],
             "image": "https://image.tmdb.org/t/p/w342/ipzAC1KPe4HdpsthpR68zaV8XxW.jpg",
-            "fichier": "/Box_Films/Action/xXx/2005_xXx² The Next Level_TBD.AVI",
-            "nomFichier": "2005_xXx² The Next Level_TBD.AVI",
+            "fichier": "/Box_Films/Action/xXx/2005_xXx² The Next Level_VO_VF_VOSTFR.mkv",
+            "nomFichier": "2005_xXx² The Next Level_VO_VF_VOSTFR.mkv",
+            "fichierOriginal": "xXx.2.The.Next.Level.2005.Multi.VFF.1080p.BluRay.mHD.x264.AC3-PuNiSHeR03.mkv",
             "imdbId": null,
             "tmdbId": 11679,
             "tmdbUrl": "https://www.themoviedb.org/movie/11679",
             "doublonExact": false,
             "doublonProbable": false,
             "groupeDoublon": null,
-            "dateAjout": "2008-04-15T23:53:12.000Z",
+            "dateAjout": "2026-12-07T19:17:58.863Z",
+            "technique": {
+                "largeur": 1920,
+                "hauteur": 800,
+                "resolution": "1920x800",
+                "ratioImage": 2.4,
+                "codecVideo": "h264",
+                "profilVideo": "High",
+                "pixelFormat": "yuv420p",
+                "bitsParComposante": 8,
+                "bitrateVideo": null,
+                "framerate": 23.976,
+                "espaceCouleur": "bt709",
+                "transfertCouleur": "bt709",
+                "primairesCouleur": "bt709",
+                "hdr": false,
+                "dureeFichier": 6058.08,
+                "bitrateGlobal": 5053309,
+                "formatConteneur": "matroska,webm",
+                "audio": [
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 640000,
+                        "frequence": 48000,
+                        "langue": "fre"
+                    },
+                    {
+                        "codec": "ac3",
+                        "profil": null,
+                        "canaux": 6,
+                        "disposition": "5.1(side)",
+                        "bitrate": 640000,
+                        "frequence": 48000,
+                        "langue": "eng"
+                    }
+                ],
+                "sousTitres": [
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "fre",
+                        "titre": "Français Forcés"
+                    },
+                    {
+                        "codec": "hdmv_pgs_subtitle",
+                        "langue": "fre",
+                        "titre": "Français Complets"
+                    }
+                ],
+                "zoneUtile": {
+                    "largeurUtile": 1920,
+                    "hauteurUtile": 800,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "fichierNormalise": "xXx 2 The Next Level_2005_VO_VF.mkv",
             "titreTmdb": "xXx² : The Next Level",
+            "titreOriginal": "xXx: State of the Union",
+            "langueOriginale": "en",
             "anneeTmdb": "2005",
             "dureeTmdb": 101,
             "descriptionTmdb": "Un complot se trame au cœur de la Maison Blanche. La plus haute autorité du pays est en danger. Augustus Gibbons vient lui-même d'échapper à un attentat au sein du quartier général secret de la NSA. Plus personne n'est en sécurité… Pour l'aider à déjouer la machination, Gibbons a besoin d'un nouvel agent xXx. Pour lui, un seul homme peut mener à bien cette mission : Darius Stone, un soldat d'élite décoré des Forces Spéciales, un dur venu du ghetto, expert en armement et en techniques de combat, et une forte tête... Pour le moment, Stone est détenu sous bonne garde dans une prison militaire. Mais les enjeux n'ont jamais été aussi élevés, et Gibbons sait que cet homme est l'unique espoir de la nation…",
@@ -44943,42 +46527,10 @@
             "collectionTmdbUrl": "https://www.themoviedb.org/collection/52785",
             "type": "Film",
             "studio": null,
-            "ignoreInCollection": false,
-            "technique": {
-                "largeur": 720,
-                "hauteur": 288,
-                "resolution": "720x288",
-                "ratioImage": 2.5,
-                "codecVideo": "mpeg4",
-                "profilVideo": null,
-                "pixelFormat": "yuv420p",
-                "bitsParComposante": null,
-                "bitrateVideo": 907669,
-                "framerate": 25,
-                "espaceCouleur": null,
-                "transfertCouleur": null,
-                "primairesCouleur": null,
-                "hdr": false,
-                "dureeFichier": 5809.36,
-                "bitrateGlobal": 1016727,
-                "formatConteneur": "avi",
-                "audio": [
-                    {
-                        "codec": "mp3",
-                        "profil": null,
-                        "canaux": 2,
-                        "disposition": "stereo",
-                        "bitrate": 96000,
-                        "frequence": 48000,
-                        "langue": null
-                    }
-                ],
-                "sousTitres": [],
-                "zoneUtile": null
-            },
-            "titreOriginal": "xXx: State of the Union",
-            "langueOriginale": "en",
-            "fichierNormalise": "2005_xXx² The Next Level_TBD.AVI"
+            "languesSousTitres": [
+                "FR"
+            ],
+            "ignoreInCollection": false
         },
         {
             "id": "xxx_return_xander_cage_newcine_2017",
@@ -45054,15 +46606,15 @@
             "titre": "XXx Return Of Xander Cage",
             "annee": 2017,
             "langue": [
-                "TBD"
+                "VO"
             ],
             "taille": 1749467003,
             "genre": [
                 "Action"
             ],
             "image": "https://image.tmdb.org/t/p/w342/pc75L5DGtMv8c6FpyLdR9N18ZlC.jpg",
-            "fichier": "/Box_Films/Action/xXx/2017_xXx Reactivated_TBD.mp4",
-            "nomFichier": "2017_xXx Reactivated_TBD.mp4",
+            "fichier": "/Box_Films/Action/xXx/2017_xXx Reactivated_VO.mp4",
+            "nomFichier": "2017_xXx Reactivated_VO.mp4",
             "imdbId": null,
             "tmdbId": 47971,
             "tmdbUrl": "https://www.themoviedb.org/movie/47971",
@@ -45115,7 +46667,11 @@
             },
             "titreOriginal": "xXx: Return of Xander Cage",
             "langueOriginale": "en",
-            "fichierNormalise": "2017_xXx Reactivated_TBD.mp4"
+            "fichierNormalise": "2017_xXx Reactivated_TBD.mp4",
+            "languesAudio": [
+                "EN"
+            ],
+            "fichierOriginal": "2017_xXx Reactivated_VO.mp4"
         },
         {
             "id": "xxx_tf_hdl_2002",
@@ -55171,7 +56727,8 @@
                             "doublonProbable": false,
                             "dateAjout": "2026-09-06T18:10:38.867Z"
                         }
-                    ]
+                    ],
+                    "hasMissingEpisodes": false
                 },
                 {
                     "numero": 2,
@@ -55440,7 +56997,8 @@
                             "doublonProbable": false,
                             "dateAjout": "2026-09-06T18:10:38.878Z"
                         }
-                    ]
+                    ],
+                    "hasMissingEpisodes": false
                 },
                 {
                     "numero": 3,
@@ -55601,7 +57159,8 @@
                             "doublonProbable": false,
                             "dateAjout": "2026-09-06T18:10:38.885Z"
                         }
-                    ]
+                    ],
+                    "hasMissingEpisodes": false
                 }
             ]
         },
@@ -65654,12 +67213,12 @@
     "stockage": [
         {
             "lecteur": "Y",
-            "espaceLibre": 134964940800,
+            "espaceLibre": 130623152128,
             "capaciteTotale": 2000396742656
         },
         {
             "lecteur": "Z",
-            "espaceLibre": 164154605568,
+            "espaceLibre": 72997588992,
             "capaciteTotale": 1000169533440
         }
     ]
